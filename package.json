@@ -1,0 +1,34 @@
+{
+  "name": "intel-radar",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "tsx --test tests/*.test.ts",
+    "fetch": "tsx scripts/fetch-intel.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.5.0",
+    "lucide-react": "^1.31.0",
+    "next": "~15.5.29",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "undici": "^7.24.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.5",
+    "@tailwindcss/postcss": "^4.2.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "~15.5.29",
+    "tailwindcss": "^4.2.1",
+    "tsx": "^4.22.1",
+    "typescript": "~5.9.3"
+  }
+}
