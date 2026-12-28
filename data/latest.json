@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:29:02.631Z",
+  "updatedAt": "2026-12-28T03:09:42.677Z",
   "ai": {
     "enabled": true,
     "provider": "antigravity",
     "model": "gemini-flash"
   },
   "dailySynthesis": {
-    "overview": "本轮读到 64 个来源，快照收录 316 条情报，其中 29 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
+    "overview": "本轮读到 65 个来源，快照收录 316 条情报，其中 26 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
     "majorEvents": [
       {
         "section": "policy",
         "label": "政策与监管",
-        "headline": "塞尔维亚新政府会与俄罗斯对抗吗？",
-        "takeaway": "周日的选举很可能将开启塞尔维亚的新政治秩序。对莫斯科轰炸塞尔维亚工厂的指控将成为其面临的首批挑战之一。",
-        "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+        "headline": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+        "takeaway": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn. Right-wing protesters shooting fireworks at the police and the pre…",
+        "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
         "sourceName": "NYT World"
       },
       {
@@ -28,34 +28,34 @@
       {
         "section": "business",
         "label": "商业与产业",
-        "headline": "宇隆科技｜首次公开发行股票并在创业板上市招股说明书",
-        "takeaway": "",
-        "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746595.PDF",
-        "sourceName": "巨潮资讯 · 新股"
+        "headline": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+        "takeaway": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+        "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+        "sourceName": "Financial Times"
       },
       {
         "section": "investing",
         "label": "资本与投资",
-        "headline": "圣诞节周日特惠",
-        "takeaway": "市场收盘后，新闻并不会停止。主持人David Gura、Christina Ruffini和Lisa Mateo从纽约现场直播，为周末的头条新闻提供清晰的解读、背景信息和一点幽默。《禁运》作者兼记者 Philip D……将一同参与节目。",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+        "headline": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+        "takeaway": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomb…",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
         "sourceName": "Bloomberg Markets"
       },
       {
         "section": "tech",
         "label": "前沿科技",
-        "headline": "人工智能对日常生活基础设施构成的威胁可能是最大的",
-        "takeaway": "对于使用人工智能的黑客来说，攻击我们习以为常的日常基础设施从未如此容易。",
-        "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-        "sourceName": "NYT Technology"
+        "headline": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "takeaway": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
+        "url": "https://news.ycombinator.com/item?id=51080871",
+        "sourceName": "Hacker News"
       },
       {
         "section": "papers",
         "label": "顶尖论文",
-        "headline": "几乎没有人使用这种出奇简单的降血压方法",
-        "takeaway": "简单地换用一种替代品来代替普通食盐，就能帮助数以百万计的人更好地控制血压，但很少有人这样做。研究人员发现，尽管盐替代品……，但到2020年，美国成年人中盐替代品的使用率已降至仅2.5%。",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-        "sourceName": "ScienceDaily"
+        "headline": "Kea parrots and dolphins may use play calls to express joy beyond play",
+        "takeaway": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the Univ…",
+        "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+        "sourceName": "Phys.org"
       },
       {
         "section": "blindspot",
@@ -66,19 +66,506 @@
         "sourceName": "Empire Flippers"
       }
     ],
-    "crossSection": "本轮读到 64 个来源，快照收录 316 条情报，其中 29 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
+    "crossSection": "本轮读到 65 个来源，快照收录 316 条情报，其中 26 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
     "highlights": [
-      "塞尔维亚新政府会与俄罗斯对抗吗？",
+      "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
       "关税、战争和自动化：2026年供应链可视化展望",
-      "宇隆科技｜首次公开发行股票并在创业板上市招股说明书"
+      "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market"
     ]
   },
   "items": [
     {
+      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+      "excerpt": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+      "publishedAt": "2026-12-28T02:45:57.000Z",
+      "id": "1ab444a0d2b895187cd36dfb",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "businessNote": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomb…",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+      "excerpt": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+      "publishedAt": "2026-12-28T02:43:06.000Z",
+      "id": "48da1614e8d38b4cf960bfcb",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+      "businessNote": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+      "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+      "excerpt": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+      "publishedAt": "2026-12-28T02:39:01.000Z",
+      "id": "cbe3b99207f49887538a45ad",
+      "sourceId": "financial-times",
+      "sourceName": "Financial Times",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+      "businessNote": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "excerpt": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
+      "publishedAt": "2026-12-28T02:37:09.000Z",
+      "id": "5985dd2823f835e19976be72",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "businessNote": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T02:32:15.000Z",
+      "id": "35cba165aeed50bd50fb361f",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "excerpt": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn. Right-wing protesters shooting fireworks at the police and the press at a demonstration in Tel Aviv on Saturday.",
+      "publishedAt": "2026-12-28T01:58:20.000Z",
+      "id": "321673a2c776ed3698d65f88",
+      "sourceId": "nyt-world",
+      "sourceName": "NYT World",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "businessNote": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn. Right-wing protesters shooting fireworks at the police and the pre…",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "excerpt": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "publishedAt": "2026-12-28T01:31:51.000Z",
+      "id": "919e47bff18013328e107888",
+      "sourceId": "financial-times",
+      "sourceName": "Financial Times",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "HSBC cracks down on property loans in Hong Kong",
+      "businessNote": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "excerpt": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "publishedAt": "2026-12-28T01:30:00.000Z",
+      "id": "b5e663bad87af3db505142dd",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "businessNote": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+      "excerpt": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+      "publishedAt": "2026-12-28T01:13:15.000Z",
+      "id": "4968b6d540e6c636647c266a",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Lawmakers Warn Trump Against Military Action in Cuba",
+      "businessNote": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "excerpt": "Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda. Donald Trump Jr. spoke this month at the annual conference hosted by Turning Point USA, the organization founded by Charlie Kirk. The event was unusually critical of the president, with the war in Iran among the issues drawing frustration.",
+      "publishedAt": "2026-12-28T01:08:45.000Z",
+      "id": "d5f457f6ec55dfba15c1628a",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+      "businessNote": "Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda. Donald Trump Jr. spoke this month at the annual conference hosted by Turning Point US…",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "id": "05df993cd63c51d2de5f7191",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "M4 Max on Linux: up to 2.8× the battery life",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+      "excerpt": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
+      "publishedAt": "2026-12-28T00:49:46.000Z",
+      "id": "eef250ff96c39b43a2cb2aba",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Trump Says He Will Not Sign A.I. Chip Bill",
+      "businessNote": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community/",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T00:46:43.000Z",
+      "id": "747c3ba5740e102b6c43b546",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+      "excerpt": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
+      "publishedAt": "2026-12-28T00:41:46.000Z",
+      "id": "8a88fda040f905a488826567",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "businessNote": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+      "excerpt": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+      "publishedAt": "2026-12-28T00:26:20.000Z",
+      "id": "6393c9f2194308838fe90ef9",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "businessNote": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "excerpt": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
+      "publishedAt": "2026-12-28T00:06:55.000Z",
+      "id": "ba0022c46ca809476e70d95d",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+      "businessNote": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump blasts chip export bill but lets it become law",
+      "url": "https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T23:53:49.000Z",
+      "id": "6cb828b42fcf2722d8234c89",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Trump blasts chip export bill but lets it become law",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump calls the Fed America's 'biggest and most dangerous enemy'",
+      "url": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T23:32:22.000Z",
+      "id": "2130f4b44278d3d0890a28cd",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Trump calls the Fed America's 'biggest and most dangerous enemy'",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "excerpt": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "publishedAt": "2026-12-27T23:27:04.000Z",
+      "id": "374efcb03768d3e8422deb10",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "businessNote": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, aft…",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SA Asks: What's the best-positioned AI developer stock right now?",
+      "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T22:42:31.000Z",
+      "id": "29d3dd94ad6c50867e8a1169",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "SA Asks: What's the best-positioned AI developer stock right now?",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "excerpt": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul. Members of the Somali community in Minneapolis earlier this year, after reports of a Border Patrol raid nearby.",
+      "publishedAt": "2026-12-27T22:00:19.000Z",
+      "id": "b1899bbbcb27c3ce719e163a",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "businessNote": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul. Members of the Somali community in Minneapoli…",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+      "excerpt": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
+      "publishedAt": "2026-12-27T22:00:01.000Z",
+      "id": "320f72a4338c52b2fbf02ea2",
+      "sourceId": "phys-org",
+      "sourceName": "Phys.org",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "businessNote": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the Univ…",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Vance, Bessent proposed direct Iran talks 'to avoid escalation': report",
+      "url": "https://seekingalpha.com/news/4686756-vance-bessent-proposed-direct-iran-talks-to-avoid-esclation?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T21:46:17.000Z",
+      "id": "fd677f39b7d9d746a470a5fa",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Vance, Bessent proposed direct Iran talks 'to avoid escalation': report",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
       "title": "Will Serbia’s New Government Take On Russia?",
       "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "excerpt": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-      "publishedAt": "2026-12-27T16:54:42.000Z",
+      "excerpt": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges. An aerial view of damage from the Dec. 12 explosions at a factory in Baric, Serbia, which killed at least 20 people. Western intelligence officials say Russia was responsible.",
+      "publishedAt": "2026-12-27T21:30:22.000Z",
       "id": "81bab98ff8553c492e04c26d",
       "sourceId": "nyt-world",
       "sourceName": "NYT World",
@@ -87,8 +574,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "塞尔维亚新政府会与俄罗斯对抗吗？",
-      "businessNote": "周日的选举很可能将开启塞尔维亚的新政治秩序。对莫斯科轰炸塞尔维亚工厂的指控将成为其面临的首批挑战之一。",
+      "summaryZh": "Will Serbia’s New Government Take On Russia?",
+      "businessNote": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges. An aerial view of damage from the Dec. 12 expl…",
       "importance": 3,
       "tags": [
         "政策与监管"
@@ -96,10 +583,52 @@
       "aiEnriched": false
     },
     {
+      "title": "Lexus Offers a Luxury Smell to Help Justify Premium Pricing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/lexus-offers-a-luxury-smell-to-help-justify-premium-pricing",
+      "excerpt": "That new-car smell may fade after a few weeks, but luxury auto brands are offering a range of perfumed scents to give their vehicles a fresh whiff long after they’ve left the dealership.",
+      "publishedAt": "2026-12-27T21:30:00.000Z",
+      "id": "28d115d90e413807e6c2e268",
+      "sourceId": "bloomberg-industries",
+      "sourceName": "Bloomberg Industries",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Lexus Offers a Luxury Smell to Help Justify Premium Pricing",
+      "businessNote": "That new-car smell may fade after a few weeks, but luxury auto brands are offering a range of perfumed scents to give their vehicles a fresh whiff long after they’ve left the dealership.",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump faces pushback on potential Cuba action as Navy warship off coast",
+      "url": "https://seekingalpha.com/news/4686755-trump-faces-pushback-potential-cuba-action-navy-warship-off-coast?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T21:07:54.000Z",
+      "id": "5b170e9ffb574a146a8088cc",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Trump faces pushback on potential Cuba action as Navy warship off coast",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
       "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
       "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
       "excerpt": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out. Concertgoers on Saturday at Yaoundé Military Stadium in Cameroon, where a deadly crowd crush took place.",
-      "publishedAt": "2026-12-27T16:44:42.000Z",
+      "publishedAt": "2026-12-27T21:06:46.000Z",
       "id": "1ba1cba116206aebe17567d2",
       "sourceId": "nyt-world",
       "sourceName": "NYT World",
@@ -117,23 +646,254 @@
       "aiEnriched": false
     },
     {
-      "title": "Christmas Sunday Special",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-      "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)",
-      "publishedAt": "2026-12-27T16:44:22.000Z",
-      "id": "a4bde72225eecbe9065f1dc1",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
+      "title": "A Quest to Undo Extinction",
+      "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+      "excerpt": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "publishedAt": "2026-12-27T20:31:08.000Z",
+      "id": "4453ed12a1f5d20a900001ca",
+      "sourceId": "nyt-world",
+      "sourceName": "NYT World",
+      "section": "policy",
       "lang": "en",
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "圣诞节周日特惠",
-      "businessNote": "市场收盘后，新闻并不会停止。主持人David Gura、Christina Ruffini和Lisa Mateo从纽约现场直播，为周末的头条新闻提供清晰的解读、背景信息和一点幽默。《禁运》作者兼记者 Philip D……将一同参与节目。",
+      "summaryZh": "A Quest to Undo Extinction",
+      "businessNote": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+      "url": "https://seekingalpha.com/news/4686754-trump-says-chip-bill-would-lead-inevitable-chinese-attack-taiwan?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-27T20:26:50.000Z",
+      "id": "936d1e027e749fe88a33c4b6",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+      "businessNote": "",
       "importance": 3,
       "tags": [
         "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+      "excerpt": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+      "publishedAt": "2026-12-27T20:20:01.000Z",
+      "id": "b619e7e41460d299dc66a3fd",
+      "sourceId": "phys-org",
+      "sourceName": "Phys.org",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "businessNote": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "excerpt": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border. Fighters with the paramilitary Rapid Support Forces in Sudan’s Darfur region in November.",
+      "publishedAt": "2026-12-27T19:34:21.000Z",
+      "id": "a9fca5e604be78a524aae963",
+      "sourceId": "nyt-world",
+      "sourceName": "NYT World",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "businessNote": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border. Fighters with the paramilitary Rapid Support Forces in Sudan’s Darfur region in Nov…",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+      "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+      "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+      "publishedAt": "2026-12-27T19:20:12.000Z",
+      "id": "a1c38556d1aadff27e538472",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+      "businessNote": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+      "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+      "excerpt": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction. Lawyers at Williams & Connolly did not give an explanation for withdrawing as Ms. Holmes’s counsel.",
+      "publishedAt": "2026-12-27T19:07:38.000Z",
+      "id": "674b5df95a73bb37cbe380c5",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+      "businessNote": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction. Lawyers at Williams & Connolly did not give an explanation for withdrawing as…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "excerpt": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "id": "72299042538196c47be53fbc",
+      "sourceId": "financial-times",
+      "sourceName": "Financial Times",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "businessNote": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "excerpt": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care. Alfonso, who has temporary protected status as an immigrant from El Salvador, was a welder who now has pulmonary fibrosis along with other conditions. He no longer qualifies for benefits under new eligibility rules.",
+      "publishedAt": "2026-12-27T18:52:02.000Z",
+      "id": "4f50cf2083958394effa4315",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "businessNote": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care. Alfonso, who has temporary protected status as an immigrant from E…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+      "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+      "excerpt": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
+      "publishedAt": "2026-12-27T18:38:12.000Z",
+      "id": "7029592b3822b3efa6930ed9",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+      "businessNote": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Cruise holidays are bigger than ever",
+      "url": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+      "excerpt": "Supersize vessels are luring ever more passengers",
+      "publishedAt": "2026-12-27T17:53:34.000Z",
+      "id": "61716995f76e462bae9d31e7",
+      "sourceId": "economist-business",
+      "sourceName": "The Economist · Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Cruise holidays are bigger than ever",
+      "businessNote": "Supersize vessels are luring ever more passengers",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Can America beat China in open AI models?",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "excerpt": "Amazon, Nvidia and others are taking up the fight",
+      "publishedAt": "2026-12-27T17:29:32.000Z",
+      "id": "eb78dec69a478d9439e1a797",
+      "sourceId": "economist-business",
+      "sourceName": "The Economist · Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "Can America beat China in open AI models?",
+      "businessNote": "Amazon, Nvidia and others are taking up the fight",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "excerpt": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "id": "33810b54897833f95dfa5a70",
+      "sourceId": "financial-times",
+      "sourceName": "Financial Times",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "AI debt insurance cost surges to record level",
+      "businessNote": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -156,6 +916,27 @@
       "importance": 3,
       "tags": [
         "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/-avengers-doomsday-tops-box-office-over-christmas-holiday",
+      "excerpt": "Walt Disney Co’s Avengers: Doomsday led the box office for the second weekend in a row, taking in $118 million in domestic ticket receipts, a big number overall, but less than some estimates.",
+      "publishedAt": "2026-12-27T16:39:02.000Z",
+      "id": "85b1b65f0ed74390bd7a33f4",
+      "sourceId": "bloomberg-industries",
+      "sourceName": "Bloomberg Industries",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday",
+      "businessNote": "Walt Disney Co’s Avengers: Doomsday led the box office for the second weekend in a row, taking in $118 million in domestic ticket receipts, a big number overall, but less than some estimates.",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -265,48 +1046,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Bank of Israel Governor Amir Yaron stepping down early",
-      "url": "https://seekingalpha.com/news/4686751-bank-of-israel-governor-amir-yaron-stepping-down-early?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T15:54:20.000Z",
-      "id": "a65b229acec263c797f67ef3",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "以色列银行行长阿米尔·亚龙提前卸任",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-      "excerpt": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China. A U.S. Air Force B-1 bomber at an airfield in the United Kingdom earlier this year.",
-      "publishedAt": "2026-12-27T15:53:20.000Z",
-      "id": "ae2aca03c00e80fb2f0d501e",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "秘密报告发现空军对伊朗战争毫无准备",
-      "businessNote": "这项由空军委托进行的研究指出了在冲突最初几周中存在的种种失误，并警告称，如果不加以纠正，美国在与中国的任何战争中都将处于弱势。一架美国空军B-1轰炸机在机场……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Chile to Review Anglo-Codelco Copper Deal After Mine Spills",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/chile-to-review-anglo-codelco-copper-deal-after-mine-spills",
       "excerpt": "Chilean authorities will review a copper mine integration agreement between Anglo American Plc and state-owned Codelco following an environmental crisis that has contaminated waterways supplying Santiago.",
@@ -324,27 +1063,6 @@
       "importance": 3,
       "tags": [
         "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-      "excerpt": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn. Right wing protesters shoot fireworks at the police and the press during an anti-government demonstration in Tel Aviv on Saturday.",
-      "publishedAt": "2026-12-27T15:36:35.000Z",
-      "id": "321673a2c776ed3698d65f88",
-      "sourceId": "nyt-world",
-      "sourceName": "NYT World",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "内塔尼亚胡引发的动荡对以色列新政府构成早期考验",
-      "businessNote": "加迪·艾森科特（Gadi Eisenkot）两周前成为以色列的新领导人，誓言在多年的战争后迎来稳定。他的对手现在在反对派阵营，表示他将在每一个关键时刻与之抗争。右翼抗议者向警察和媒体发射烟花……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
       ],
       "aiEnriched": false
     },
@@ -370,71 +1088,6 @@
       "aiEnriched": false
     },
     {
-      "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
-      "url": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-      "excerpt": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount. David Corenswet in “Mr. Irrelevant.” Hollywood studios once favored films with an emotional uplift, but now lean more toward spectacle.",
-      "publishedAt": "2026-12-27T15:19:15.000Z",
-      "id": "3d3db373ffd0963ddd6e6b79",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "“无关紧要先生”揭示了关于好莱坞新国王大卫·埃利森的哪些信息",
-      "businessNote": "《无名先生》展现了华纳兄弟和派拉蒙的掌门人、热爱大片的戴维·埃利森的另一面。大卫·科伦斯韦特在《Mr. Irrelevant”中饰演。好莱坞制片公司曾偏爱具有情感鼓舞作用的电影，但现在更倾向于……",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T15:05:27.000Z",
-      "id": "00cb2bc15e54cf8681f12932",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "Model_Citizens：第40届混沌通信大会",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T15:02:38.000Z",
-      "id": "eee27f571bfeb08a2bf421e8",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "收起梯子，封锁未来",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
       "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
       "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
@@ -452,134 +1105,6 @@
       "importance": 3,
       "tags": [
         "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-      "excerpt": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261227_142608_Bitcoin_Rallies_Near_50_000_as_ChatGPT_Memory_Raises_Privac.mp4 (Source: Bloomberg)",
-      "publishedAt": "2026-12-27T14:52:45.000Z",
-      "id": "8e112463bb416b236b5956a6",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "ChatGPT的记忆功能引发隐私担忧",
-      "businessNote": "彭博社的Davey Alba做客《彭博周末》，讨论她关于ChatGPT的记忆功能如何保留敏感个人信息的报道，包括有关用户健康和人际关系的信息，这引发了人们对隐私的……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Food and Dining Trends to Watch in 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-      "excerpt": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurgence of upscale buffets in the GLP-1 era, how rising beef prices could boost chicken’s popularity and the growing appeal of experiential dining. (Source: Bloomberg)",
-      "publishedAt": "2026-12-27T13:59:22.000Z",
-      "id": "6b8167685fb65dbf99a17967",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "2027年值得关注的餐饮趋势",
-      "businessNote": "《彭博商业周刊》美食版编辑Kate Krader做客《彭博周末版》，讨论预计将影响2027年的食品和餐饮趋势，包括对蛋白质、膳食纤维和注重健康产品的需求不断增长。在与David Gura的对话中，Chri……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T13:45:12.000Z",
-      "id": "4802b0d1fa08ce70e24e5be0",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "Tinyapps.org：适用于Windows和Mac的<1.44MB软件目录",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "In Yemen, an Ancient Port City Girds for War",
-      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-      "excerpt": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-      "publishedAt": "2026-12-27T13:35:15.000Z",
-      "id": "291dde14f3d1e0b5cb0d7f88",
-      "sourceId": "nyt-world",
-      "sourceName": "NYT World",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "也门一座古老的港口城市正为战争严阵以待",
-      "businessNote": "亚丁长期以来一直是帝国和商人青睐之地。如今，随着与伊朗结盟的胡塞武装分子步步逼近，亚丁的居民人心惶惶。",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T13:29:24.000Z",
-      "id": "460595537776b91b563a8f47",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "英伟达的人工智能芯片占全球EUV产能的6–9%，高于2023年的1%",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "excerpt": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record. Jagadeesh Moodera, an M.I.T. physicist, looking through a magnifying glass at a prototype of a superconducting chip held by his collaborator Alessandro Lodesani in Cambridge, Mass.",
-      "publishedAt": "2026-12-27T13:25:20.000Z",
-      "id": "5bc872e57feedc5df9ce550c",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "可能塑造美国科学未来的鲜为人知的联邦计划",
-      "businessNote": "X-Labs为极具雄心的想法向研究人员提供大奖。尽管该机构的过往表现不佳，但一些科学家仍对这种打破现状的替代方案表示欢迎。麻省理工学院物理学家Jagadeesh Moodera正透过放大镜……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
       ],
       "aiEnriched": false
     },
@@ -649,44 +1174,23 @@
       "aiEnriched": false
     },
     {
-      "title": "Hydropower crunch opens new faultline in US-Canada relations",
-      "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
-      "excerpt": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
-      "publishedAt": "2026-12-27T11:00:00.000Z",
-      "id": "2e5a3aa867f99138c43d36b4",
-      "sourceId": "financial-times",
-      "sourceName": "Financial Times",
-      "section": "business",
+      "title": "How Much Does YouTube Pay? Revenue, Views, and Channel Value",
+      "url": "https://empireflippers.com/how-much-does-youtube-pay/",
+      "excerpt": "See how YouTube earnings, views and monetization affect channel value, and what buyers check before buying a monetized YouTube channel. The post How Much Does YouTube Pay? Revenue, Views, and Channel Value appeared first on Empire Flippers .",
+      "publishedAt": "2026-12-27T10:57:24.000Z",
+      "id": "e6ee8c6a1494331ed961a8ae",
+      "sourceId": "empire-flippers",
+      "sourceName": "Empire Flippers",
+      "section": "blindspot",
       "lang": "en",
       "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "水电危机在美加关系中开辟了新的裂痕",
-      "businessNote": "在新英格兰，由于长时间的干旱和极寒天气影响了加拿大的电力供应，公用事业公司纷纷抱怨不公。",
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "How Much Does YouTube Pay? Revenue, Views, and Channel Value",
+      "businessNote": "See how YouTube earnings, views and monetization affect channel value, and what buyers check before buying a monetized YouTube channel. The post How Much Does YouTube Pay? Revenue, Views, and Channel Value appeared first on Empire Flippers…",
       "importance": 3,
       "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "What if we all lived to 120?",
-      "url": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
-      "excerpt": "Four extra decades would reshape work, wealth — and the family Christmas",
-      "publishedAt": "2026-12-27T11:00:00.000Z",
-      "id": "6cf95e4f8291e804ee734245",
-      "sourceId": "financial-times",
-      "sourceName": "Financial Times",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "如果我们都能活到120岁，会怎么样？",
-      "businessNote": "多活四十年将重塑工作、财富——以及家庭圣诞节",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
+        "反茧房盲盒 · 隐形生意与真实交易"
       ],
       "aiEnriched": false
     },
@@ -713,153 +1217,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-      "excerpt": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-      "publishedAt": "2026-12-27T10:01:57.000Z",
-      "id": "30acd83cfcc168157d892eaf",
-      "sourceId": "nyt-world",
-      "sourceName": "NYT World",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "温暖天气扰乱秘鲁的土豆收成，迫使餐厅限量供应",
-      "businessNote": "温暖的天气在圣诞节前扰乱了秘鲁的土豆收成，迫使利马的鸡肉餐厅改变或定量供应薯条。",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "How Mike Johnson Elevated a Christian Worldview",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html",
-      "excerpt": "The outgoing Republican speaker, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism. Speaker of the House Mike Johnson speaks at Rededicate 250: A National Jubilee of Prayer, Praise & Thanksgiving, an event billed as a celebration of America’s Christian history in Washington in May.",
-      "publishedAt": "2026-12-27T10:01:48.000Z",
-      "id": "4ec654f9f8e2db3063c15465",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "迈克·约翰逊是如何提升基督教世界观的",
-      "businessNote": "即将卸任的共和党议长是一位福音派基督徒，他利用自己的职位来推行一种被一些人称为基督教民族主义的世界观。众议院议长迈克·约翰逊在“Rededicate 250：全国祈祷、赞美与感恩禧年”活动上发表讲话……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Emma Grede Is Not a ‘People Pleaser’",
-      "url": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
-      "excerpt": "The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice. Celebrity-led brands can be fleeting, but Emma Grede has helped start two that have maintained their relevance.",
-      "publishedAt": "2026-12-27T10:01:21.000Z",
-      "id": "d1535e2e2e1d6b11e3d26537",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "Emma Grede 不是一个“讨好别人的人”",
-      "businessNote": "这位企业家与卡戴珊家族成员共同创立了Skims和Good American，因其直言不讳、有时颇具争议的商业建议而声名远扬。名人主导的品牌可能昙花一现，但Emma Grede帮助创立了两个……",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Trump Officials Advance Effort to Disempower Inspectors General",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html",
-      "excerpt": "The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general, who are charged with rooting out internal fraud and waste. Inspectors General Cheryl L. Mason and Stephen H. Ravas",
-      "publishedAt": "2026-12-27T10:01:19.000Z",
-      "id": "0a01b668edce55f65e5f7bf3",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "特朗普政府官员加紧努力，削弱监察长权力",
-      "businessNote": "特朗普政府被指控干预一个机构的领导层选举，该机构负责监督监察长的工作，而监察长则负责杜绝内部欺诈和浪费行为。监察主任谢丽尔·L·梅森和斯蒂芬·H·拉瓦斯",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-      "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-      "excerpt": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers. Lee Eisenberg, left, and Joey Boukadakis, founders of the Writers’ Room, at Mr. Eisenberg’s home in Los Angeles.",
-      "publishedAt": "2026-12-27T10:00:41.000Z",
-      "id": "9960a98e50fc90acdce7d576",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "面对电视行业萎缩的编剧找到了新归宿：广告业",
-      "businessNote": "随着流媒体和行业整合挤压电视行业的工作岗位，好莱坞编剧开始为家电和应用程序制造商集思广益，策划广告。Writers’ Room的创始人李·艾森伯格（左）和乔伊·布卡达基斯在艾森伯格先生位于洛杉矶的家中。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "excerpt": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-      "publishedAt": "2026-12-27T08:19:36.000Z",
-      "id": "e66f4d2006d036e5789517b0",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "俄罗斯正努力恢复北极重要港口的供暖和供水",
-      "businessNote": "在一次重大停电导致北极港口城市杜丁卡在严寒天气下基本服务中断近一周后，俄罗斯正努力全面恢复该市的供暖和供水。",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
-      "url": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-27T07:43:56.000Z",
-      "id": "542c862991cf798d03418b05",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "迈克尔·伯里对Netflix的增长表示担忧；在Nvidia遭遇困境之际看好博通",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Tower of HN",
       "url": "https://www.producthunt.com/products/tower-of-hn",
       "excerpt": "Walk into Hacker News and hear the comments out loud Discussion | Link",
@@ -877,90 +1234,6 @@
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Botswana Minister on De Beers and Diamond Outlook",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-      "excerpt": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking with Jennifer Zabasajja on Bloomberg's Next Africa, Kenewendo explains how Botswana hopes to leverage De Beers' research and technology to expand into manufacturing, information technology and data centers. She also discusses efforts to revive demand for natural diamonds and plans to diversify the country's mining sector through copper, uranium, manganese and other minerals. (Source: Bloomberg)",
-      "publishedAt": "2026-12-27T05:00:32.000Z",
-      "id": "e85eabf136846c1fb9d2ba15",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "博茨瓦纳部长谈德比尔斯和钻石前景",
-      "businessNote": "随着天然钻石行业面临结构性变革以及来自更便宜的实验室培育替代品的竞争日益激烈，博茨瓦纳正寻求增加其在戴比尔斯（De Beers）的持股比例。矿产和能源部长博戈洛·乔伊·肯尼文多（Bogolo Joy Kenewendo）表示，政府……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
-      "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
-      "excerpt": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
-      "publishedAt": "2026-12-27T05:00:20.000Z",
-      "id": "c5a055bf4603fa5762a350e2",
-      "sourceId": "financial-times",
-      "sourceName": "Financial Times",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "奶牛监测和“首席氛围官”：企业如何拥抱人工智能",
-      "businessNote": "这一年，企业都在炫耀自己如何运用这项技术，从更快乐的鸡到更友善的员工，不一而足。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-      "excerpt": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-      "publishedAt": "2026-12-27T05:00:20.000Z",
-      "id": "60cf8db0be9499f8c0cf53a0",
-      "sourceId": "financial-times",
-      "sourceName": "Financial Times",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "华尔街的价值股以数十年来最大的幅度超越成长股",
-      "businessNote": "随着人工智能行情的回落，被视为抵御经济衰退的股票大幅上涨",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-      "excerpt": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
-      "publishedAt": "2026-12-27T04:15:02.000Z",
-      "id": "823150d3b77f06224f05a688",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "中国股市团体呼吁协调支持：报告",
-      "businessNote": "中国证券业协会的一份报告提议，在股市出现异常波动时期，由国家支持的稳定基金与央行流动性工具加强协调，以稳定股市。证券时报……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
       ],
       "aiEnriched": false
     },
@@ -1007,6 +1280,52 @@
       "aiEnriched": false
     },
     {
+      "title": "An ultrashort DNA fluorogenic aptamer as a reporter for diverse sensing applications",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774966v1?rss=1",
+      "excerpt": "Fluorogenic aptamers (FAPs) provide genetically or chemically programmable fluorescence reporters, but the toolbox is dominated by RNA aptamers. The few DNA FAPs (D-FAPs) available, such as Lettuce (46 nt) and 02a (54 nt), are long, which limits how they can be built into DNA-based sensing mechanisms. Here, we report Pomelo, a family of D-FAPs isolated by SELEX that activates TO1-biotin. Truncation of Pomelo produced two complementary reporter formats: Pomelo-i, a 36-nt compact scaffold for split and structure-switching sensors, and sPomelo, a 19-nt reporter whose TO1-biotin complex emits at 525 nm, a color distinct from those of existing D-FAP/fluorogen pairs. Pomelo-i enabled the detection of nucleic acids and a small-molecule target. At 19 nucleotides, sPomelo replaced dual-labeled FRET reporters in strand-displacement aptasensors for protein and glucose detection with comparable limits of detection. The sPomelo reporter was further coupled to a Li-activated DNAzyme, extending its u",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "id": "9c7e6743222e21c75a5aec2f",
+      "sourceId": "biorxiv-bioeng",
+      "sourceName": "bioRxiv · Bioengineering",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [
+        "synbio"
+      ],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "An ultrashort DNA fluorogenic aptamer as a reporter for diverse sensing applications",
+      "businessNote": "Fluorogenic aptamers (FAPs) provide genetically or chemically programmable fluorescence reporters, but the toolbox is dominated by RNA aptamers. The few DNA FAPs (D-FAPs) available, such as Lettuce (46 nt) and 02a (54 nt), are long, which…",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774789v1?rss=1",
+      "excerpt": "Encapsulation of insulin-producing {beta}-cells in alginate hydrogel beads may enable long-term glycemic control in patients with Type 1 diabetes (T1D), mitigating the need for immunosuppressive treatment. Here, we report ~1 mm-sized beads with sulfated alginate (SA) or intermediate G alginate (IntG) restored glycemic control in both immunocompetent (C57BL/6J) and immunocompromised (nude) mice by providing sustained immunoprotection of encapsulated rat pancreatic islets. SA supported the transplanted islet function for the study duration of 120 days, shown through normalized blood glucose as well as normal serum C-peptide concentrations and glucose-responsive islets at the end of the study. IntG enabled glycemic control for up to 50 days in both mouse models. Precipitates of hydroxyapatite formed inside the beads likely caused the loss of islet function, therein requiring further studies on the long-term therapeutic efficacy of this bead type. Both alginate formulations elicited minima",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "id": "f298cac5b7576630058c817b",
+      "sourceId": "biorxiv-bioeng",
+      "sourceName": "bioRxiv · Bioengineering",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [
+        "synbio"
+      ],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice",
+      "businessNote": "Encapsulation of insulin-producing {beta}-cells in alginate hydrogel beads may enable long-term glycemic control in patients with Type 1 diabetes (T1D), mitigating the need for immunosuppressive treatment. Here, we report ~1 mm-sized beads…",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
       "title": "Brazil swelters under intense Christmas Day heat wave",
       "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
       "excerpt": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
@@ -1024,90 +1343,6 @@
       "importance": 3,
       "tags": [
         "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-      "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-      "excerpt": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-      "publishedAt": "2026-12-26T20:52:43.000Z",
-      "id": "637085cf027fb42ce9a204b4",
-      "sourceId": "phys-org",
-      "sourceName": "Phys.org",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "厄瓜多尔发生与厄尔尼诺现象相关的洪灾和山体滑坡，造成17人死亡",
-      "businessNote": "厄瓜多尔政府官员周五表示，与厄尔尼诺天气现象有关的暴雨引发的强洪灾和山体滑坡已造成至少17人死亡。",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
-      "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-      "excerpt": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
-      "publishedAt": "2026-12-26T20:52:03.000Z",
-      "id": "11337c0b3f4250e007083054",
-      "sourceId": "phys-org",
-      "sourceName": "Phys.org",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "宇航员将进行第二次太空行走，更换国际空间站的冷却泵",
-      "businessNote": "周日，国际空间站上的两名宇航员将进行第二次太空行走，继续更换轨道实验室上的一台故障冷却泵。",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion. Mr. Rubio speaking on Pnyx hill, where ancient Athenians held democratic assemblies, with the Parthenon in the background, in Athens on Oct. 7.",
-      "publishedAt": "2026-12-26T20:18:07.000Z",
-      "id": "c620e5cf880262a3933b0ef2",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "鲁比奥从历史中找到了美国新帝国主义的蓝图",
-      "businessNote": "国务卿马可·卢比奥宣扬一种保守主义观点，即只有当西方国家为其征服和扩张的历史感到自豪时，它们才能采取行动。鲁比奥先生在彭忒利丘陵上发表演讲，古雅典人曾在这里举行民主集会……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Gold to bounce back in 2027 after record selloff: FT survey",
-      "url": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-26T19:25:10.000Z",
-      "id": "e17e44ebed50b4e2cd570528",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "《金融时报》调查：创纪录抛售潮后，黄金将于2027年反弹",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
       ],
       "aiEnriched": false
     },
@@ -1133,27 +1368,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Renault says no driving of certain Alpine A390s due to fire risk",
-      "url": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-26T17:46:31.000Z",
-      "id": "38b99c8ad4ad985d27ed8b2c",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "雷诺表示，由于存在火灾风险，某些Alpine A390车型不得上路行驶",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "whatthefuck.in",
       "url": "https://www.producthunt.com/products/whatthefuck-in",
       "excerpt": "Everyday things, cut in half. A new chart every day. Discussion | Link",
@@ -1167,31 +1381,10 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "whatthefuck.in",
-      "businessNote": "日常事物，一剖为二。每天一张新图表。讨论 | 链接",
+      "businessNote": "Everyday things, cut in half. A new chart every day. Discussion | Link",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
-      "url": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-26T16:41:57.000Z",
-      "id": "743932c82db8c3f372d4a422",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "拜耳面临对72.5亿美元的草甘膦和解金提出质疑的上诉",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
       ],
       "aiEnriched": false
     },
@@ -1217,44 +1410,46 @@
       "aiEnriched": false
     },
     {
-      "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
-      "url": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-26T15:45:41.000Z",
-      "id": "dc037cc09f2f5d51fdc60a9f",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "Rogers称客户数据在网络攻击中泄露：加拿大新闻社",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
       "excerpt": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
       "publishedAt": "2026-12-26T15:35:16.000Z",
       "id": "aa8fa1be1522c85dbe86f2d9",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
+      "sourceId": "nyt-tech",
+      "sourceName": "NYT Technology",
+      "section": "tech",
+      "subGroup": "ai",
       "lang": "en",
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Nvidia最古老的盟友Super Micro如何成为中国芯片走私的后门",
-      "businessNote": "Super Micro已成为英伟达的负担，使其更深地卷入对向中国买家销售价值25亿美元的服务器和受限芯片的调查。",
+      "summaryZh": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "businessNote": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
       "importance": 3,
       "tags": [
-        "商业与产业"
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees. A screenshot of a video game environment that was built by Open A.I. agents to host a virtual wedding.",
+      "publishedAt": "2026-12-26T15:31:45.000Z",
+      "id": "0df2c47d846af37dc13f6ec3",
+      "sourceId": "nyt-tech",
+      "sourceName": "NYT Technology",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "businessNote": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees. A screenshot of a video game environment that was built by Open A.I. agents to host a virtual w…",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
       ],
       "aiEnriched": false
     },
@@ -1378,7 +1573,7 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "KineForge Walker",
-      "businessNote": "在浏览器中观看小机器人学习走路的直播讨论 | 链接",
+      "businessNote": "Watch a small robot learn to walk, live in your browser Discussion | Link",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1516,28 +1711,6 @@
       "aiEnriched": false
     },
     {
-      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
-      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-      "excerpt": "“You shouldn’t overbeat scrambled eggs.”",
-      "publishedAt": "2026-12-25T11:00:16.000Z",
-      "id": "81484ae36cf610609372a009",
-      "sourceId": "nyt-tech",
-      "sourceName": "NYT Technology",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "《你可以看到一切》剧透指南【重播】",
-      "businessNote": "“不应该过度搅拌炒鸡蛋。”",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "excerpt": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
@@ -1636,7 +1809,7 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "第二十四届跨盈年度B2B营销高管峰会2027（CC2027）将于1月20-22日在上海举办",
-      "businessNote": "人工智能时代的B2B营销人员：效率第一还是体验第一 […]",
+      "businessNote": "AI ERA B2B MARKETERS: Efficiency First or Experience Fi […]",
       "importance": 3,
       "tags": [
         "全球贸易与供应链"
@@ -1929,11 +2102,11 @@
       "aiEnriched": false
     },
     {
-      "title": "九目化学｜向不特定合格投资者公开发行股票并在北京证券交易所上市网上路演公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747756.PDF",
+      "title": "九目化学｜盈利预测报告及审核报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747775.PDF",
       "excerpt": "",
       "publishedAt": "2026-12-24T16:00:00.000Z",
-      "id": "763d39ffee8a2448a2dfe3ff",
+      "id": "0f373636387d672150e0daa5",
       "sourceId": "cninfo-ipo",
       "sourceName": "巨潮资讯 · 新股",
       "section": "business",
@@ -1941,7 +2114,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "九目化学｜向不特定合格投资者公开发行股票并在北京证券交易所上市网上路演公告",
+      "summaryZh": "九目化学｜盈利预测报告及审核报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -2035,28 +2208,6 @@
       "paywalled": true,
       "summaryZh": "Ionis退出Wainua协议，阿斯利康将遭受3.74亿美元的损失",
       "businessNote": "Ionis Pharmaceuticals详细阐述了其退出Wainua的条款。Wainua是该公司与阿斯利康（AstraZeneca）共同开发和销售的基因沉默罕见病药物，该药物在临床试验中遭遇了惨痛的失败……",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Have You Found These Features in Your Phone’s Web Browser?",
-      "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
-      "excerpt": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them. As shown here on an iPad, Google Chrome offers several ways to personalize the browser window with visual themes and preferred content.",
-      "publishedAt": "2026-12-24T10:02:22.000Z",
-      "id": "a911021cb8a7cb09cace81e1",
-      "sourceId": "nyt-tech",
-      "sourceName": "NYT Technology",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "您是否在手机的网页浏览器中找到了这些功能？",
-      "businessNote": "Google Chrome 和 Apple 的 Safari 在最近的更新中获得了新功能，但您需要知道在哪里可以找到它们。正如此处在 iPad 上所示，Google Chrome 提供了多种方式，让您可以使用视觉主题和……来个性化浏览器窗口。",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -2928,7 +3079,7 @@
       "aiEnriched": false
     },
     {
-      "title": "What to read, watch, and play this holiday if you’re into clean energy",
+      "title": "What to read, watch, and play this holiday season if you’re into clean energy",
       "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
       "excerpt": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink your teeth into. Well, look no further: Our editors and…",
       "publishedAt": "2026-12-23T08:30:00.000Z",
@@ -2941,8 +3092,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "如果您对清洁能源感兴趣，这个假期可以读什么、看什么、玩什么",
-      "businessNote": "2026年终于即将画上句号。对我们中的许多人来说，这意味着一个假期——比平时多一点空闲时间。如果您和Canary Media团队（也就是一群清洁能源极客）一样，您可能正在寻找一些与脱碳有关的东西……",
+      "summaryZh": "What to read, watch, and play this holiday season if you’re into clean energy",
+      "businessNote": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonizati…",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -3078,29 +3229,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Median Nerve Microvascularity Across Wrist Positions: A Superb Microvascular Imaging Study",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774278v1?rss=1",
-      "excerpt": "Background: To quantify intraneural vascularity in healthy individuals using Superb Microvascular Imaging (SMI), implement a human-in-the-loop workflow, and characterize the vascular index (VI) across wrist positions and hand dominance. Methods: Twelve healthy adults underwent bilateral 24-MHz longitudinal SMI of the median nerve at nine wrist positions from 40 degrees of extension to 40 degrees of flexion. The nerve was analyzed frame by frame using the Medical Segment Anything Model 2, and the color-coded pixels within the nerve mask were summarized as VI. Nonparametric repeated-measures analyses were conducted. Results: All 216 hand-position recordings were processed, and vascular signals were detected in every participant. Median VI ranged from 0.171% to 0.513% in the left hand and from 0.401% to 0.597% in the right hand. The global difference among the 18 hand-position combinations was not significant (chi-square(17) = 24.33, p = 0.111; Kendall's W = 0.119). Dominant and non-domin",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "id": "ac53d7678433cc18541dbd01",
-      "sourceId": "biorxiv-bioeng",
-      "sourceName": "bioRxiv · Bioengineering",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [
-        "synbio"
-      ],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "不同腕关节位置的正中神经微血管性：一项出色的微血管成像研究",
-      "businessNote": "背景：使用Superb微血管成像（SMI）对健康个体神经内血管分布进行定量分析，实施人机协同工作流程，并对不同腕部位置和惯用手情况下的血管指数（VI）进行表征。",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
       "url": "https://www.nature.com/articles/s41586-026-11569-2",
       "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
@@ -3115,29 +3243,6 @@
       "paywalled": true,
       "summaryZh": "通过碱性酚氧化物稳定有机光伏器件的低功函数",
       "businessNote": "《自然》，在线发表日期：2026年12月23日；doi:10.1038/s41586-026-11569-2 通过碱性酚氧化物稳定有机光伏器件的低功函数",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "A High-Resolution Pulse-Echo Ultrasound Tomography System for Volumetric Breast Imaging",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774287v1?rss=1",
-      "excerpt": "Advances in graphics processing units (GPU) and ultrasound technology now provide the potential to implement advanced processing methods that improve image quality by estimating patient and regionally-specific parameters and integrating these parameters in beamformation. Such improvements are particularly important in breast imaging where alternatives to mammography and MRI are desirable. Here, we present a pulse-echo breast imaging system, combining a programmable GPU-based platform and a 1024-element, 2.5-MHz half-ring array with U-shaped coupling gel and automated elevational scanning, for upright imaging. This configuration enables wide-field volumetric imaging without full water-bath immersion or transmission-based inversion. A unique processing pipeline then combines sparse diverging-wave synthetic-aperture acquisition, RF-domain reverberation suppression, and sound speed estimation to inform and improve beamformation. Sound-speed-corrected beamforming yielded an orientation-aver",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "id": "e0038e4d057e409fccdbb2db",
-      "sourceId": "biorxiv-bioeng",
-      "sourceName": "bioRxiv · Bioengineering",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [
-        "synbio"
-      ],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "用于乳腺容积成像的高分辨率脉冲回波超声断层成像系统",
-      "businessNote": "图形处理单元（GPU）和超声技术的进步，如今为实施先进的处理方法提供了可能性，这些方法通过估算患者和区域特异性参数，并整合……来提高图像质量。",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -3166,11 +3271,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Producing an ethanol-acetate mixture in the syngas-fermenting first stage reduces the pH-control requirements in the yeast-producing second stage of a CO-to-Protein system",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776063v1?rss=1",
-      "excerpt": "C1 gases can be used as a carbon source for microbial protein production. Here, we integrated CO-based gas fermentation (Stage A) with microbial protein production using the yeast Saccharomyces cerevisiae (Stage B). Both ethanol and acetate are promising substrates for yeast, but a mixture of the two has not been explored extensively. We found that yeast utilized ethanol and acetate simultaneously. During continuous cultivation, the ethanol-acetate mixture increased the biomass yield 1.6-fold to 0.45 g/g, from the previously reported 0.28 g/g with acetate as the sole carbon source. A maximum volumetric biomass production rate of 0.21 g/L/h was reached. In addition, co-utilization of ethanol and acetate stabilized the pH, requiring only minimal additions of acid or base for pH control, which is a 28-fold reduction in acid consumption compared to previous studies.",
+      "title": "Median Nerve Microvascularity Across Wrist Positions: A Superb Microvascular Imaging Study",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774278v1?rss=1",
+      "excerpt": "Background: To quantify intraneural vascularity in healthy individuals using Superb Microvascular Imaging (SMI), implement a human-in-the-loop workflow, and characterize the vascular index (VI) across wrist positions and hand dominance. Methods: Twelve healthy adults underwent bilateral 24-MHz longitudinal SMI of the median nerve at nine wrist positions from 40 degrees of extension to 40 degrees of flexion. The nerve was analyzed frame by frame using the Medical Segment Anything Model 2, and the color-coded pixels within the nerve mask were summarized as VI. Nonparametric repeated-measures analyses were conducted. Results: All 216 hand-position recordings were processed, and vascular signals were detected in every participant. Median VI ranged from 0.171% to 0.513% in the left hand and from 0.401% to 0.597% in the right hand. The global difference among the 18 hand-position combinations was not significant (chi-square(17) = 24.33, p = 0.111; Kendall's W = 0.119). Dominant and non-domin",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "id": "6b14073714dffe1399e86e6d",
+      "id": "ac53d7678433cc18541dbd01",
       "sourceId": "biorxiv-bioeng",
       "sourceName": "bioRxiv · Bioengineering",
       "section": "papers",
@@ -3180,8 +3285,8 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "在合成气发酵的第一阶段产生乙醇-乙酸酯混合物，可降低CO-to-Protein系统酵母生产的第二阶段对pH控制的要求。",
-      "businessNote": "C1气体可用作微生物蛋白质生产的碳源。在这里，我们将基于CO的气体发酵（A阶段）与使用酿酒酵母的微生物蛋白生产（B阶段）相结合。乙醇和乙酸盐均……",
+      "summaryZh": "不同腕关节位置的正中神经微血管性：一项出色的微血管成像研究",
+      "businessNote": "背景：使用Superb微血管成像（SMI）对健康个体神经内血管分布进行定量分析，实施人机协同工作流程，并对不同腕部位置和惯用手情况下的血管指数（VI）进行表征。",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -4101,48 +4206,6 @@
       "aiEnriched": false
     },
     {
-      "title": "The ultimate team-bonding disaster",
-      "url": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-      "excerpt": "An independent report into a series of unfortunate incidents",
-      "publishedAt": "2026-12-17T15:02:40.000Z",
-      "id": "b2d342fe2eab58437d8dd3a3",
-      "sourceId": "economist-business",
-      "sourceName": "The Economist · Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "最糟糕的团队凝聚活动",
-      "businessNote": "关于一系列不幸事件的独立报告",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Lindt needs a new boss and a new board",
-      "url": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
-      "excerpt": "At the Swiss chocolatier, Christmas cheer is in short supply",
-      "publishedAt": "2026-12-17T15:02:40.000Z",
-      "id": "557fe27e9faf0fddef34670b",
-      "sourceId": "economist-business",
-      "sourceName": "The Economist · Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "瑞士莲需要一位新总裁和新的董事会",
-      "businessNote": "在瑞士巧克力制造商那里，圣诞节的欢乐气氛并不浓厚",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Why This VC Plans His Exit Before He Even Invests",
       "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
       "excerpt": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company.",
@@ -4680,29 +4743,6 @@
       "briefingVersion": 2
     },
     {
-      "title": "How to Transfer an Amazon Seller Account Safely",
-      "url": "https://empireflippers.com/transfer-amazon-seller-account/",
-      "excerpt": "Learn the safest way to transfer an Amazon seller account, plus what changes in a listing-only transfer vs a full account handoff. The post How to Transfer an Amazon Seller Account Safely appeared first on Empire Flippers .",
-      "publishedAt": "2026-12-02T10:59:50.000Z",
-      "id": "5378677d8c8f92cedfc553ae",
-      "sourceId": "empire-flippers",
-      "sourceName": "Empire Flippers",
-      "section": "blindspot",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "Empire Flippers刊发实操指南，解析了安全转让Amazon卖家账号的具体流程，并对比了仅转让商品列表与整店完整交割的差异。",
-      "businessNote": "该文属于线上资产交易平台的常规运营指引，提示跨境电商并购方在交割前必须厘清平台合规审核与账户权属边界，以防触发封店风险。",
-      "importance": 1,
-      "tags": [
-        "跨境电商",
-        "店铺并购"
-      ],
-      "aiEnriched": true,
-      "briefingVersion": 2
-    },
-    {
       "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
       "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
       "excerpt": "What else reaches back in time besides AI?",
@@ -4751,6 +4791,28 @@
       ],
       "aiEnriched": true,
       "briefingVersion": 2
+    },
+    {
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+      "excerpt": "Plus: CucumberVision!",
+      "publishedAt": "2026-11-16T14:01:15.000Z",
+      "id": "0b0c9df79f2d6f2b267a146a",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "businessNote": "Plus: CucumberVision!",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
     },
     {
       "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -5232,27 +5294,6 @@
       "briefingVersion": 2
     },
     {
-      "title": "The Big Data Center Water Problem",
-      "url": "https://www.asianometry.com/p/the-big-data-center-water-problem",
-      "excerpt": "A datacenter with 15 megawatts of IT capacity is estimated to use about 80-130 million gallons of water each year.",
-      "publishedAt": "2024-11-20T18:01:06.000Z",
-      "id": "6e0d8f9e8bbf7e67d4a96a5d",
-      "sourceId": "asianometry",
-      "sourceName": "Asianometry",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "大数据中心的水问题",
-      "businessNote": "据估计，IT 容量为 15 兆瓦的数据中心每年用水量约为 8000 万至 1.3 亿加仑。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "国务院部门网站",
       "url": "https://www.gov.cn/home/2023-03/29/content_5748953.htm",
       "publishedAt": "",
@@ -5696,11 +5737,11 @@
       "aiEnriched": false
     },
     {
-      "title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "title": "Human reason must prevail to keep AI under control",
+      "url": "https://asia.nikkei.com/spotlight/comment/human-reason-must-prevail-to-keep-ai-under-control",
       "excerpt": "",
       "publishedAt": "",
-      "id": "6a599366bddd74d64804517d",
+      "id": "6b8567a2b22c716d29b67a7a",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5708,7 +5749,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "中国的DeepSeek和Moonshot AI采用华为芯片以减少对Nvidia的依赖",
+      "summaryZh": "Human reason must prevail to keep AI under control",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5764,11 +5805,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Japan's SMFG set to acquire India's Yes Bank",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+      "title": "Japan education minister resigns, second to quit Takaichi cabinet",
+      "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
       "excerpt": "",
       "publishedAt": "",
-      "id": "22d255375b500b7e715cd60f",
+      "id": "a630bf1cb342e4842cbb5b2c",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5776,7 +5817,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "日本三井住友金融集团拟收购印度Yes Bank",
+      "summaryZh": "Japan education minister resigns, second to quit Takaichi cabinet",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5831,11 +5872,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Young Chinese turn back to handwritten notebooks in age of AI",
-      "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai",
+      "title": "Trump says he will let China chip curb bill become law without signing it",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
       "excerpt": "",
       "publishedAt": "",
-      "id": "0b940e1bc97dba1768e1bef5",
+      "id": "04aa910baae71a0468edbea1",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5843,7 +5884,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "在人工智能时代，年轻的中国人重拾手写笔记本",
+      "summaryZh": "Trump says he will let China chip curb bill become law without signing it",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5900,11 +5941,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "Japan automakers double lineup of foreign-built cars sold at home",
-      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+      "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
       "excerpt": "",
       "publishedAt": "",
-      "id": "3d786e8d5c8b8b6b6277eef9",
+      "id": "62c3057420b1fcff123a4b45",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5912,7 +5953,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "日本汽车制造商在国内销售的国外制造汽车阵容翻倍",
+      "summaryZh": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5970,11 +6011,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-      "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown",
+      "title": "A year since truce, Thai cluster bombs still threaten Cambodia",
+      "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
       "excerpt": "",
       "publishedAt": "",
-      "id": "5b4419d6e040ab008f952073",
+      "id": "b1ea63e6079973efd2155de3",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5982,7 +6023,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "土耳其的K-pop风格网红Manifest面临政府打击",
+      "summaryZh": "A year since truce, Thai cluster bombs still threaten Cambodia",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5991,11 +6032,11 @@
       "aiEnriched": false
     },
     {
-      "title": "一批卖家被告！这句“感恩标语”用就封店",
-      "url": "https://www.cifnews.com/article/190841",
+      "title": "巴西税改推迟到 3 月，但 1 月发票照标：别把「延期」读成「免税」",
+      "url": "https://www.cifnews.com/article/190852",
       "publishedAt": "",
       "excerpt": "",
-      "id": "4477b824cc910f78d7318521",
+      "id": "75d4c58c7ad0fe0247e971f6",
       "sourceId": "cifnews",
       "sourceName": "雨果跨境",
       "section": "trade",
@@ -6003,7 +6044,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "一批卖家被告！这句“感恩标语”用就封店",
+      "summaryZh": "巴西税改推迟到 3 月，但 1 月发票照标：别把「延期」读成「免税」",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6037,11 +6078,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "Japan must have immigration debate, not close its doors",
-      "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
+      "title": "US popularity among Japanese falls to record low amid Iran war",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
       "excerpt": "",
       "publishedAt": "",
-      "id": "1295510db7bc174e3eb7401f",
+      "id": "c151b7dae8d1ab0dea9e682e",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -6049,7 +6090,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "日本必须开展移民辩论，而不是关上大门",
+      "summaryZh": "US popularity among Japanese falls to record low amid Iran war",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6058,11 +6099,11 @@
       "aiEnriched": false
     },
     {
-      "title": "安克出手了！700万元假货产业链被捣毁",
-      "url": "https://www.cifnews.com/article/190840",
+      "title": "锦联国际：凭综合实力获“美国海运准时率行业第一”市场地位认证",
+      "url": "https://www.cifnews.com/article/190851",
       "publishedAt": "",
       "excerpt": "",
-      "id": "b7a09f49b27ca348ddd0aa69",
+      "id": "1b705d317c1febc9ebe292e8",
       "sourceId": "cifnews",
       "sourceName": "雨果跨境",
       "section": "trade",
@@ -6070,7 +6111,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "安克出手了！700万元假货产业链被捣毁",
+      "summaryZh": "锦联国际：凭综合实力获“美国海运准时率行业第一”市场地位认证",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6121,7 +6162,7 @@
       "aiEnriched": false
     },
     {
-      "title": "扩内需促消费｜从“领航员”到“孝心生意”：银发消费万亿蓝海如何撬动 银发族的消费潜力正从过去的零散刚需，成长覆盖多个产业的万亿级新蓝海。 26805 12-26 18:27",
+      "title": "扩内需促消费｜从“领航员”到“孝心生意”：银发消费万亿蓝海如何撬动 银发族的消费潜力正从过去的零散刚需，成长覆盖多个产业的万亿级新蓝海。 32974 12-26 18:27",
       "url": "https://www.yicai.com/news/103508106.html",
       "publishedAt": "",
       "excerpt": "",
@@ -6133,7 +6174,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "扩内需促消费｜从“领航员”到“孝心生意”：银发消费万亿蓝海如何撬动 银发族的消费潜力正从过去的零散刚需，成长覆盖多个产业的万亿级新蓝海。 26805 12-26 18:27",
+      "summaryZh": "扩内需促消费｜从“领航员”到“孝心生意”：银发消费万亿蓝海如何撬动 银发族的消费潜力正从过去的零散刚需，成长覆盖多个产业的万亿级新蓝海。 32974 12-26 18:27",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6142,11 +6183,11 @@
       "aiEnriched": false
     },
     {
-      "title": "深交所决定终止高标科技创业板IPO审核",
-      "url": "https://www.jiemian.com/article/15492880.html",
+      "title": "日本首相任命高阶惠美子接任文部科学大臣",
+      "url": "https://www.jiemian.com/article/15494415.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "569e28486b75e026edea6bd3",
+      "id": "d02db44748c8a93bc44a01db",
       "sourceId": "jiemian",
       "sourceName": "界面 · 产经",
       "section": "business",
@@ -6154,7 +6195,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "深交所决定终止高标科技创业板IPO审核",
+      "summaryZh": "日本首相任命高阶惠美子接任文部科学大臣",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6184,11 +6225,11 @@
       "aiEnriched": false
     },
     {
-      "title": "新央企中国特化集团领导班子公布 朱鹏任董事长",
-      "url": "https://companies.caixin.com/2026-12-27/102519415.html",
+      "title": "票房｜贺岁档仅《复仇者联盟5》票房破亿 跨年夜预售票房超4700万元",
+      "url": "https://companies.caixin.com/2026-12-28/102519477.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "2b76dd4587734d3bd4284a7f",
+      "id": "5e14b12a4343e463c7e9cbb5",
       "sourceId": "caixin-business",
       "sourceName": "财新商业",
       "section": "business",
@@ -6196,7 +6237,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "新央企中国特化集团领导班子公布 朱鹏任董事长",
+      "summaryZh": "票房｜贺岁档仅《复仇者联盟5》票房破亿 跨年夜预售票房超4700万元",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6205,7 +6246,7 @@
       "aiEnriched": false
     },
     {
-      "title": "扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费 如何跑出一条文商旅体展深度融合的促消费全新路径？ 23922 12-26 14:05",
+      "title": "扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费 如何跑出一条文商旅体展深度融合的促消费全新路径？ 25317 12-26 14:05",
       "url": "https://www.yicai.com/news/103508075.html",
       "publishedAt": "",
       "excerpt": "",
@@ -6217,7 +6258,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费 如何跑出一条文商旅体展深度融合的促消费全新路径？ 23922 12-26 14:05",
+      "summaryZh": "扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费 如何跑出一条文商旅体展深度融合的促消费全新路径？ 25317 12-26 14:05",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6226,11 +6267,11 @@
       "aiEnriched": false
     },
     {
-      "title": "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制",
-      "url": "https://www.jiemian.com/article/15492878.html",
+      "title": "伊朗称击落一架美军MQM-170无人机",
+      "url": "https://www.jiemian.com/article/15494402.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "b0319dad8610e1cb7444805f",
+      "id": "6e0714fa7ef7288caedd3957",
       "sourceId": "jiemian",
       "sourceName": "界面 · 产经",
       "section": "business",
@@ -6238,7 +6279,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制",
+      "summaryZh": "伊朗称击落一架美军MQM-170无人机",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6268,11 +6309,11 @@
       "aiEnriched": false
     },
     {
-      "title": "卫蓝新能源完成约20亿元Pre-IPO轮融资",
-      "url": "https://companies.caixin.com/2026-12-27/102519411.html",
+      "title": "能源内参｜距黄河不到千米 兰州石化拟新建多个化工装置引争议；新央企中国特化集团领导班子公布 朱鹏任董事长",
+      "url": "https://companies.caixin.com/2026-12-28/102519471.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "e147191bb599f43164614ce2",
+      "id": "4537333fd83c4bb94a148937",
       "sourceId": "caixin-business",
       "sourceName": "财新商业",
       "section": "business",
@@ -6280,7 +6321,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "卫蓝新能源完成约20亿元Pre-IPO轮融资",
+      "summaryZh": "能源内参｜距黄河不到千米 兰州石化拟新建多个化工装置引争议；新央企中国特化集团领导班子公布 朱鹏任董事长",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6289,7 +6330,7 @@
       "aiEnriched": false
     },
     {
-      "title": "娃哈哈下沙基地28日复工？各方暂未达成一致 娃哈哈负责人表示下沙基地于12月28日复工复产，但全体员工未同意复工复产。 11925 12-25 19:45",
+      "title": "娃哈哈下沙基地28日复工？各方暂未达成一致 娃哈哈负责人表示下沙基地于12月28日复工复产，但全体员工未同意复工复产。 12700 12-25 19:45",
       "url": "https://www.yicai.com/news/103507570.html",
       "publishedAt": "",
       "excerpt": "",
@@ -6301,7 +6342,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "娃哈哈下沙基地28日复工？各方暂未达成一致 娃哈哈负责人表示下沙基地于12月28日复工复产，但全体员工未同意复工复产。 11925 12-25 19:45",
+      "summaryZh": "娃哈哈下沙基地28日复工？各方暂未达成一致 娃哈哈负责人表示下沙基地于12月28日复工复产，但全体员工未同意复工复产。 12700 12-25 19:45",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6310,11 +6351,11 @@
       "aiEnriched": false
     },
     {
-      "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
-      "url": "https://www.jiemian.com/article/15492874.html",
+      "title": "极端天气频发，我国加快织密“气候适应”防线",
+      "url": "https://www.jiemian.com/article/15494390.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "4a663a739ab9051d9515373e",
+      "id": "a8f0b760d8e54be7658c6d1c",
       "sourceId": "jiemian",
       "sourceName": "界面 · 产经",
       "section": "business",
@@ -6322,7 +6363,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+      "summaryZh": "极端天气频发，我国加快织密“气候适应”防线",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6331,32 +6372,11 @@
       "aiEnriched": false
     },
     {
-      "title": "十年，你的时间去了哪些平台？丨晚点小数据 12月01日",
-      "url": "https://www.latepost.com/news/dj_detail?id=3834",
+      "title": "1.9亿美元！口服环肽冲向纳斯达克 ，资本重押平台能力 | 口服环肽主题季",
+      "url": "https://www.vbdata.cn/1519111378",
       "publishedAt": "",
       "excerpt": "",
-      "id": "45d56958085d4eb096f4d33d",
-      "sourceId": "latepost",
-      "sourceName": "晚点 LatePost",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "十年，你的时间去了哪些平台？丨晚点小数据 12月01日",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考",
-      "url": "https://www.vbdata.cn/1519111539",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "b4237e163b13ef5cdd15a50b",
+      "id": "f186a8fef6737f696218f0a3",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6364,7 +6384,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考",
+      "summaryZh": "1.9亿美元！口服环肽冲向纳斯达克 ，资本重押平台能力 | 口服环肽主题季",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6373,11 +6393,11 @@
       "aiEnriched": false
     },
     {
-      "title": "2026 TikTok海外电商白皮书+操作步骤",
-      "url": "https://www.fxbaogao.com/detail/5986626",
+      "title": "每日精选研报-20261228",
+      "url": "https://www.fxbaogao.com/detail/5987306",
       "publishedAt": "",
       "excerpt": "",
-      "id": "40cb72a516fc4a79593cd390",
+      "id": "2a5824860fa6754d8692d34c",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6385,7 +6405,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "2026 TikTok海外电商白皮书+操作步骤",
+      "summaryZh": "每日精选研报-20261228",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6415,11 +6435,11 @@
       "aiEnriched": false
     },
     {
-      "title": "这家深圳公司，想用大模型“倾听”大脑",
-      "url": "https://www.vbdata.cn/1519111203",
+      "title": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线",
+      "url": "https://www.vbdata.cn/1519111761",
       "publishedAt": "",
       "excerpt": "",
-      "id": "16f6612abb65643e80fda64d",
+      "id": "3113cc986af25fd2dcb0549b",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6427,7 +6447,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "这家深圳公司，想用大模型“倾听”大脑",
+      "summaryZh": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6436,11 +6456,11 @@
       "aiEnriched": false
     },
     {
-      "title": "呼吸道合胞病毒免疫策略的人群水平影响和真实世界有效性的快速评估",
-      "url": "https://www.fxbaogao.com/detail/5986723",
+      "title": "2026年端侧AI行业研究报告",
+      "url": "https://www.fxbaogao.com/detail/5987831",
       "publishedAt": "",
       "excerpt": "",
-      "id": "1577c60b926adcf10bd9fa2b",
+      "id": "b14cc1a6f8c2cf8d59f931f0",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6448,7 +6468,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "呼吸道合胞病毒免疫策略的人群水平影响和真实世界有效性的快速评估",
+      "summaryZh": "2026年端侧AI行业研究报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6478,11 +6498,11 @@
       "aiEnriched": false
     },
     {
-      "title": "DeeproteoX 全球首发 AchillesFM，推动生物智能在生命健康、药物发现与生物制造领域落地",
-      "url": "https://www.vbdata.cn/1519111537",
+      "title": "虚拟细胞走进药企内网：扰动之心与沐曦股份的“国芯+国模”样本",
+      "url": "https://www.vbdata.cn/1519111536",
       "publishedAt": "",
       "excerpt": "",
-      "id": "32c7580a99f98f71fcf10830",
+      "id": "f17476fb1a0a37d761fae0e1",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6490,7 +6510,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "DeeproteoX 全球首发 AchillesFM，推动生物智能在生命健康、药物发现与生物制造领域落地",
+      "summaryZh": "虚拟细胞走进药企内网：扰动之心与沐曦股份的“国芯+国模”样本",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6499,11 +6519,11 @@
       "aiEnriched": false
     },
     {
-      "title": "锂行业深度系列之二：非洲锂资源：成长有望持续，一体化打开空间",
-      "url": "https://www.fxbaogao.com/detail/5987222",
+      "title": "2026年医疗AI行业研究报告",
+      "url": "https://www.fxbaogao.com/detail/5987830",
       "publishedAt": "",
       "excerpt": "",
-      "id": "1ec394eba693b59a1901a7bc",
+      "id": "8a0aef5a97120ff58b3234d6",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6511,7 +6531,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "锂行业深度系列之二：非洲锂资源：成长有望持续，一体化打开空间",
+      "summaryZh": "2026年医疗AI行业研究报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6541,11 +6561,11 @@
       "aiEnriched": false
     },
     {
-      "title": "首个致幻蘑菇成药治疗抑郁症，有重大审批进展！",
-      "url": "https://www.vbdata.cn/1519111372",
+      "title": "千靶万药：AI多肽闭环向外开放，填补源头创新工具缺口",
+      "url": "https://www.vbdata.cn/1519111540",
       "publishedAt": "",
       "excerpt": "",
-      "id": "de9102f69e6149e31f9edef1",
+      "id": "9a1a0755b67b5309cf3ab30a",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6553,7 +6573,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "首个致幻蘑菇成药治疗抑郁症，有重大审批进展！",
+      "summaryZh": "千靶万药：AI多肽闭环向外开放，填补源头创新工具缺口",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6562,11 +6582,11 @@
       "aiEnriched": false
     },
     {
-      "title": "基础化工行业周报：中间体供应扰动叠加监管趋严预期，染料价格上行弹性有望释放",
-      "url": "https://www.fxbaogao.com/detail/5986866",
+      "title": "2026年无糖饮料行业研究报告",
+      "url": "https://www.fxbaogao.com/detail/5987815",
       "publishedAt": "",
       "excerpt": "",
-      "id": "0ceb86f472372fc8c48f8499",
+      "id": "babc20e42352f1b5684589be",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6574,7 +6594,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "基础化工行业周报：中间体供应扰动叠加监管趋严预期，染料价格上行弹性有望释放",
+      "summaryZh": "2026年无糖饮料行业研究报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6604,11 +6624,11 @@
       "aiEnriched": false
     },
     {
-      "title": "凤麟核“麒麟中子刀”闯关，国产BNCT产业化还有多远",
-      "url": "https://www.vbdata.cn/1519110646",
+      "title": "国产诊断产品进13国采购清单，单次3.6美元",
+      "url": "https://www.vbdata.cn/1519111019",
       "publishedAt": "",
       "excerpt": "",
-      "id": "4010b81d48525437253a59f4",
+      "id": "bcb6373b0330cd5dfb1648f9",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6616,7 +6636,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "凤麟核“麒麟中子刀”闯关，国产BNCT产业化还有多远",
+      "summaryZh": "国产诊断产品进13国采购清单，单次3.6美元",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6625,11 +6645,11 @@
       "aiEnriched": false
     },
     {
-      "title": "中国互联网企业综合实力指数（2026年）",
-      "url": "https://www.fxbaogao.com/detail/5986718",
+      "title": "2026年即时零售行业研究报告",
+      "url": "https://www.fxbaogao.com/detail/5987828",
       "publishedAt": "",
       "excerpt": "",
-      "id": "11dbffeac023ff6841b31122",
+      "id": "d0831c49ba641ef8c1a7fe1b",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6637,7 +6657,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "中国互联网企业综合实力指数（2026年）",
+      "summaryZh": "2026年即时零售行业研究报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6646,11 +6666,11 @@
       "aiEnriched": false
     },
     {
-      "title": "光大证券-2026年11月工业企业盈利数据点评：价格退潮，盈利换挡-261227",
-      "url": "https://www.hibor.com.cn/data/5c2f29716edd4552e6ce86f84b0fbdb6.html",
+      "title": "世纪证券-宏观周报（12月第4周）：海内外风偏分化-261228",
+      "url": "https://www.hibor.com.cn/data/4666d20736693d30a82c1f2464ddfcf2.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "8e59de11d06ebcae5c3c8df7",
+      "id": "8646bc93aa5c02311d5a850a",
       "sourceId": "hibor",
       "sourceName": "慧博研报",
       "section": "investing",
@@ -6658,7 +6678,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "光大证券-2026年11月工业企业盈利数据点评：价格退潮，盈利换挡-261227",
+      "summaryZh": "世纪证券-宏观周报（12月第4周）：海内外风偏分化-261228",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6691,11 +6711,11 @@
       "aiEnriched": false
     },
     {
-      "title": "回复留言:请问首次病程拟诊讨论中考虑疾病A，鉴别诊断需与疾病B，疾病C相鉴别，请问入院诊断可写成精神障碍查因：A？B？C吗？",
-      "url": "https://bydrug.pharmcube.com/news/detail/0a1e649db81e0e2800ef67cca0396336",
+      "title": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线 | 新闻稿",
+      "url": "https://bydrug.pharmcube.com/news/detail/65b156c43605b17d19844d204031384d",
       "publishedAt": "",
       "excerpt": "",
-      "id": "73b1e1f13868f1ae61ddd8d6",
+      "id": "2e96d89bbe28943dad1215ef",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6704,7 +6724,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "回复留言:请问首次病程拟诊讨论中考虑疾病A，鉴别诊断需与疾病B，疾病C相鉴别，请问入院诊断可写成精神障碍查因：A？B？C吗？",
+      "summaryZh": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线 | 新闻稿",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6737,11 +6757,11 @@
       "aiEnriched": false
     },
     {
-      "title": "消息快递 | 日本授予Vamorolone治疗杜氏肌营养不良症的孤儿药资格认定",
-      "url": "https://bydrug.pharmcube.com/news/detail/4c36b52321f09e0492cb342e2aef1794",
+      "title": "刚刚，零跑提前达成百万年销！",
+      "url": "https://bydrug.pharmcube.com/news/detail/68e07c6883a1eec102d2d336272d2648",
       "publishedAt": "",
       "excerpt": "",
-      "id": "c8009f7043a7c253f9643852",
+      "id": "624cfaa59e6ab67efca2d378",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6750,7 +6770,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "消息快递 | 日本授予Vamorolone治疗杜氏肌营养不良症的孤儿药资格认定",
+      "summaryZh": "刚刚，零跑提前达成百万年销！",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6783,11 +6803,11 @@
       "aiEnriched": false
     },
     {
-      "title": "胰腺癌迎来免疫新“杀手”！四大癌症疫苗精准清除残留癌细胞！终结早期复发",
-      "url": "https://bydrug.pharmcube.com/news/detail/4b465c9ceb718fd937e6f3bfdbd30c2b",
+      "title": "从“谈艾色变”到“慢病管理”，人类用了不到一百年：《征服无形之敌——抗病毒药物发展史》带领我们读懂人类与病毒博弈的惊心史诗",
+      "url": "https://bydrug.pharmcube.com/news/detail/19fdb78800c81172f4250ab07afd65ed",
       "publishedAt": "",
       "excerpt": "",
-      "id": "f8e81717fbf0e90a9252dd9f",
+      "id": "20d8a73d44e64ef71bd318f0",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6796,31 +6816,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "胰腺癌迎来免疫新“杀手”！四大癌症疫苗精准清除残留癌细胞！终结早期复发",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "ZymeCO Appoints Jonah Parker as Chief Executive Officer",
-      "url": "https://www.synbiobeta.com/read/zymeco-appoints-jonah-parker-as-chief-executive-officer",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "4d0b9fefbb502618ac46676b",
-      "sourceId": "synbiobeta",
-      "sourceName": "SynBioBeta",
-      "section": "tech",
-      "subGroup": "bio",
-      "lang": "en",
-      "topicTags": [
-        "synbio"
-      ],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "ZymeCO 任命 Jonah Parker 为首席执行官",
+      "summaryZh": "从“谈艾色变”到“慢病管理”，人类用了不到一百年：《征服无形之敌——抗病毒药物发展史》带领我们读懂人类与病毒博弈的惊心史诗",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6920,7 +6916,7 @@
       "section": "policy",
       "status": "ok",
       "count": 4,
-      "latencyMs": 4649,
+      "latencyMs": 4659,
       "endpoint": "https://www.gov.cn/zhengce/zuixin/"
     },
     {
@@ -6929,7 +6925,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 6580,
+      "latencyMs": 5761,
       "endpoint": "https://www.miit.gov.cn/zwgk/"
     },
     {
@@ -6938,7 +6934,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 5332,
+      "latencyMs": 5715,
       "endpoint": "https://www.ndrc.gov.cn/xwdt/xwfb/"
     },
     {
@@ -6947,7 +6943,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1725,
+      "latencyMs": 582,
       "endpoint": "https://www.mofcom.gov.cn/"
     },
     {
@@ -6956,7 +6952,7 @@
       "section": "policy",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1179,
+      "latencyMs": 1161,
       "endpoint": "https://www.nmpa.gov.cn/yaowen/ypjgyw/index.html",
       "error": "www.nmpa.gov.cn · HTTP 412",
       "retained": 0
@@ -6967,7 +6963,7 @@
       "section": "policy",
       "status": "failed",
       "count": 0,
-      "latencyMs": 2587,
+      "latencyMs": 1794,
       "endpoint": "https://www.nhc.gov.cn/",
       "error": "www.nhc.gov.cn · HTTP 412",
       "retained": 4
@@ -6978,7 +6974,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1770,
+      "latencyMs": 570,
       "endpoint": "https://www.federalreserve.gov/feeds/press_all.xml"
     },
     {
@@ -6987,7 +6983,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2269,
+      "latencyMs": 994,
       "endpoint": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
@@ -6996,7 +6992,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2432,
+      "latencyMs": 1075,
       "endpoint": "https://ec.europa.eu/commission/presscorner/api/rss"
     },
     {
@@ -7005,7 +7001,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2019,
+      "latencyMs": 736,
       "endpoint": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
@@ -7014,7 +7010,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1355,
+      "latencyMs": 729,
       "endpoint": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
     },
     {
@@ -7023,7 +7019,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 863,
+      "latencyMs": 769,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -7032,7 +7028,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 792,
+      "latencyMs": 593,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
     },
     {
@@ -7041,7 +7037,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2484,
+      "latencyMs": 1855,
       "endpoint": "https://cacs.mofcom.gov.cn/"
     },
     {
@@ -7050,7 +7046,7 @@
       "section": "trade",
       "status": "failed",
       "count": 0,
-      "latencyMs": 3395,
+      "latencyMs": 1519,
       "endpoint": "https://www.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/302275/index.html",
       "error": "www.customs.gov.cn · SELF_SIGNED_CERT_IN_CHAIN / www.customs.gov.cn · SELF_SIGNED_CERT_IN_CHAIN",
       "retained": 0
@@ -7061,7 +7057,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 809,
+      "latencyMs": 561,
       "endpoint": "https://www.wto.org/library/rss/latest_news_e.xml"
     },
     {
@@ -7070,7 +7066,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 651,
+      "latencyMs": 263,
       "endpoint": "https://asia.nikkei.com/rss/feed/nar"
     },
     {
@@ -7079,7 +7075,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1121,
+      "latencyMs": 629,
       "endpoint": "https://restofworld.org/feed/"
     },
     {
@@ -7088,7 +7084,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 960,
+      "latencyMs": 555,
       "endpoint": "https://theloadstar.com/feed/"
     },
     {
@@ -7097,7 +7093,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 799,
+      "latencyMs": 80,
       "endpoint": "https://www.supplychaindive.com/feeds/news/"
     },
     {
@@ -7106,7 +7102,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1154,
+      "latencyMs": 669,
       "endpoint": "https://www.cifnews.com/"
     },
     {
@@ -7115,7 +7111,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 3482,
+      "latencyMs": 3304,
       "endpoint": "https://xiaguangshe.com/feed/"
     },
     {
@@ -7124,7 +7120,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 22,
+      "latencyMs": 9,
       "endpoint": "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
     },
     {
@@ -7133,7 +7129,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 426,
+      "latencyMs": 340,
       "endpoint": "https://www.ft.com/companies"
     },
     {
@@ -7142,7 +7138,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 279,
+      "latencyMs": 83,
       "endpoint": "https://www.economist.com/business/rss.xml"
     },
     {
@@ -7151,7 +7147,7 @@
       "section": "business",
       "status": "failed",
       "count": 0,
-      "latencyMs": 4471,
+      "latencyMs": 4132,
       "endpoint": "https://www.reuters.com/business/",
       "error": "rsshub.app · HTTP 403 / rsshub.rssforever.com · 请求超时 / rsshub.pseudoyu.com · ENOTFOUND / www.reuters.com · HTTP 401",
       "retained": 0
@@ -7161,8 +7157,8 @@
       "name": "Bloomberg Industries",
       "section": "business",
       "status": "ok",
-      "count": 1,
-      "latencyMs": 518,
+      "count": 3,
+      "latencyMs": 445,
       "endpoint": "https://feeds.bloomberg.com/industries/news.rss"
     },
     {
@@ -7171,7 +7167,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 31,
+      "latencyMs": 15,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
@@ -7180,7 +7176,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 5411,
+      "latencyMs": 5017,
       "endpoint": "https://www.latepost.com/"
     },
     {
@@ -7189,7 +7185,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1626,
+      "latencyMs": 517,
       "endpoint": "https://companies.caixin.com/"
     },
     {
@@ -7198,7 +7194,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1870,
+      "latencyMs": 627,
       "endpoint": "https://www.yicai.com/news/gongsi/"
     },
     {
@@ -7207,7 +7203,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2368,
+      "latencyMs": 1183,
       "endpoint": "https://www.jiemian.com/lists/4.html"
     },
     {
@@ -7216,7 +7212,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 9037,
+      "latencyMs": 4266,
       "endpoint": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board"
     },
     {
@@ -7225,7 +7221,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 6780,
+      "latencyMs": 2224,
       "endpoint": "https://www.cninfo.com.cn/new/hisAnnouncement/query"
     },
     {
@@ -7234,7 +7230,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 629,
+      "latencyMs": 84,
       "endpoint": "https://stratechery.com/feed/"
     },
     {
@@ -7243,7 +7239,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 625,
+      "latencyMs": 114,
       "endpoint": "https://www.notboring.co/feed"
     },
     {
@@ -7252,7 +7248,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 360,
+      "latencyMs": 361,
       "endpoint": "https://www.asianometry.com/feed"
     },
     {
@@ -7261,7 +7257,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 22,
+      "latencyMs": 9,
       "endpoint": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
     },
     {
@@ -7269,8 +7265,8 @@
       "name": "Bloomberg Markets",
       "section": "investing",
       "status": "ok",
-      "count": 7,
-      "latencyMs": 144,
+      "count": 8,
+      "latencyMs": 217,
       "endpoint": "https://feeds.bloomberg.com/markets/news.rss"
     },
     {
@@ -7279,7 +7275,7 @@
       "section": "investing",
       "status": "ok",
       "count": 7,
-      "latencyMs": 117,
+      "latencyMs": 34,
       "endpoint": "https://seekingalpha.com/market_currents.xml"
     },
     {
@@ -7288,7 +7284,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 114,
+      "latencyMs": 28,
       "endpoint": "https://pitchbook.com/news",
       "error": "pitchbook.com · HTTP 403",
       "retained": 0
@@ -7299,7 +7295,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 144,
+      "latencyMs": 55,
       "endpoint": "https://news.crunchbase.com/feed/"
     },
     {
@@ -7308,7 +7304,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 207,
+      "latencyMs": 44,
       "endpoint": "https://techcrunch.com/category/venture/feed/"
     },
     {
@@ -7317,7 +7313,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 186,
+      "latencyMs": 223,
       "endpoint": "https://www.sec.gov/cgi-bin/browse-edgar"
     },
     {
@@ -7326,7 +7322,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 2333,
+      "latencyMs": 2521,
       "endpoint": "https://www.vbdata.cn/articleList"
     },
     {
@@ -7335,7 +7331,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1521,
+      "latencyMs": 2173,
       "endpoint": "https://36kr.com/information/innovate/",
       "error": "36kr.com · 未发现有效条目 / 36kr.com · 未发现有效条目",
       "retained": 0
@@ -7346,7 +7342,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 6161,
+      "latencyMs": 2947,
       "endpoint": "https://www.fxbaogao.com/category/2"
     },
     {
@@ -7355,7 +7351,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 6252,
+      "latencyMs": 1628,
       "endpoint": "https://www.hibor.com.cn/"
     },
     {
@@ -7364,7 +7360,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 662,
+      "latencyMs": 152,
       "endpoint": "https://rss.art19.com/the-memo-by-howard-marks",
       "error": "www.oaktreecapital.com · 未发现有效条目 / rss.art19.com · 未发现有效条目",
       "retained": 0
@@ -7375,7 +7371,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 172,
+      "latencyMs": 49,
       "endpoint": "https://www.luxcapital.com/news",
       "error": "www.luxcapital.com · 未发现有效条目",
       "retained": 0
@@ -7386,7 +7382,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 249,
+      "latencyMs": 330,
       "endpoint": "https://a16z.com/feed/",
       "error": "a16z.com · HTTP 404",
       "retained": 0
@@ -7397,7 +7393,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 467,
+      "latencyMs": 141,
       "endpoint": "https://www.sequoiacap.com/articles/",
       "error": "www.sequoiacap.com · HTTP 404",
       "retained": 0
@@ -7408,7 +7404,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 340,
+      "latencyMs": 102,
       "endpoint": "https://www.synbiobeta.com/read"
     },
     {
@@ -7417,7 +7413,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 277,
+      "latencyMs": 184,
       "endpoint": "https://www.nutraingredients.com/arc/outboundfeeds/rss/"
     },
     {
@@ -7426,7 +7422,7 @@
       "section": "tech",
       "status": "failed",
       "count": 0,
-      "latencyMs": 143,
+      "latencyMs": 76,
       "endpoint": "https://www.fiercebiotech.com/rss/xml",
       "error": "www.fiercebiotech.com · HTTP 403",
       "retained": 0
@@ -7437,7 +7433,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 637,
+      "latencyMs": 122,
       "endpoint": "https://endpts.com/feed/"
     },
     {
@@ -7446,7 +7442,7 @@
       "section": "tech",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1180,
+      "latencyMs": 858,
       "endpoint": "https://www.sciphi.cn/",
       "error": "www.sciphi.cn · 未发现有效条目",
       "retained": 0
@@ -7457,7 +7453,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1265,
+      "latencyMs": 874,
       "endpoint": "https://bydrug.pharmcube.com/news"
     },
     {
@@ -7466,7 +7462,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 445,
+      "latencyMs": 74,
       "endpoint": "https://www.canarymedia.com/rss.rss"
     },
     {
@@ -7475,7 +7471,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 242,
+      "latencyMs": 100,
       "endpoint": "https://cen.acs.org/feeds/rss/latestnews.xml"
     },
     {
@@ -7484,7 +7480,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 625,
+      "latencyMs": 93,
       "endpoint": "https://spectrum.ieee.org/feeds/feed.rss"
     },
     {
@@ -7493,7 +7489,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 135,
+      "latencyMs": 59,
       "endpoint": "https://www.technologyreview.com/feed/"
     },
     {
@@ -7502,7 +7498,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 23,
+      "latencyMs": 8,
       "endpoint": "https://feeds.a.dj.com/rss/RSSWSJD.xml"
     },
     {
@@ -7511,7 +7507,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 285,
+      "latencyMs": 40,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
@@ -7520,7 +7516,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 766,
+      "latencyMs": 677,
       "endpoint": "https://hacker-news.firebaseio.com/v0/topstories.json"
     },
     {
@@ -7529,19 +7525,17 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 192,
+      "latencyMs": 83,
       "endpoint": "https://simonwillison.net/atom/everything/"
     },
     {
       "sourceId": "import-ai",
       "name": "Import AI",
       "section": "tech",
-      "status": "failed",
-      "count": 0,
-      "latencyMs": 193,
-      "endpoint": "https://importai.substack.com/feed",
-      "error": "importai.substack.com · HTTP 403",
-      "retained": 3
+      "status": "ok",
+      "count": 8,
+      "latencyMs": 55,
+      "endpoint": "https://importai.substack.com/feed"
     },
     {
       "sourceId": "nature",
@@ -7549,7 +7543,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 203,
+      "latencyMs": 50,
       "endpoint": "https://www.nature.com/nature.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7560,7 +7554,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 192,
+      "latencyMs": 30,
       "endpoint": "https://www.nature.com/nbt.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7571,7 +7565,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 109,
+      "latencyMs": 46,
       "endpoint": "https://www.nature.com/nmat.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7582,7 +7576,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 125,
+      "latencyMs": 52,
       "endpoint": "https://www.nature.com/nenergy.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7593,7 +7587,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 263,
+      "latencyMs": 125,
       "endpoint": "https://www.science.org/rss/news_current.xml"
     },
     {
@@ -7602,7 +7596,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 565,
+      "latencyMs": 129,
       "endpoint": "https://www.science.org/action/showFeed"
     },
     {
@@ -7611,7 +7605,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 732,
+      "latencyMs": 169,
       "endpoint": "https://www.cell.com/cell/current.rss"
     },
     {
@@ -7620,7 +7614,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 784,
+      "latencyMs": 63,
       "endpoint": "https://www.cell.com/cell-systems/current.rss"
     },
     {
@@ -7629,7 +7623,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 994,
+      "latencyMs": 612,
       "endpoint": "https://connect.biorxiv.org/biorxiv_xml.php"
     },
     {
@@ -7638,7 +7632,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 901,
+      "latencyMs": 497,
       "endpoint": "https://connect.biorxiv.org/biorxiv_xml.php"
     },
     {
@@ -7647,7 +7641,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 655,
+      "latencyMs": 73,
       "endpoint": "https://rss.arxiv.org/rss/q-bio",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7658,7 +7652,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 417,
+      "latencyMs": 31,
       "endpoint": "https://rss.arxiv.org/rss/cond-mat",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7669,7 +7663,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 245,
+      "latencyMs": 22,
       "endpoint": "https://rss.arxiv.org/rss/cs.AI",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7680,7 +7674,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 824,
+      "latencyMs": 637,
       "endpoint": "https://www.eurekalert.org/news-releases/browse",
       "error": "www.eurekalert.org · 未发现有效条目",
       "retained": 1
@@ -7691,7 +7685,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 688,
+      "latencyMs": 113,
       "endpoint": "https://phys.org/rss-feed/"
     },
     {
@@ -7700,7 +7694,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 623,
+      "latencyMs": 138,
       "endpoint": "https://www.sciencedaily.com/rss/all.xml"
     },
     {
@@ -7709,9 +7703,9 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 668,
+      "latencyMs": 113,
       "endpoint": "https://blog.acquire.com/feed/",
-      "error": "blog.acquire.com · UND_ERR_SOCKET",
+      "error": "blog.acquire.com · 未发现有效条目",
       "retained": 0
     },
     {
@@ -7720,7 +7714,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 772,
+      "latencyMs": 118,
       "endpoint": "https://www.bizbuysell.com/businesses-for-sale/",
       "error": "www.bizbuysell.com · HTTP 403",
       "retained": 0
@@ -7731,7 +7725,7 @@
       "section": "blindspot",
       "status": "ok",
       "count": 8,
-      "latencyMs": 787,
+      "latencyMs": 54,
       "endpoint": "https://empireflippers.com/feed/"
     },
     {
@@ -7740,7 +7734,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1154,
+      "latencyMs": 377,
       "endpoint": "https://contrarianthinking.co/",
       "error": "contrarianthinking.co · 未发现有效条目",
       "retained": 0
@@ -7751,9 +7745,9 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 455,
+      "latencyMs": 137,
       "endpoint": "https://www.reddit.com/r/sweatystartup/.rss",
-      "error": "www.reddit.com · HTTP 404",
+      "error": "www.reddit.com · HTTP 429",
       "retained": 0
     },
     {
@@ -7762,9 +7756,9 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 461,
+      "latencyMs": 102,
       "endpoint": "https://www.reddit.com/r/Entrepreneur/.rss",
-      "error": "www.reddit.com · HTTP 429",
+      "error": "www.reddit.com · HTTP 404",
       "retained": 0
     },
     {
@@ -7773,7 +7767,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 463,
+      "latencyMs": 114,
       "endpoint": "https://www.reddit.com/r/smallbusiness/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7784,7 +7778,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 296,
+      "latencyMs": 96,
       "endpoint": "https://www.reddit.com/r/SupplyChain/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7795,7 +7789,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 230,
+      "latencyMs": 104,
       "endpoint": "https://www.reddit.com/r/importing/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7806,7 +7800,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 368,
+      "latencyMs": 54,
       "endpoint": "https://www.indiehackers.com/",
       "error": "www.indiehackers.com · HTTP 403",
       "retained": 0
@@ -7817,9 +7811,9 @@
       "section": "blindspot",
       "status": "ok",
       "count": 8,
-      "latencyMs": 397,
+      "latencyMs": 42,
       "endpoint": "https://www.producthunt.com/feed"
     }
   ],
-  "lastSuccessfulAt": "2026-12-27T17:29:02.631Z"
+  "lastSuccessfulAt": "2026-12-28T03:09:42.677Z"
 }
