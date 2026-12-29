@@ -1,60 +1,60 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:39:45.754Z",
+  "updatedAt": "2026-12-29T04:50:31.432Z",
   "ai": {
     "enabled": true,
     "provider": "antigravity",
     "model": "gemini-flash"
   },
   "dailySynthesis": {
-    "overview": "本轮读到 64 个来源，快照收录 316 条情报，其中 33 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
+    "overview": "本轮读到 64 个来源，快照收录 316 条情报，其中 32 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
     "majorEvents": [
       {
         "section": "policy",
         "label": "政策与监管",
-        "headline": "实时更新：特朗普声称美国面临“直接”威胁，同时警告古巴领导人",
-        "takeaway": "美国对古巴军事设施的袭击是特朗普总统推翻古巴共产主义政府的行动的急剧升级。古巴表示其并不构成威胁，并誓言捍卫国家主权。",
+        "headline": "古巴最新消息：特朗普声称美国面临“直接”威胁，同时警告哈瓦那领导人",
+        "takeaway": "美国对古巴军事设施的袭击是特朗普总统推翻共产主义政府的行动的急剧升级。古巴表示该设施不构成威胁，并誓言捍卫其主权。",
         "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
         "sourceName": "NYT World"
       },
       {
         "section": "trade",
         "label": "全球贸易与供应链",
-        "headline": "关税、战争和自动化：2026年供应链可视化展望",
-        "takeaway": "燃料价格波动、美国贸易政策的变化以及库存管理策略是今年占据头条新闻的一些话题。",
-        "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
-        "sourceName": "Supply Chain Dive"
+        "headline": "Luckyshort蒋达峰：AI短剧不靠堆人做爆款，靠的是”科技爆炸”",
+        "takeaway": "11月26日，由霞光社与霞光智库联合主办的「新航已至｜WAVE 2026 泛互联网全球领航者大会」在深圳成功举 […]",
+        "url": "https://xiaguangshe.com/17932/",
+        "sourceName": "霞光社"
       },
       {
         "section": "business",
         "label": "商业与产业",
-        "headline": "FirstFT：特朗普对古巴的打击是如何展开的",
-        "takeaway": "今日资讯要点还包括：新加坡对Megaspeed提起刑事诉讼，中国放缓基础设施支出狂潮。",
-        "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-        "sourceName": "Financial Times"
+        "headline": "印尼新规将使该国从矿山中获得60%的收益",
+        "takeaway": "印度尼西亚将抽取其所称的某些矿山所产生的经济收益的60%，这是普拉博沃·苏比安托总统为从该国庞大的自然资源部门榨取收入而采取的最新举措。",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/indonesia-to-take-60-of-the-benefits-from-mines-in-new-rule",
+        "sourceName": "Bloomberg Industries"
       },
       {
         "section": "investing",
         "label": "资本与投资",
-        "headline": "424B2 - UBS AG（0001114446）（备案人）",
-        "takeaway": "提交日期：2026-12-28 账号：0001114446-26-008965 大小：402 KB",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114446/000111444626008965/0001114446-26-008965-index.htm",
-        "sourceName": "SEC EDGAR"
+        "headline": "Block就1.5亿美元股东诉讼和解获得法院初步批准",
+        "takeaway": "",
+        "url": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?feed_item_type=news",
+        "sourceName": "Seeking Alpha · Market News"
       },
       {
         "section": "tech",
         "label": "前沿科技",
-        "headline": "监管机构将与六旗云霄飞车有关的脑损伤归咎于乘客",
+        "headline": "罕见一瞥：旧金山中心购物中心（San Francisco Centre）的内部景象",
         "takeaway": "",
-        "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+        "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
         "sourceName": "Hacker News"
       },
       {
         "section": "papers",
         "label": "顶尖论文",
-        "headline": "将风暴运动与深度学习相结合，以改进易受洪灾影响的流域的短期降雨预报",
-        "takeaway": "当强降雨落在陡峭的山地上时，雨水会迅速汇入河流，如果降雨预报对风暴的位置或时间判断有误，很快就会演变为错误的洪涝预报。韩国对这个问题深有体会。2020 年夏季季风……",
-        "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+        "headline": "人工智能模型助力蝗虫灾害的早期预警",
+        "takeaway": "研究人员开发了两种新的机器学习框架，将蝗虫发育机制整合其中，以提高爆发预测的准确性和实用性，从而解决了现有预警模型的主要局限性。",
+        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
         "sourceName": "Phys.org"
       },
       {
@@ -66,29 +66,29 @@
         "sourceName": "Empire Flippers"
       }
     ],
-    "crossSection": "本轮读到 64 个来源，快照收录 316 条情报，其中 33 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
+    "crossSection": "本轮读到 64 个来源，快照收录 316 条情报，其中 32 条沿用上次快照。政策与监管 50 条、全球贸易与供应链 50 条、商业与产业 50 条、资本与投资 50 条、前沿科技 50 条、顶尖论文 50 条、反茧房盲盒 16 条。",
     "highlights": [
-      "实时更新：特朗普声称美国面临“直接”威胁，同时警告古巴领导人",
-      "关税、战争和自动化：2026年供应链可视化展望",
-      "FirstFT：特朗普对古巴的打击是如何展开的"
+      "古巴最新消息：特朗普声称美国面临“直接”威胁，同时警告哈瓦那领导人",
+      "Luckyshort蒋达峰：AI短剧不靠堆人做爆款，靠的是”科技爆炸”",
+      "印尼新规将使该国从矿山中获得60%的收益"
     ]
   },
   "items": [
     {
-      "title": "424B2 - UBS AG (0001114446) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1114446/000111444626008965/0001114446-26-008965-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0001114446-26-008965 Size: 402 KB",
-      "publishedAt": "2026-12-28T21:38:46.000Z",
-      "id": "338828a74814e336cd8a14fa",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
+      "title": "China States Opposition to US Strikes on Cuba",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
+      "excerpt": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
+      "publishedAt": "2026-12-29T04:32:57.000Z",
+      "id": "91c7cb1aae05425086fc3e2a",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
       "section": "investing",
       "lang": "en",
       "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "424B2 - UBS AG（0001114446）（备案人）",
-      "businessNote": "提交日期：2026-12-28 账号：0001114446-26-008965 大小：402 KB",
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "中国表示反对美国对古巴的打击行动",
+      "businessNote": "全球多国领导人谴责美国对古巴的空袭，从中国到巴西的各国政府都呼吁立即停止军事行动。中国称美国的举动违反了国际法。（来源：彭博社）",
       "importance": 3,
       "tags": [
         "资本与投资"
@@ -96,20 +96,20 @@
       "aiEnriched": false
     },
     {
-      "title": "D - WA-1106 Fund II, a series of Wuri Ventures SPVs, LP (0002166192) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2166192/000216619226000001/0002166192-26-000001-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0002166192-26-000001 Size: 7 KB Item 3C: Investment Company Act Section 3(c) Item 3C.1: Section 3(c)(1)",
-      "publishedAt": "2026-12-28T21:38:40.000Z",
-      "id": "76d430b035404912b00b9e23",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
+      "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+      "excerpt": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
+      "publishedAt": "2026-12-29T03:58:23.000Z",
+      "id": "23ee48c55f0994ad05477f59",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
       "section": "investing",
       "lang": "en",
       "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "D - WA-1106 Fund II，Wuri Ventures SPVs, LP（0002166192）（备案人）的一个系列",
-      "businessNote": "提交日期：2026-12-28 账户编号：0002166192-26-000001 大小：7 KB 项目3C：《投资公司法》第3(c)条 项目3C.1：第3(c)(1)条",
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "对古巴的袭击加剧了财政和通胀担忧，美国国债价格下跌",
+      "businessNote": "随着美国对古巴的袭击加剧了人们对美国财政健康状况和通胀的担忧，美国国债在整个收益率曲线上均有所下跌。",
       "importance": 3,
       "tags": [
         "资本与投资"
@@ -117,20 +117,20 @@
       "aiEnriched": false
     },
     {
-      "title": "424B2 - BANK OF NOVA SCOTIA (0000009631) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/9631/000183988226061749/0001839882-26-061749-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0001839882-26-061749 Size: 793 KB",
-      "publishedAt": "2026-12-28T21:38:10.000Z",
-      "id": "56b3e1a344e924f86f7f3dde",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
+      "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+      "excerpt": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
+      "publishedAt": "2026-12-29T03:29:04.000Z",
+      "id": "7c2cd5d377b034d7e5a0cb0a",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
       "section": "investing",
       "lang": "en",
       "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "424B2 - 新斯科舍银行（0000009631）（备案人）",
-      "businessNote": "提交日期：2026-12-28 账户编号：0001839882-26-061749 大小：793 KB",
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "受全球价格暴跌影响，印度增加免税食糖进口",
+      "businessNote": "随着全球糖价下跌，印度糖厂和炼糖厂正日益转向进口，因为人们对国内作物前景的担忧日益加剧。",
       "importance": 3,
       "tags": [
         "资本与投资"
@@ -138,73 +138,32 @@
       "aiEnriched": false
     },
     {
-      "title": "424B2 - JPMorgan Chase Financial Co. LLC (0001665650) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1665650/000191870426040502/0001918704-26-040502-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0001918704-26-040502 Size: 574 KB",
-      "publishedAt": "2026-12-28T21:38:01.000Z",
-      "id": "f7d40c44d63eaa5f2ff83171",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
-      "section": "investing",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "excerpt": "",
+      "publishedAt": "2026-12-29T03:28:32.000Z",
+      "id": "c2ea7a20f52eff7127693759",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
       "lang": "en",
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "424B2 - JPMorgan Chase Financial Co. LLC（0001665650）（备案人）",
-      "businessNote": "提交日期：2026-12-28 账户编号：0001918704-26-040502 大小：574 KB",
+      "summaryZh": "罕见一瞥：旧金山中心购物中心（San Francisco Centre）的内部景象",
+      "businessNote": "",
       "importance": 3,
       "tags": [
-        "资本与投资"
+        "前沿科技"
       ],
       "aiEnriched": false
     },
     {
-      "title": "424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426040502/0001918704-26-040502-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0001918704-26-040502 Size: 574 KB",
-      "publishedAt": "2026-12-28T21:38:01.000Z",
-      "id": "23e307f03190a8d661bc0ada",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "424B2 - 摩根大通集团（0000019617）（备案人）",
-      "businessNote": "提交日期：2026-12-28 账户编号：0001918704-26-040502 大小：574 KB",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "D/A - IREX VI Retail DST (0002163630) (Filer)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2163630/000216363026000006/0002163630-26-000006-index.htm",
-      "excerpt": "Filed: 2026-12-28 AccNo: 0002163630-26-000006 Size: 16 KB",
-      "publishedAt": "2026-12-28T21:37:57.000Z",
-      "id": "fa54a121e3008dabd1f34948",
-      "sourceId": "sec-edgar",
-      "sourceName": "SEC EDGAR",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "D/A - IREX VI 零售 DST (0002163630)（备案人）",
-      "businessNote": "备案日期：2026-12-28 备案编号：0002163630-26-000006 大小：16 KB",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "excerpt": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
-      "publishedAt": "2026-12-28T21:36:09.000Z",
+      "publishedAt": "2026-12-29T03:24:27.000Z",
       "id": "6b62001479d20f910f44e1a1",
       "sourceId": "nyt-world",
       "sourceName": "NYT World",
@@ -213,8 +172,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "实时更新：特朗普声称美国面临“直接”威胁，同时警告古巴领导人",
-      "businessNote": "美国对古巴军事设施的袭击是特朗普总统推翻古巴共产主义政府的行动的急剧升级。古巴表示其并不构成威胁，并誓言捍卫国家主权。",
+      "summaryZh": "古巴最新消息：特朗普声称美国面临“直接”威胁，同时警告哈瓦那领导人",
+      "businessNote": "美国对古巴军事设施的袭击是特朗普总统推翻共产主义政府的行动的急剧升级。古巴表示该设施不构成威胁，并誓言捍卫其主权。",
       "importance": 3,
       "tags": [
         "政策与监管"
@@ -222,11 +181,32 @@
       "aiEnriched": false
     },
     {
-      "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-      "excerpt": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat. Cuban soldiers at an event commemorating Fidel Castro, the former president, in Havana, last year.",
-      "publishedAt": "2026-12-28T21:36:07.000Z",
-      "id": "21799bb235d373c4ca4a7c78",
+      "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+      "excerpt": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
+      "publishedAt": "2026-12-29T03:19:56.000Z",
+      "id": "2f9494526692005d65e6794a",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "受美国出口强劲和巴西天气问题影响，大豆价格小幅上涨",
+      "businessNote": "芝加哥大豆价格小幅上涨，原因是美国出口检验强劲以及主要竞争对手巴西的天气不稳定支撑了价格。",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+      "excerpt": "",
+      "publishedAt": "2026-12-29T03:16:45.000Z",
+      "id": "b5bea5ca6f6c32ab6788d888",
       "sourceId": "nyt-world",
       "sourceName": "NYT World",
       "section": "policy",
@@ -234,8 +214,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "武器装备落后且孤立无援的古巴在遭受美国打击后几乎没有能力进行报复",
-      "businessNote": "在美国对哈瓦那发动袭击后，古巴老化的军队几乎无力还击，而美国前官员则质疑特朗普总统所提及的无人机是否构成实质性威胁。古巴士兵参加纪念活动……",
+      "summaryZh": "这是最新的。",
+      "businessNote": "",
       "importance": 3,
       "tags": [
         "政策与监管"
@@ -243,11 +223,32 @@
       "aiEnriched": false
     },
     {
-      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "excerpt": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island. The Taipei skyline. President Trump’s comments on Taiwan and his actions this year track with the agenda sought by Xi Jinping, the autocratic leader of China.",
-      "publishedAt": "2026-12-28T21:29:53.000Z",
-      "id": "a6ddc922032dec5dd4533a93",
+      "title": "Luckyshort蒋达峰：AI短剧不靠堆人做爆款，靠的是”科技爆炸”",
+      "url": "https://xiaguangshe.com/17932/",
+      "excerpt": "11月26日，由霞光社与霞光智库联合主办的「新航已至｜WAVE 2026 泛互联网全球领航者大会」在深圳成功举 […]",
+      "publishedAt": "2026-12-29T03:08:44.000Z",
+      "id": "e06b62a95fbfee5ac3e7a326",
+      "sourceId": "xiaguangshe",
+      "sourceName": "霞光社",
+      "section": "trade",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "Luckyshort蒋达峰：AI短剧不靠堆人做爆款，靠的是”科技爆炸”",
+      "businessNote": "11月26日，由霞光社与霞光智库联合主办的「新航已至｜WAVE 2026 泛互联网全球领航者大会」在深圳成功举 […]",
+      "importance": 3,
+      "tags": [
+        "全球贸易与供应链"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+      "excerpt": "Two planes were especially close to the Cuban capital, according to the data.",
+      "publishedAt": "2026-12-29T03:03:12.000Z",
+      "id": "4eefa288e72f4665f81f4e89",
       "sourceId": "nyt-world",
       "sourceName": "NYT World",
       "section": "policy",
@@ -255,11 +256,707 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "特朗普关于台湾的言论暗示重大政策转变",
-      "businessNote": "特朗普总统曾两次表示台湾是中国的一部分。这有悖于美国半个世纪以来的政策，并助长了中国共产党对这个民主岛屿的主权主张。台北天际线。特朗普总统对……的评论。",
+      "summaryZh": "数据显示，美国对古巴发动袭击时，有商用飞机正在哈瓦那附近飞行",
+      "businessNote": "数据显示，有两架飞机特别接近古巴首都。",
       "importance": 3,
       "tags": [
         "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+      "excerpt": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.” President Trump speaking at Mar-a-Lago on Monday about the attack on Cuba.",
+      "publishedAt": "2026-12-29T03:01:02.000Z",
+      "id": "e6b9a2e10f8cbd1f08ebcbec",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "战术需要还是战略伎俩？对古巴的打击符合特朗普的半球愿景",
+      "businessNote": "对哈瓦那无人机和导弹仓库的轰炸反映了特朗普总统对门罗主义的诠释：“底线是，他们会照我们说的去做。” 周一，特朗普总统在海湖庄园就对古巴的袭击发表讲话。",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+      "excerpt": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
+      "publishedAt": "2026-12-29T02:46:48.000Z",
+      "id": "80e601aa973d3ae5b6998b29",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "受美国对古巴采取行动的影响，金属抛售潮中铝价下跌",
+      "businessNote": "随着伦敦在圣诞假期后恢复交易，铝价与其他工业金属一同下跌，而美国对古巴的军事打击加剧了投资者的谨慎情绪。",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+      "excerpt": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month. Katherine Timmerman was driving from her mother’s house in Richland, Wash., to her sister’s home in Utah when she was fatally shot by the police in Burns, Ore.",
+      "publishedAt": "2026-12-29T02:42:29.000Z",
+      "id": "031c8f7b0ef0f1b893fa49d8",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "官员称，在俄勒冈州被警察开枪打死的女子没有携带武器。",
+      "businessNote": "俄勒冈州伯恩斯发生的凯瑟琳·蒂默曼枪击案，在将近一个月的时间里一直笼罩在迷雾之中。凯瑟琳·蒂默曼（Katherine Timmerman）正驾车从华盛顿州里奇兰（Richland）的母亲家前往犹他州的姐姐家，这时她被……致命枪击。",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Indonesia to Take 60% of the Benefits From Mines in New Rule",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/indonesia-to-take-60-of-the-benefits-from-mines-in-new-rule",
+      "excerpt": "Indonesia will take 60% of what it calls the economic benefits generated by certain mines, the latest move by President Prabowo Subianto to squeeze revenue from the country’s vast natural resources sector.",
+      "publishedAt": "2026-12-29T02:41:28.000Z",
+      "id": "8f31ce8c46b7b74b16228abe",
+      "sourceId": "bloomberg-industries",
+      "sourceName": "Bloomberg Industries",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "印尼新规将使该国从矿山中获得60%的收益",
+      "businessNote": "印度尼西亚将抽取其所称的某些矿山所产生的经济收益的60%，这是普拉博沃·苏比安托总统为从该国庞大的自然资源部门榨取收入而采取的最新举措。",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "中国运动服饰品牌出海",
+      "url": "https://xiaguangshe.com/17929/",
+      "excerpt": "中国运动服饰国内市场保持增长，但外贸出口整体承压，品牌出海从早期的产品铺货、代工输出，转向区域深耕、渠道本地化 […]",
+      "publishedAt": "2026-12-29T02:38:06.000Z",
+      "id": "1a04d5e111a8dfe40f0cae1a",
+      "sourceId": "xiaguangshe",
+      "sourceName": "霞光社",
+      "section": "trade",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "中国运动服饰品牌出海",
+      "businessNote": "中国运动服饰国内市场保持增长，但外贸出口整体承压，品牌出海从早期的产品铺货、代工输出，转向区域深耕、渠道本地化 […]",
+      "importance": 3,
+      "tags": [
+        "全球贸易与供应链"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+      "excerpt": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper funding.",
+      "publishedAt": "2026-12-29T02:37:28.000Z",
+      "id": "87b0bf40e378c3a7a670e8f1",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "香港地铁公司首次发行熊猫债券，拟筹资22亿美元",
+      "businessNote": "据知情人士透露，香港铁路运营商港铁公司正在考虑发行约150亿元人民币（22亿美元）的熊猫债券，这将是其首次发行熊猫债券，并加入日益壮大的境外借款人行列……",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D - Ikarian Capital, LLC (0001778253) (Filed by)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778253/000119312526511070/0001193125-26-511070-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0001193125-26-511070 Size: 174 KB",
+      "publishedAt": "2026-12-29T02:30:03.000Z",
+      "id": "34dbde356c3b9ff525fe0804",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表13D - Ikarian Capital, LLC（0001778253）（提交人）",
+      "businessNote": "提交日期：2026-12-28 备案号：0001193125-26-511070 大小：174 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D - JUPITER NEUROSCIENCES, INC. (0001679628) (Subject)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679628/000119312526511070/0001193125-26-511070-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0001193125-26-511070 Size: 174 KB",
+      "publishedAt": "2026-12-29T02:30:03.000Z",
+      "id": "0420a1519a33bd6d3e21ff3c",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表 13D - JUPITER NEUROSCIENCES, INC.（0001679628）（标的公司）",
+      "businessNote": "提交日期：2026-12-28 账户编号：0001193125-26-511070 大小：174 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "AI models boost early warning of grasshopper plagues",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "excerpt": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "publishedAt": "2026-12-29T02:20:01.000Z",
+      "id": "12da8f26ec499a8b2be07d66",
+      "sourceId": "phys-org",
+      "sourceName": "Phys.org",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "人工智能模型助力蝗虫灾害的早期预警",
+      "businessNote": "研究人员开发了两种新的机器学习框架，将蝗虫发育机制整合其中，以提高爆发预测的准确性和实用性，从而解决了现有预警模型的主要局限性。",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D/A - COLUMBUS CIRCLE 2 SPONSOR Corp LLC (0002098190) (Filed by)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2098190/000121390026133288/0001213900-26-133288-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0001213900-26-133288 Size: 19 KB",
+      "publishedAt": "2026-12-29T02:08:29.000Z",
+      "id": "127391a994d57aba48d9069d",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表13D/A - COLUMBUS CIRCLE 2 SPONSOR Corp LLC（0002098190）（提交人）",
+      "businessNote": "提交日期：2026-12-28 账户编号：0001213900-26-133288 大小：19 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D/A - Elroy Air, Inc. (0002088805) (Subject)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026133288/0001213900-26-133288-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0001213900-26-133288 Size: 19 KB",
+      "publishedAt": "2026-12-29T02:08:29.000Z",
+      "id": "e851d73d498d1b3c915caffc",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表13D/A - Elroy Air, Inc.（0002088805）（标的公司）",
+      "businessNote": "提交日期：2026-12-28 账户编号：0001213900-26-133288 大小：19 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "2026年度观察：企业出海热潮中，被忽视的 “奢侈税”",
+      "url": "https://xiaguangshe.com/17926/",
+      "excerpt": "作者｜乌塔 编辑｜李小天 岁末回望，2026年中国企业的全球化进程，又走过了波澜壮阔、跌宕起伏的一年。 这一年 […]",
+      "publishedAt": "2026-12-29T01:44:20.000Z",
+      "id": "e062d96161448544bee22534",
+      "sourceId": "xiaguangshe",
+      "sourceName": "霞光社",
+      "section": "trade",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "2026年度观察：企业出海热潮中，被忽视的 “奢侈税”",
+      "businessNote": "作者｜乌塔 编辑｜李小天 岁末回望，2026年中国企业的全球化进程，又走过了波澜壮阔、跌宕起伏的一年。 这一年 […]",
+      "importance": 3,
+      "tags": [
+        "全球贸易与供应链"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "What Is the Guantánamo Bay Base in Cuba?",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+      "excerpt": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation. Naval Station Guantánamo Bay in 2023.",
+      "publishedAt": "2026-12-29T01:21:15.000Z",
+      "id": "0ab961946e16a9f558de1e2b",
+      "sourceId": "nyt-world",
+      "sourceName": "NYT World",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "古巴的关塔那摩湾基地是什么？",
+      "businessNote": "该海军基地是美国在海外历史最悠久的军事设施，在超过一个世纪的运营中曾多次成为争议的焦点。2023年的关塔那摩湾海军基地。",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "excerpt": "",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "id": "e348331de84c7c6683270b04",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "从 Claude 中移除欺诈防范测试",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "excerpt": "",
+      "publishedAt": "2026-12-29T01:13:50.000Z",
+      "id": "b851d3f2a487feb82c8cada1",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "人性化",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+      "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+      "excerpt": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+      "publishedAt": "2026-12-29T01:09:43.000Z",
+      "id": "6f3dea285bc3abe14e0e0ba1",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "堪萨斯城的泰勒·斯威夫特时代对商业有利",
+      "businessNote": "这位流行天后对特拉维斯·凯尔西的球队和氛围表示忠诚。他们的爱情故事为精品店、美发沙龙甚至模仿者创造了一个小产业。",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D/A - Under Armour, Inc. (0001336917) (Subject)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1336917/000094787126001135/0000947871-26-001135-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0000947871-26-001135 Size: 346 KB",
+      "publishedAt": "2026-12-29T00:49:07.000Z",
+      "id": "dfe05bb4a52928fd99ca52ec",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表13D/A - 安德玛公司（0001336917）（标的公司）",
+      "businessNote": "提交日期：2026-12-28 账户编号：0000947871-26-001135 大小：346 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "SCHEDULE 13D/A - FAIRFAX FINANCIAL HOLDINGS LTD/ CAN (0000915191) (Filed by)",
+      "url": "https://www.sec.gov/Archives/edgar/data/915191/000094787126001135/0000947871-26-001135-index.htm",
+      "excerpt": "Filed: 2026-12-28 AccNo: 0000947871-26-001135 Size: 346 KB",
+      "publishedAt": "2026-12-29T00:49:07.000Z",
+      "id": "25071b9cac902bdd7256ca7c",
+      "sourceId": "sec-edgar",
+      "sourceName": "SEC EDGAR",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "附表13D/A - FAIRFAX FINANCIAL HOLDINGS LTD/ CAN（0000915191）（提交人）",
+      "businessNote": "提交日期：2026-12-28 账户编号：0000947871-26-001135 大小：346 KB",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+      "excerpt": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck. President Trump, in an interview with The New York Times shortly after the military carried out strikes on what he said was a “large accumulation” of drones and missiles in Cuba, said on Monday that he would have been “delinquent” had he not taken action.",
+      "publishedAt": "2026-12-29T00:15:50.000Z",
+      "id": "eeac0ce5156dc241b199f02c",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "对古巴采取强硬措施，特朗普无视中期选举后的政治态势",
+      "businessNote": "总统已明确表示，他将无视政治气候中对他不利的急剧转变，并且他无意像跛脚鸭那样执政。特朗普总统在……之后不久接受《纽约时报》采访时表示……",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+      "excerpt": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender. Secretary of State Marco Rubio on Monday at Mar-a-Lago in Florida, where both he and President Trump made clear that they wanted to see a change in Cuba’s government.",
+      "publishedAt": "2026-12-29T00:05:54.000Z",
+      "id": "c061d58c67fd7452167a2384",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "马可·卢比奥重塑古巴的目标正受到美国空袭的考验",
+      "businessNote": "目前尚不清楚美国的这次空袭将在政治上对国务卿产生怎样的影响，共和党人认为他是强有力的总统候选人。国务卿马可·卢比奥周一在佛罗里达州的马阿拉戈庄园，他和……",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "How an Aussie digger became a test case down under",
+      "url": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+      "excerpt": "A geopolitical wrangle over a rare earths miner might now be heading for a precedent-setting resolution",
+      "publishedAt": "2026-12-29T00:01:01.000Z",
+      "id": "5137a7dcf3e2b15af578ed60",
+      "sourceId": "financial-times",
+      "sourceName": "Financial Times",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "一名澳大利亚矿工如何成为南半球的判例",
+      "businessNote": "围绕一家稀土矿业公司的地缘政治争端，现在可能正朝着一个开创先例的解决方案迈进。",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+      "excerpt": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar. The capitol building in Havana after the U.S. conducted airstrikes on a Cuban military installation on Monday.",
+      "publishedAt": "2026-12-28T23:45:18.000Z",
+      "id": "696e7fda206540fc4f345a6b",
+      "sourceId": "nyt-world",
+      "sourceName": "NYT World",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "在美国的打击之下，古巴别无良策",
+      "businessNote": "在美国发动袭击后，古巴面临着一个意图颠覆其政府的、实力远胜于己的对手，而其盟友则袖手旁观。美国对古巴军事设施实施空袭后，哈瓦那的国会大厦……",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "excerpt": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+      "publishedAt": "2026-12-28T23:40:01.000Z",
+      "id": "b9ff98b5efcc7d09559bd3af",
+      "sourceId": "phys-org",
+      "sourceName": "Phys.org",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "有序金纳米粒子将光学增强扩展到孤立热点之外",
+      "businessNote": "一项新研究通过将超小金纳米颗粒组装成有序的单层超晶格，实现了大面积和空间均匀的表面等离激元场增强。该研究由合肥物质科学研究院的杨梁宝教授领衔……",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+      "excerpt": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.",
+      "publishedAt": "2026-12-28T23:22:33.000Z",
+      "id": "76ec1b128c5773416af3c9e4",
+      "sourceId": "nyt-politics",
+      "sourceName": "NYT Politics",
+      "section": "policy",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "美国对古巴的打击行动使2028年潜在总统候选人产生分歧",
+      "businessNote": "美国对古巴的空袭促使潜在的民主党总统候选人要求弹劾和传唤，而共和党则意见分歧。",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
+      "url": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T23:11:31.000Z",
+      "id": "f6e44ac5858635412f5fced6",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "黄仁勋向其与妻子创立的基金会捐赠英伟达股份",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
+      "excerpt": "BYD Co.’s ability to sell an electric vehicle for less than $10,000 rests on a strategy that brings production of almost everything from chips to steering wheels in-house. Its expansion into manufacturing in Europe will test how much of that model it can re-create abroad.",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "id": "c18a07adf7575c0287d4bde4",
+      "sourceId": "bloomberg-industries",
+      "sourceName": "Bloomberg Industries",
+      "section": "business",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": true,
+      "paywalled": true,
+      "summaryZh": "比亚迪的欧洲扩张将对其内部电动汽车战略 playbook 提出考验",
+      "businessNote": "比亚迪能够以不到1万美元的价格销售电动汽车，其诀窍在于采取了一种将从芯片到方向盘的几乎所有零部件的生产都纳入内部的策略。其在欧洲的制造业扩张将考验……",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial",
+      "url": "https://seekingalpha.com/news/4687060-verastem-enrolls-first-line-pancreatic-cancer-patients-in-late-stage-vs-7375-trial?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T22:54:56.000Z",
+      "id": "dd5e42b0ce11ba0ead00d315",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Verastem 将晚期胰腺癌患者纳入 VS-7375 晚期试验",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "excerpt": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
+      "publishedAt": "2026-12-28T22:40:01.000Z",
+      "id": "8ce6aae5f0b292b4b6c02e6d",
+      "sourceId": "phys-org",
+      "sourceName": "Phys.org",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "毕竟，英仙座双星团并不是真正的双星团。",
+      "businessNote": "在盖亚时代之前的几十年里，英仙座的双星团——h和χ英仙座（NGC 869和NGC 884）——是唯一已知的双星疏散星团的例子。如果在晴朗的夜晚仰望英仙座和仙后座之间的天空，您就能看到它们……",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Southland secures NYSE American compliance extension through March 2028",
+      "url": "https://seekingalpha.com/news/4687059-southland-secures-nyse-american-compliance-extension-through-march-2028?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T22:24:30.000Z",
+      "id": "0cac1ea03ca3c7b471dfa345",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Southland获得纽约证券交易所美国分所的合规性延期，有效期至2028年3月",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "id": "a534b5eba850301432bad96e",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "section": "tech",
+      "subGroup": "ai",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "38 年后，莫里斯蠕虫的原始源代码得以恢复",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Block gets preliminary court approval for $150M shareholder suit settlement",
+      "url": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T21:57:39.000Z",
+      "id": "36506ac6b92b997c741c8d19",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Block就1.5亿美元股东诉讼和解获得法院初步批准",
+      "businessNote": "",
+      "importance": 4,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Medical Properties Trust closes on $866M credit facility refinancing",
+      "url": "https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T21:43:13.000Z",
+      "id": "8f4bdcaf29a96ba1f9a3c593",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Medical Properties Trust完成8.66亿美元信贷额度再融资",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Ocean Power Technologies receives NYSE notice over delayed quarterly filing",
+      "url": "https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?feed_item_type=news",
+      "excerpt": "",
+      "publishedAt": "2026-12-28T21:42:31.000Z",
+      "id": "d597b84b0951d4e9a901caae",
+      "sourceId": "seeking-alpha",
+      "sourceName": "Seeking Alpha · Market News",
+      "section": "investing",
+      "lang": "en",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "Ocean Power Technologies收到纽交所关于延迟提交季度报告的通知",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
       ],
       "aiEnriched": false
     },
@@ -285,69 +982,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Here’s the latest.",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:28:08.000Z",
-      "id": "b5bea5ca6f6c32ab6788d888",
-      "sourceId": "nyt-world",
-      "sourceName": "NYT World",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "这是最新的。",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
-      "excerpt": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender. Marco Rubio, the secretary of state, speaking on Monday at Mar-a-Lago in Florida, where both he and President Trump both made clear they wanted to see a change in Cuba’s government.",
-      "publishedAt": "2026-12-28T21:23:12.000Z",
-      "id": "c061d58c67fd7452167a2384",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "美国空袭为马可·卢比奥重塑古巴的目标提供了支持",
-      "businessNote": "目前尚不清楚美国的这次空袭将在政治上对国务卿产生怎样的影响，共和党人认为他是强有力的总统候选人。国务卿马可·鲁比奥周一在佛罗里达州的海湖庄园发表讲话，当……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "ARMOUR Residential REIT declares $0.24 dividend",
-      "url": "https://seekingalpha.com/news/4687052-armour-residential-reit-declares-0_24-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:20:30.000Z",
-      "id": "5c009164ecd97bc1690ff879",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "ARMOUR Residential REIT宣布派发0.24美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
       "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
       "excerpt": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
@@ -365,325 +999,6 @@
       "importance": 3,
       "tags": [
         "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "First Trust Enhanced Short Maturity ETF declares $0.215 dividend",
-      "url": "https://seekingalpha.com/news/4687051-first-trust-enhanced-short-maturity-etf-declares-0_215-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:19:30.000Z",
-      "id": "547e09516be1ec0f712a7cf0",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "First Trust Enhanced Short Maturity ETF宣布派发0.215美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend",
-      "url": "https://seekingalpha.com/news/4687050-ft-vest-laddered-autocallable-barrr-and-res-inc-etf-declares-0_1324-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:18:52.000Z",
-      "id": "9644d84d7aabcfb14b5507a3",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "FT Vest Laddered Autocallable Barrr & Res Inc ETF宣布派发0.1324美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend",
-      "url": "https://seekingalpha.com/news/4687049-ft-vest-autocallable-barrier-and-high-income-etf-declares-0_2186-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:18:15.000Z",
-      "id": "50f592921003b2847cb8ecb7",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "FT Vest Autocallable Barrier & High Income ETF宣布派发0.2186美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "FT Vest Laddered Autocallable Barrier & Income ETF declares $0.1716 dividend",
-      "url": "https://seekingalpha.com/news/4687048-ft-vest-laddered-autocallable-barrier-and-income-etf-declares-0_1716-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:17:42.000Z",
-      "id": "6ce644642c2e5982e3dc5d49",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "FT Vest Laddered Autocallable Barrier & Income ETF 宣布派发 0.1716 美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "FT Vest Laddered Autocallable Bffr & Rslnt Inc ETF declares $0.1229 dividend",
-      "url": "https://seekingalpha.com/news/4687047-ft-vest-laddered-autocallable-bffr-and-rslnt-inc-etf-declares-0_1229-dividend?feed_item_type=news",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T21:17:04.000Z",
-      "id": "c68d69bb5f9578c97b3f8138",
-      "sourceId": "seeking-alpha",
-      "sourceName": "Seeking Alpha · Market News",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "FT Vest Laddered Autocallable Bffr & Rslnt Inc ETF宣布派发0.1229美元股息",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Unclear What Comes Next For Cuba’s Leaders",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-      "excerpt": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on. President Miguel Díaz-Canel of Cuba in May. He took office after more than six decades of Castro family rule.",
-      "publishedAt": "2026-12-28T21:02:41.000Z",
-      "id": "f1a4b09db9ea6af99db9c5bc",
-      "sourceId": "nyt-world",
-      "sourceName": "NYT World",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "古巴领导层的未来走向尚不明朗",
-      "businessNote": "尼古拉斯·马杜罗于1月被罢免委内瑞拉总统职务后，美国官员曾预测，古巴的共产党领导人也将很快步其后尘。但他们仍在苦苦支撑。古巴总统米格尔·迪亚斯-卡内尔，摄于5月。他在……之后就职。",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-      "excerpt": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
-      "publishedAt": "2026-12-28T21:00:01.000Z",
-      "id": "684bfb8491372b1d00532689",
-      "sourceId": "phys-org",
-      "sourceName": "Phys.org",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "显微镜尖端将红外光聚焦，一次激发一氧化碳一个振动步长",
-      "businessNote": "选择性激发分子振动为控制化学反应提供了一条有希望的途径。分子的振动能是量子化的，形成一个离散能级阶梯。通过连续吸收……",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
-      "excerpt": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
-      "publishedAt": "2026-12-28T20:40:01.000Z",
-      "id": "c4468a93fe6c869a0384c899",
-      "sourceId": "phys-org",
-      "sourceName": "Phys.org",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "2027年，月亮和太阳将联手打造又一个精彩纷呈的太空盛宴之年",
-      "businessNote": "2027年，月亮和太阳将携手合作，共同谱写又一个太空奇观的辉煌篇章。",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "World is in a transitional moment: NASDAQ’s Friedman",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-      "excerpt": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Bloomberg)",
-      "publishedAt": "2026-12-28T20:39:35.000Z",
-      "id": "f2345ef66ade79037ef7d345",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "世界正处于一个过渡时期：纳斯达克的弗里德曼",
-      "businessNote": "值此执掌纳斯达克十周年之际，首席执行官Adena Friedman阐述了推动该交易平台发展的各项收购和战略。她与彭博社的Dani Burger谈到自己如何带领纳斯达克经历变革，以及她应对……的计划。",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T20:39:24.000Z",
-      "id": "d2f240a4761ef1ef16de9164",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "监管机构将与六旗云霄飞车有关的脑损伤归咎于乘客",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T20:36:56.000Z",
-      "id": "0032b46613aaad4dca2cde6a",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "检查 Claude 的木马程序是否在您的设备上运行",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T20:36:07.000Z",
-      "id": "663f61c0cb8fbb450a9c7297",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "是时候使用DeClaude了",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Surveillance cameras more focused on diverse communities, study reveals",
-      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
-      "excerpt": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
-      "publishedAt": "2026-12-28T20:28:43.000Z",
-      "id": "2aaade3b82f5f11242b2924b",
-      "sourceId": "phys-org",
-      "sourceName": "Phys.org",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "研究显示，监控摄像头更多地聚焦于多元化社区",
-      "businessNote": "开车去家得宝买些油漆，送孩子上学，或者穿过城镇去赴医生的预约，您的行踪很可能被记录在一个警方可以访问的数据库中。",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-      "excerpt": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
-      "publishedAt": "2026-12-28T20:21:17.000Z",
-      "id": "9aa978bd37f87d029931608e",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "巴西财政部预计，卢拉第四个任期内总债务将增加",
-      "businessNote": "即使巴西政府实现了财政目标，预计到卢拉总统第四个任期结束时，巴西的公共债务仍将达到国内生产总值的92%，这凸显了其即将上任的财政部长所面临的挑战……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "excerpt": "",
-      "publishedAt": "2026-12-28T20:16:25.000Z",
-      "id": "c35101b40e23d40401d0bba1",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "section": "tech",
-      "subGroup": "ai",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "由于缺乏资金，Linux 手册页不再维护",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "前沿科技"
       ],
       "aiEnriched": false
     },
@@ -731,69 +1046,6 @@
       "aiEnriched": false
     },
     {
-      "title": "U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html",
-      "excerpt": "Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said. The damaged military installation in Cuba.",
-      "publishedAt": "2026-12-28T19:39:54.000Z",
-      "id": "451e111b395a6e87e331ffde",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "五角大楼负责人表示，美国曾试图限制古巴袭击中的平民风险",
-      "businessNote": "参谋长联席会议主席表示，在夜间进行的这次袭击中使用了小型炸弹，袭击是从古巴领空外发动的。古巴受损的军事设施。",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
-      "excerpt": "The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe. Bill Gates at his office in Kirkland, Wash., in August. Mr. Gates’s donation of $10 billion has given him greater capacity to engage in international affairs than ever before.",
-      "publishedAt": "2026-12-28T19:38:44.000Z",
-      "id": "b4474e51b379ffcb0b713cde",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "比尔·盖茨向一家新成立的非营利组织捐赠了至少100亿美元",
-      "businessNote": "微软创始人悄然建立了一个组织，使他有能力在全球范围内实现其政策目标。8月，比尔·盖茨在其位于华盛顿州柯克兰的办公室。盖茨先生捐赠的100亿美元使他……",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-      "excerpt": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.",
-      "publishedAt": "2026-12-28T19:22:46.000Z",
-      "id": "76ec1b128c5773416af3c9e4",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "美国对古巴的打击行动使2028年潜在总统候选人产生分歧",
-      "businessNote": "美国对古巴的空袭促使潜在的民主党总统候选人要求弹劾和传唤，而共和党则意见分歧。",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
       "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
       "excerpt": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands. The State Courts in Singapore on Monday, ahead of a hearing involving Megaspeed.",
@@ -815,35 +1067,14 @@
       "aiEnriched": false
     },
     {
-      "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-      "excerpt": "Kim Forrest, founder and chief investment officer at Bokeh Capital Partners, expects 2027 to be rocky, similar to the second half of 2026, with substantial market volatility. Still, she says a longer investment horizon may reveal bargains. (Source: Bloomberg)",
-      "publishedAt": "2026-12-28T18:58:41.000Z",
-      "id": "7ec2fc2d2810011df2145b98",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "Bokeh的Forrest认为股市未来一年将充满挑战",
-      "businessNote": "Bokeh Capital Partners 创始人兼首席投资官 Kim Forrest 预计，2027 年将像 2026 年下半年一样动荡不安，市场波动性将很大。不过，她表示，更长的投资期限可能会带来超值机会……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
       "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
       "excerpt": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval. Viewing construction of the White House ballroom from the Washington Monument this month.",
       "publishedAt": "2026-12-28T18:52:58.000Z",
       "id": "952a584fa6e95b6efeb1f83f",
-      "sourceId": "nyt-politics",
-      "sourceName": "NYT Politics",
-      "section": "policy",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
       "lang": "en",
       "topicTags": [],
       "isMajorNewspaper": true,
@@ -852,28 +1083,7 @@
       "businessNote": "民主党参议员表示，这家社交媒体巨头提供了有关一项法律和解的详细信息，该和解在未经国会批准的情况下被用于特朗普总统的华盛顿形象改造。从华盛顿……观赏白宫宴会厅的施工情况……",
       "importance": 3,
       "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
-      "excerpt": "Economist, historian and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others think about money and its central role in our world. Sadly, Perry passed away unexpectedly in October. This episode is a tribute to Mehrling — and to celebrate his life and his work, we’re speaking to three perfect guests. Listen wherever you get your podcasts. (Source: Bloomberg)",
-      "publishedAt": "2026-12-28T18:34:01.000Z",
-      "id": "3022e5658f108b82f222cf5b",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "零星股：我们为何仍在向佩里·梅尔林学习",
-      "businessNote": "经济学家、历史学家和教授Perry Mehrling是《Odd Lots》的朋友。作为许多人的老师和节目的长期嘉宾，他改变了我们和其他人对金钱及其在我们世界中核心作用的看法。令人痛心的是，Perry去世了……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -899,23 +1109,23 @@
       "aiEnriched": false
     },
     {
-      "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-      "excerpt": "It’s a December to forget for the $4.6 trillion US municipal bond market.",
-      "publishedAt": "2026-12-28T18:13:39.000Z",
-      "id": "e60a42963a3b36d973800f06",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
+      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+      "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+      "excerpt": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans. An Xcel Energy electrical substation in Slayton, Minn. Residents there have been working to replace Xcel with their own municipal electric utility.",
+      "publishedAt": "2026-12-28T18:18:04.000Z",
+      "id": "6bcf876435b0b92e04a8ae9a",
+      "sourceId": "nyt-business",
+      "sourceName": "NYT Business",
+      "section": "business",
       "lang": "en",
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "随着投资者抽走资金，市政债券损失创下1981年以来最差的12月表现",
-      "businessNote": "对于规模达4.6万亿美元的美国市政债券市场来说，这是一个令人难忘的12月。",
+      "summaryZh": "面对停电和糟糕的服务，美国城市转向公共电力",
+      "businessNote": "在一些地方，居民和地方领导人正通过寻求与为大多数美国人提供服务的投资者控股公用事业公司分手，来应对服务质量差和电费上涨的问题。明尼苏达州斯莱顿的一座Xcel Energy变电站……",
       "importance": 3,
       "tags": [
-        "资本与投资"
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -938,27 +1148,6 @@
       "importance": 3,
       "tags": [
         "前沿科技"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-      "excerpt": "General Wesley Clark (Ret.), former US Southern Command commander-in-chief, discusses the history of Cuba’s national security threat to the United States and examines the state of US foreign policy under the Trump administration. (Source: Bloomberg)",
-      "publishedAt": "2026-12-28T17:44:00.000Z",
-      "id": "755097f043cc90d662caf986",
-      "sourceId": "bloomberg-markets",
-      "sourceName": "Bloomberg Markets",
-      "section": "investing",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "韦斯利·克拉克将军表示，古巴一直对美国国家安全构成威胁",
-      "businessNote": "美国南方司令部前总司令卫斯理·克拉克（Wesley Clark）将军（退役）阐述了古巴对美国国家安全的威胁史，并剖析了特朗普政府治下的美国外交政策现状。（来源：……",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
       ],
       "aiEnriched": false
     },
@@ -998,27 +1187,6 @@
       "paywalled": true,
       "summaryZh": "LIV高尔夫球明星将注销1500万美元的破产索赔，以增加对供应商的付款",
       "businessNote": "布莱森·德尚博预计将成为在联赛停赛期间拒绝恢复训练的几名球员之一",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "US Miner Virtus Gets $475 Million Loan for Congo Copper Projects",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-miner-virtus-gets-475-million-loan-for-congo-copper-projects",
-      "excerpt": "Virtus Minerals, a firm led by US military veterans, said it obtained a $475 million credit facility on behalf of a recently acquired Congolese copper and cobalt miner at the heart of the Trump administration’s efforts to secure supplies of critical minerals.",
-      "publishedAt": "2026-12-28T17:22:12.000Z",
-      "id": "c09f443625e2615e54df93ad",
-      "sourceId": "bloomberg-industries",
-      "sourceName": "Bloomberg Industries",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "美国矿业公司Virtus获得4.75亿美元贷款，用于刚果铜矿项目",
-      "businessNote": "由美国退伍军人领导的公司Virtus Minerals表示，该公司代表最近收购的一家刚果铜钴矿商获得了4.75亿美元的信贷额度，这是特朗普政府为确保……供应而做出努力的核心内容。",
       "importance": 3,
       "tags": [
         "商业与产业"
@@ -1069,27 +1237,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Cutting the digital cord in 2027",
-      "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed?syn-25a6b1a6=1",
-      "excerpt": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
-      "publishedAt": "2026-12-28T17:00:35.000Z",
-      "id": "55a4b612bb9428636ee8cba5",
-      "sourceId": "financial-times",
-      "sourceName": "Financial Times",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "2027年剪断数字脐带",
-      "businessNote": "一位社交媒体用户开玩笑地将每天收到的有关个人数据泄露的电子邮件比作圣诞倒数日历。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "Strange distortions in cosmic light could unmask dark matter",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
       "excerpt": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
@@ -1107,27 +1254,6 @@
       "importance": 3,
       "tags": [
         "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-      "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-      "excerpt": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
-      "publishedAt": "2026-12-28T16:39:21.000Z",
-      "id": "6f3dea285bc3abe14e0e0ba1",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "堪萨斯城的泰勒·斯威夫特时代对商业有利",
-      "businessNote": "这位流行天后对特拉维斯·凯尔西的球队和氛围表示忠诚。他们的爱情故事为精品店、美发沙龙甚至模仿者创造了一个小产业。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -1301,27 +1427,6 @@
       "aiEnriched": false
     },
     {
-      "title": "UK, German Power Prices Turn Negative in Windy Holiday Period",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/uk-german-power-prices-turn-negative-in-windy-holiday-period",
-      "excerpt": "Power prices fell below zero in parts of Europe on Monday as blustery weather combined with low demand during the period between Christmas and New Year’s Eve.",
-      "publishedAt": "2026-12-28T13:09:33.000Z",
-      "id": "3bfcb018f175e86540c39d68",
-      "sourceId": "bloomberg-industries",
-      "sourceName": "Bloomberg Industries",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "英国、德国的电价在多风的假期期间变为负值",
-      "businessNote": "周一，由于大风天气加上圣诞节至除夕期间需求低迷，欧洲部分地区的电价跌至零以下。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "‘Understanding the complexity of the proteome is key to curing diseases’",
       "url": "https://cen.acs.org/analytical-chemistry/big-data/tiannan-guo-proteomic-virtual-cell/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
       "excerpt": "Tiannan Guo discusses his thoughts on proteomic virtual cell models and where AI in biochemistry is heading",
@@ -1370,27 +1475,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
-      "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
-      "excerpt": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom. The year was defined by mega-transactions like the I.P.O. of Anthropic, but dealmakers say that 2027 could bring big challenges.",
-      "publishedAt": "2026-12-28T12:13:51.000Z",
-      "id": "1090d8e54a8f0475c7b8f711",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "大宗交易主导了 2026 年。2027 年能否重现这一成功？",
-      "businessNote": "大型收购和IPO在很大程度上与人工智能的蓬勃发展息息相关，推动了这一年的交易活动。但重大挑战迫在眉睫。这一年以Anthropic的IPO等巨额交易为标志，但交易撮合者表示……",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
       "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
       "excerpt": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.",
@@ -1433,27 +1517,6 @@
       "aiEnriched": false
     },
     {
-      "title": "How One Trader Tried to Ride Out the Nvidia Storm",
-      "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
-      "excerpt": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that. After months of stock market gyrations, Daniel Clay is trying not to look at his phone.",
-      "publishedAt": "2026-12-28T10:01:52.000Z",
-      "id": "3dd949693a7a2d954debe254",
-      "sourceId": "nyt-business",
-      "sourceName": "NYT Business",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": true,
-      "paywalled": true,
-      "summaryZh": "一位交易员是如何试图熬过英伟达风暴的",
-      "businessNote": "近年来，像Daniel Clay这样的散户投资者纷纷涌入股市。有些人已经深刻地领教了由此带来的风险。经过数月的股市波动，Daniel Clay正努力不去关注他的……",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "This invisible light could make indoor air safer",
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "excerpt": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
@@ -1490,7 +1553,7 @@
       "isMajorNewspaper": false,
       "paywalled": true,
       "summaryZh": "2027 年太空领域的下一步是什么？",
-      "businessNote": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of…",
+      "businessNote": "2027年，世界将迎来太空时代开端70周年。1957年10月，苏联发射了第一颗人造卫星“Sputnik 1”。苏联曾计划发射一颗更先进的卫星，以取代……",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -1511,8 +1574,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "In 2026, Americans soured on data centers and their energy demands",
-      "businessNote": "If 2026 was a popularity contest, data centers lost. Badly. That growing public backlash promises to influence the scale of the AI buildout — and where it gets its energy from. It’s not that data centers were well-liked to begin with . I m…",
+      "summaryZh": "2026年，美国人对数据中心及其能源需求感到不满",
+      "businessNote": "如果2026年是一场人气竞赛，那么数据中心输定了。而且输得很惨。公众的强烈反弹与日俱增，这必将影响人工智能建设的规模，以及其能源的来源。并不是说数据中心一开始就广受欢迎。我……",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -1533,11 +1596,32 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Balcony solar took off in the US in 2026. What’s in store for 2027?",
-      "businessNote": "2026 was a banner year for balcony solar in America. The small, portable tech is well established in Germany , but at the beginning of 2026, just one U.S. state had legalized it: the Republican stronghold of Utah. Throughout the year, more…",
+      "summaryZh": "阳台光伏于 2026 年在美国兴起。2027 年又将有何展望？",
+      "businessNote": "2026年是美国阳台光伏的辉煌之年。这种小型便携式技术在德国已经非常成熟，但在2026年初，美国只有共和党大本营犹他州一个州将其合法化。在这一年里，更多……",
       "importance": 3,
       "tags": [
         "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "把超市开小、不做开业促销：沃尔玛北京重启新店扩张",
+      "url": "https://www.latepost.com/news/dj_detail?id=3880",
+      "excerpt": "沃尔玛在北京原有 5 家超市，过去 15 年没开过新店。如今它计划在半年内再开 6 家，把北京的门店数翻一倍多。 打头阵的顺义华联店 12 月 25 日开业。过去，一家沃尔玛大卖场动辄上万平方米，卖几万种商品；顺义店只有 3000 多平方米，卖约 1 万种商品，也没有新店开业常见的促销和满减券，但开业当天依然人山人海。 商场门口摆着一把巨大的雷神之锤，不少年轻人和家长带着孩子停下来合影；进了超市，烘焙区有碱水面包做的缩小版雷神之锤，进门最显眼的位置放着应季草莓、火锅食材和年货，旁边隔几步就有一个试吃摊位。这是北京唯一一家沃尔玛《复仇者联盟 5》主题店，也是它在北京开出的第一家 “新一代门店”。 沃尔玛商店业态总裁祝骏希望，一家人周末来逛这样一家变小了的超市，从进门到出去，能待上三四十分钟——同时，这家店还要接周边 5 公里内的线上订单。重做商品、把店开小、坚持 “品质基础上的天天平价（EDLP）” 而不做促销，沃尔玛正在用一套和过去大卖场不同的做法，把顾客重新拉回门店。 逛一家 3000 多平方米的大店 老式沃尔玛大卖场常常占两层楼，顾客得绕一段路才能找到入口，进门后再推着购物车上楼，绕完一大圈才能结账。一位参与门店改造的员工管这种格局叫 “小口大肚子”——门开得越宽，靠墙能摆的货架就越少，过去门店舍不得这块陈列面积。现在卖场改小了，入口反倒拓宽，让顾客一出电梯就能看见里面卖什么。 顺义店采用单层设计，主通道比过去宽，沿着一条 U 形动线就能逛完。离入口最近的是烘焙区、鲜花区和应季水果。作为沃尔玛和迪士尼年度合作的一部分，顺义店配合《复仇者联盟 5》划出了六个漫威主题区，卖联名食品、玩具和家居服——这是沃尔玛在全国五座城市做的第五家沃尔玛《复联 5》主题店。 烘焙区挨着牛奶的冷柜。在采购体系里，面包和牛奶分属两个品类。过去超市里哪些货架摆在一起，大体取决于采购怎么分工；现在设计门店，团队会先调出顾客的购物记录，看哪些东西经常出现在同一张小票上，按顾客购物场景把相关品类聚到一起。 火锅区也是按这个思路摆的。买齐一顿火锅的食材，围着三面货柜转一圈就差不多了——海鲜、丸子、蔬菜，连同切好的蒜蓉都放在一起，冷柜上还顺手摆了一瓶去火锅味的衣物喷雾。 门店的陈列也会跟着季节时常更换。眼下是不时不食·草莓季，同一批红颜草莓送到顺义店，一部分摆上入口处的水果货架，另一部分由店员当天",
+      "publishedAt": "2026-12-28T07:12:00.000Z",
+      "id": "33b9d714e089eb2f88b3460f",
+      "sourceId": "latepost",
+      "sourceName": "晚点 LatePost",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "把超市开小、不做开业促销：沃尔玛北京重启新店扩张",
+      "businessNote": "沃尔玛在北京原有 5 家超市，过去 15 年没开过新店。如今它计划在半年内再开 6 家，把北京的门店数翻一倍多。 打头阵的顺义华联店 12 月 25 日开业。过去，一家沃尔玛大卖场动辄上万平方米，卖几万种商品；顺义店只有 3000 多平方米，卖约 1 万种商品，也没有新店开业常见的促销和满减券，但开业当天依然人山人海。 商场门口摆着一把巨大的雷神之锤，不少年轻人和家长带着孩子停下来合影；进了超市，烘焙区有碱水面包做的缩小版雷神之锤，进门最显眼的位置放着应季草莓、火锅食材和年…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -1554,8 +1638,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Willow Notetaker for iOS",
-      "businessNote": "Meeting notes you can take with you Discussion | Link",
+      "summaryZh": "iOS 版 Willow Notetaker",
+      "businessNote": "您可以随身携带的会议笔记讨论 | 链接",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1575,8 +1659,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "ZigZag",
-      "businessNote": "Modern tools for machine embroidery Discussion | Link",
+      "summaryZh": "曲折",
+      "businessNote": "用于机器刺绣的现代工具讨论 | 链接",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1584,11 +1668,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Cell-free production and purification of eukaryotic proteins using Xenopus egg extracts",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777056v1?rss=1",
-      "excerpt": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology. However, each cell-free platform works well for a limited range of protein targets. Developing complementary platforms can therefore expand the range of protein products available for diverse applications. Xenopus egg extracts are essentially undiluted cytoplasm from frog eggs and have been used primarily to reconstitute cellular processes such as mitosis. Egg extracts support protein biogenesis, a less widely appreciated capacity that had yet to be harnessed for preparative protein production. Here, we repurpose egg extracts for preparative-scale protein production, developing a workflow that yields purified recombinant proteins from DNA templates in five days. In small droplet reactions, egg extracts produced more green fluorescent protein than the tested commercial wheat germ and rabbit reticulocyte systems. Running a large number of small-droplet reactions in para",
+      "title": "Folding Pathway Engineering of the Curvature of Genetically Encoded RNA Filaments",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777084v1?rss=1",
+      "excerpt": "Curved protein filaments that store elastic strain drive membrane remodeling in cells. Genetically encoded RNA origami filaments have been built to mimic such cytoskeleton filaments but so far involved straight filaments from unstrained RNA tiles. Here, we develop two-helix RNA origami tiles that fold while being transcribed and quickly self-assemble isothermally end-to-end into filaments of various shapes. Filament shape is set not only by the sequence but also by the order in which the tile folds during transcription: when an internal kissing loop pairs before the tile is complete, the tile is trapped in a bent, strained state and assembles into curved filaments and rings, whereas shifting the transcription start site abolishes the ordered assembly. Simulations estimate the stored strain at about 4.5 kBT per tile. The curved state is kinetically trapped, and the filaments slowly straighten within weeks without coming apart. Aptamers inserted at defined sites remain accessible to bind",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "id": "663e9623318a533e97580a32",
+      "id": "b7a4c860b24a6641de63150e",
       "sourceId": "biorxiv-synbio",
       "sourceName": "bioRxiv · Synthetic Biology",
       "section": "papers",
@@ -1598,8 +1682,8 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Cell-free production and purification of eukaryotic proteins using Xenopus egg extracts",
-      "businessNote": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology. However, each cell-free platform works well for a limited range of protein targets. Developing complementary platforms…",
+      "summaryZh": "遗传编码RNA丝状体的曲率折叠途径工程",
+      "businessNote": "储存弹性应变的弯曲蛋白质丝驱动细胞中的膜重塑。人们已经构建了遗传编码的RNA折纸丝，以模拟此类细胞骨架丝，但迄今为止所涉及的都是来自无应变RNA的直线丝……",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -1621,8 +1705,8 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Bioelectronics with PIEZO1 channels in supported lipid bilayers differentiates between K+ and H+ conductivity",
-      "businessNote": "In biological systems, cells communicate with ionic currents mediated by ion channels embedded in the cell membrane. Bioelectronic devices that translate proton (H+) currents into electronic signals can measure specific ionic fluxes from i…",
+      "summaryZh": "具有PIEZO1通道的生物电子学在支持的脂质双层中区分K+和H+的电导率",
+      "businessNote": "在生物系统中，细胞通过嵌入细胞膜的离子通道介导的离子电流进行交流。将质子（H+）电流转换为电子信号的生物电子器件可以测量来自……的特定离子通量。",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -1630,11 +1714,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1?rss=1",
-      "excerpt": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics. In open-loop consortia, however, therapeutic output remains strongly coupled to community dynamics: the delivered dose depends on strain abundance, declines when burdened producer cells are outcompeted, and may accumulate through basal expression even without induction. Here, we present a self-regulating, two-strain Escherichia coli consortium that closes a cross-strain negative-feedback loop around the secreted therapeutic, enabling the delivered molecule to regulate its own synthesis. A controller strain detects heme, an indicator of intestinal bleeding, and releases a quorum-sensing signal that activates production of butyrate, an anti-inflammatory metabolite depleted in inflammatory bowel disease, in a receiver strain. Engineering the receiver in probiotic E. coli Nissle 1917 required placing a seven-gene butyrate",
+      "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776446v1?rss=1",
+      "excerpt": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways. Its output is set mainly at initiation, the focus of most engineering approaches. Few studies have harnessed elongation to tune expression, and fewer still have asked whether codon order, rather than identity, shapes output. The question has remained open because the amino acid sequence of a protein constrains design to synonymous codon choice, leaving codon order fixed. Here we lift this constraint with the novel Split GFP Rheostat (SGR), in which split inteins flanking any coding insert reconstitute superfolder GFP, so that the insert's effect on yield and growth can be measured. Very high initiation rates reduced yield in Escherichia coli and cell-free expression, with growth recovery in the former, indicating that translation had become elongation-limited. Operating in this regime makes the SGR sensitive to codon order. At identical codon composition, mult",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "id": "629440ae7b02d9fa4edcd0a9",
+      "id": "a7ccb0a3ea0342938a039b00",
       "sourceId": "biorxiv-synbio",
       "sourceName": "bioRxiv · Synthetic Biology",
       "section": "papers",
@@ -1644,8 +1728,8 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy",
-      "businessNote": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics. In open-loop consortia, however, therapeutic output remains strongly…",
+      "summaryZh": "一种裂解型GFP变阻器揭示了密码子顺序对蛋白质产量和表达负担的影响",
+      "businessNote": "高效翻译对于蛋白质的合成至关重要，进而对于基因回路和代谢途径的工程化也至关重要。其输出主要在起始阶段设定，这是大多数工程方法的重点。很少有研究利用el……",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -1667,8 +1751,31 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Engineering Extracellular Vesicles for the Delivery of Cis- and Trans-Amplifying RNA Replicons",
-      "businessNote": "Self-amplifying RNA (saRNA) provides a promising platform for vaccines and protein replacement therapy. Its ability to amplify within recipient cells enables higher and more sustained protein expression at lower RNA doses than conventional…",
+      "summaryZh": "工程化细胞外囊泡用于递送顺式和反式扩增RNA复制子",
+      "businessNote": "自我扩增RNA（saRNA）为疫苗和蛋白质替代疗法提供了一个前景广阔的平台。它能够在受体细胞内扩增，因此与传统方法相比，在较低的RNA剂量下也能实现更高且更持久的蛋白质表达……",
+      "importance": 3,
+      "tags": [
+        "顶尖论文"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "Cell-free production and purification of eukaryotic proteins using Xenopus egg extracts",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777056v1?rss=1",
+      "excerpt": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology. However, each cell-free platform works well for a limited range of protein targets. Developing complementary platforms can therefore expand the range of protein products available for diverse applications. Xenopus egg extracts are essentially undiluted cytoplasm from frog eggs and have been used primarily to reconstitute cellular processes such as mitosis. Egg extracts support protein biogenesis, a less widely appreciated capacity that had yet to be harnessed for preparative protein production. Here, we repurpose egg extracts for preparative-scale protein production, developing a workflow that yields purified recombinant proteins from DNA templates in five days. In small droplet reactions, egg extracts produced more green fluorescent protein than the tested commercial wheat germ and rabbit reticulocyte systems. Running a large number of small-droplet reactions in para",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "id": "663e9623318a533e97580a32",
+      "sourceId": "biorxiv-synbio",
+      "sourceName": "bioRxiv · Synthetic Biology",
+      "section": "papers",
+      "lang": "en",
+      "topicTags": [
+        "synbio"
+      ],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "使用非洲爪蟾卵提取物进行真核蛋白质的无细胞生产和纯化",
+      "businessNote": "无细胞蛋白质生产可快速获得纯化的重组蛋白质，用于了解真核生物学。然而，每个无细胞平台仅适用于有限范围的蛋白质靶标。开发互补平台……",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -1690,8 +1797,8 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "A digital molecular microscope reveals coordinated secretion dynamics in CAR-T serial killing",
-      "businessNote": "Cytotoxic immune cells coordinate their physical behaviors with dynamic molecular secretion to eliminate target cells. How secretion is organized across successive target encounters remains poorly understood because existing microscopy tec…",
+      "summaryZh": "数字分子显微镜揭示了CAR-T细胞连续杀伤中的协调分泌动力学",
+      "businessNote": "细胞毒性免疫细胞将它们的物理行为与动态分子分泌协调起来，以消灭靶细胞。由于现有的显微镜技术……，人们对分泌物如何在连续的目标遭遇中进行组织仍知之甚少。",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -1711,8 +1818,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-      "businessNote": "European Commission Press release Brussels, 28 Dec 2026 Today, the European Commission disbursed €33 billion in final payments under the Recovery and Resilience Facility (RRF) to Italy, Romania and Slovakia, bringing this landmark instrume…",
+      "summaryZh": "欧盟委员会向意大利、罗马尼亚和斯洛伐克支付了超过330亿欧元的最终款项，为欧洲的复苏和转型翻开了具有里程碑意义的一页。",
+      "businessNote": "欧盟委员会新闻稿布鲁塞尔，2026年12月28日今天，欧盟委员会根据“恢复与韧性机制”（RRF）向意大利、罗马尼亚和斯洛伐克支付了330亿欧元的最终款项，使这一具有里程碑意义的工具……",
       "importance": 3,
       "tags": [
         "政策与监管"
@@ -1732,8 +1839,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Grind",
-      "businessNote": "A macOS app for managing your beats and loops Discussion | Link",
+      "summaryZh": "研磨",
+      "businessNote": "一款用于管理节拍和循环的 macOS 应用程序讨论 | 链接",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1753,8 +1860,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Claude Cross-Project Messaging",
-      "businessNote": "Let your Claude projects talk to each other Discussion | Link",
+      "summaryZh": "Claude 跨项目消息传送",
+      "businessNote": "让您的 Claude 项目相互交流讨论 | 链接",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1774,8 +1881,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Cruise holidays are bigger than ever",
-      "businessNote": "Supersize vessels are luring ever more passengers",
+      "summaryZh": "邮轮度假比以往任何时候都更受欢迎",
+      "businessNote": "超大型邮轮正吸引着越来越多的乘客",
       "importance": 3,
       "tags": [
         "商业与产业"
@@ -1795,8 +1902,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Can America beat China in open AI models?",
-      "businessNote": "Amazon, Nvidia and others are taking up the fight",
+      "summaryZh": "美国能在开放式人工智能模型方面胜过中国吗？",
+      "businessNote": "亚马逊、英伟达等公司正在加入这场竞争",
       "importance": 3,
       "tags": [
         "商业与产业"
@@ -1822,6 +1929,48 @@
       "importance": 3,
       "tags": [
         "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "瑤芯微（上海）電子科技股份有限公司（9875）｜股份配发结果",
+      "excerpt": "",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801342_c.pdf",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "id": "89db7f789f3ff2439a308f95",
+      "sourceId": "hkex",
+      "sourceName": "港交所披露易",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "瑤芯微（上海）電子科技股份有限公司（9875）｜股份配发结果",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "昆侖新能源材料技術（ 宜昌） 股份有限公司（3917）｜股份配发结果",
+      "excerpt": "",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801378_c.pdf",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "id": "c7fda3d44fd9e552d9bc5f8b",
+      "sourceId": "hkex",
+      "sourceName": "港交所披露易",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "昆侖新能源材料技術（ 宜昌） 股份有限公司（3917）｜股份配发结果",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -1860,8 +2009,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-      "businessNote": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The com…",
+      "summaryZh": "一架飞翼喷气式飞机正加速驶向2027年的首飞",
+      "businessNote": "一架形状像蝠鲼的全尺寸示范飞机正在加州莫哈韦沙漠的一个机库中成型。总部位于加州长滩的初创公司JetZero表示，这种飞翼式飞机可以将客机的燃油消耗量最多降低一半。该公司……",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -1882,7 +2031,7 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "visiongrep",
-      "businessNote": "grep for images, built for AI agents Discussion | Link",
+      "businessNote": "用于搜索图像的 grep，专为 AI 代理打造讨论 | 链接",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -1946,8 +2095,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "How Much Does YouTube Pay? Revenue, Views, and Channel Value",
-      "businessNote": "See how YouTube earnings, views and monetization affect channel value, and what buyers check before buying a monetized YouTube channel. The post How Much Does YouTube Pay? Revenue, Views, and Channel Value appeared first on Empire Flippers…",
+      "summaryZh": "YouTube 的收益是多少？收入、观看次数和频道价值",
+      "businessNote": "了解YouTube的收入、观看次数和变现如何影响频道价值，以及买家在购买变现的YouTube频道之前会检查哪些内容。文章《YouTube的收入是多少？收入、观看次数和频道价值”一文最初发表于Empire Flippers……",
       "importance": 3,
       "tags": [
         "反茧房盲盒 · 隐形生意与真实交易"
@@ -2053,8 +2202,8 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "businessNote": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "summaryZh": "Nvidia最老牌的盟友Super Micro是如何成为中国芯片走私的后门的",
+      "businessNote": "Super Micro已成为英伟达的负担，使其更深地卷入对向中国买家销售价值25亿美元的服务器和受限芯片的调查。",
       "importance": 3,
       "tags": [
         "前沿科技"
@@ -2122,6 +2271,27 @@
       "importance": 3,
       "tags": [
         "全球贸易与供应链"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "押注、造血、全球化，一家中国创新药企走过十五年",
+      "url": "https://www.latepost.com/news/dj_detail?id=3878",
+      "excerpt": "2024 年，默沙东的抗癌药 Keytruda（业内常叫它 “K 药”）卖出近 295 亿美元，是那一年销售额最高的药物。一年后，K 药又多卖了 22 亿美元，却丢掉了全球最畅销药物的位置。 超过它的是两款减重降糖药。按同一分子合并计算销售额，礼来的替尔泊肽和诺和诺德的司美格鲁肽分别卖了约 365 亿和 345 亿美元。 背后是长期未能满足的治疗需求。代谢慢病涉及的人群更大，用药周期也更长。替尔泊肽和司美格鲁肽所属的 GLP-1（胰高血糖素样肽-1）类药物最早用于降糖。减重适应症获批后，一部分没有糖尿病、但因肥胖或超重需要治疗的人也开始用药，且大多需要长期使用。 在中国，信达生物很早就押注了这两类药物。2012 年，成立不到一年的信达生物决定研发一款肿瘤免疫药，和 K 药一样，靶点是 PD-1（程序性死亡受体-1）。那时全球还没有一款 PD-1 药物获批。到 2018 年，这款名为达伯舒的药物获批上市，比 K 药在中国获批晚了 5 个月。 2019 年，信达决定重金投入代谢领域时，它的第一款抗癌药才卖了几个月。司美格鲁肽带动的 GLP-1 用药热潮还要再等几年。2025 年，信达的中国原研药玛仕度肽先后获批用于体重管理和降糖。 信达生物成立的 2011 年前后，国内创新药行业几乎从零起步。此后，中国团队开发新分子、做临床研究的效率不断提高。国内推进药品审评改革，药品注册规则逐步与国际接轨，港交所推出 18A 上市规则，医保支付体系也在完善。十五年后，中国创新药企已成为全球新药研发的重要力量。 据动脉网统计，2025 年全球医药对外授权（License-out）交易总额前 10 名中，有 8 笔来自中国药企，2026 年上半年仍然是 8 笔。信达生物与武田制药、辉瑞、礼来的三笔对外专利授权合作位列其中。 这十五年，信达生物几乎赶上了中国创新药产业环境的每一次变化。此前，信达的药物早期研发、生产工艺、临床研究和产品商业化主要集中在肿瘤药等严肃医疗领域。 过去，信达卖的主要是抗癌药。如今，靠玛仕度肽进入减重降糖市场，它要面对更广泛的公众。与此同时，信达也开始和跨国药企争取在欧美共同开发、销售新药的权利。 中国第一批创新药企，在质疑中决定做 PD-1 中国一大批医药企业起步时，靠红药水、中成药和仿制药打开市场，以原料药和生产配套参与全球制药分工。 2010 年前后，国内市场",
+      "publishedAt": "2026-12-26T10:12:00.000Z",
+      "id": "46d2e505d582784180af89f6",
+      "sourceId": "latepost",
+      "sourceName": "晚点 LatePost",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "押注、造血、全球化，一家中国创新药企走过十五年",
+      "businessNote": "2024 年，默沙东的抗癌药 Keytruda（业内常叫它 “K 药”）卖出近 295 亿美元，是那一年销售额最高的药物。一年后，K 药又多卖了 22 亿美元，却丢掉了全球最畅销药物的位置。 超过它的是两款减重降糖药。按同一分子合并计算销售额，礼来的替尔泊肽和诺和诺德的司美格鲁肽分别卖了约 365 亿和 345 亿美元。 背后是长期未能满足的治疗需求。代谢慢病涉及的人群更大，用药周期也更长。替尔泊肽和司美格鲁肽所属的 GLP-1（胰高血糖素样肽-1）类药物最早用于降糖。减重…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -2268,69 +2438,6 @@
       "paywalled": false,
       "summaryZh": "Scan Global：迈入2027年的货运市场悖论",
       "businessNote": "Scan Global 团队写道：“随着 2026 年的临近，全球经济再次证明了其在面对一系列地缘政治和宏观经济逆风时所表现出的出色韧性。因此，需求水平也超出了……",
-      "importance": 3,
-      "tags": [
-        "全球贸易与供应链"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
-      "url": "https://xiaguangshe.com/17901/",
-      "excerpt": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Min […]",
-      "publishedAt": "2026-12-25T07:17:13.000Z",
-      "id": "c23925bf313223803b392fee",
-      "sourceId": "xiaguangshe",
-      "sourceName": "霞光社",
-      "section": "trade",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
-      "businessNote": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Min […]",
-      "importance": 3,
-      "tags": [
-        "全球贸易与供应链"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "第二十四届跨盈年度B2B营销高管峰会2027（CC2027）将于1月20-22日在上海举办",
-      "url": "https://xiaguangshe.com/17900/",
-      "excerpt": "AI ERA B2B MARKETERS: Efficiency First or Experience Fi […]",
-      "publishedAt": "2026-12-25T06:01:59.000Z",
-      "id": "f9e69d00ec074708f0565eef",
-      "sourceId": "xiaguangshe",
-      "sourceName": "霞光社",
-      "section": "trade",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "第二十四届跨盈年度B2B营销高管峰会2027（CC2027）将于1月20-22日在上海举办",
-      "businessNote": "AI ERA B2B MARKETERS: Efficiency First or Experience Fi […]",
-      "importance": 3,
-      "tags": [
-        "全球贸易与供应链"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "TÜV南德亮相“金翼耘”农业创新生态大会，参与“优农出海”计划发布",
-      "url": "https://xiaguangshe.com/17899/",
-      "excerpt": "北京2026年12月25日 /美通社/ — 2026年12月19至20日，TÜV南德意志集团（以下 […]",
-      "publishedAt": "2026-12-25T06:01:59.000Z",
-      "id": "81c700488ec1011b23556dd1",
-      "sourceId": "xiaguangshe",
-      "sourceName": "霞光社",
-      "section": "trade",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "TÜV南德亮相“金翼耘”农业创新生态大会，参与“优农出海”计划发布",
-      "businessNote": "北京2026年12月25日 /美通社/ — 2026年12月19至20日，TÜV南德意志集团（以下 […]",
       "importance": 3,
       "tags": [
         "全球贸易与供应链"
@@ -2533,29 +2640,6 @@
       "aiEnriched": false
     },
     {
-      "title": "Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1?rss=1",
-      "excerpt": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx). We demonstrate that Cas12a-mediated gene drive exhibits temperature-dependent super-Mendelian inheritance, with no significant reduction in egg production, larval output or hatching efficiency among heterozygous females carrying the drive allele. Our findings highlight the potential of Cas12a ",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "id": "f7c17198ebd1d856f8a9dd48",
-      "sourceId": "biorxiv-synbio",
-      "sourceName": "bioRxiv · Synthetic Biology",
-      "section": "papers",
-      "lang": "en",
-      "topicTags": [
-        "synbio"
-      ],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "靶向doublesex的Cas12a介导基因驱动，用于疟蚊按蚊的种群抑制",
-      "businessNote": "基因驱动系统经过工程改造，可在目标种群中偏向自身遗传，为降低病媒的传播能力和种群规模提供了一种有希望的策略。虽然基于CRISPR/Cas9的基因驱动已显示出……",
-      "importance": 3,
-      "tags": [
-        "顶尖论文"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "IEEE Commemorates 150 Years of the Telephone",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "excerpt": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations. Panelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell ",
@@ -2644,6 +2728,27 @@
       "importance": 3,
       "tags": [
         "前沿科技"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "晚点独家丨Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+      "url": "https://www.latepost.com/news/dj_detail?id=3879",
+      "excerpt": "《晚点 LatePost》独家获悉，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前具身智能核心团队约有 10 人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi 已购入机械臂、3D 打印机，设立专门的实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作。数据方案上，Kimi 同时在投入两个方向：一是仿真生成的合成数据，二是真机采集。 新进加盟 Kimi 的算法研究员在舞肌时曾负责研发灵巧手控制算法，去年在卡内基梅隆大学机器人研究所获得硕士学位，主要研究无人机与机械臂的协同控制，同年进入清华大学交叉信息研究院攻读博士，方向为人形机器人的运动控制与灵巧操作。 今年 9 月，上海科技大学、清华大学、舞肌等机构共同发表了一项研究成果，研究使用普通的第一视角视频数据，让模型能还原人手操作物体时的三维运动轨迹。 12 月初，《财经》报道，Kimi 正通过内部推荐接触具身智能人才，相比专攻大语言模型或具身基座模型的研究员，月之暗面更希望招到有真机部署经验的人。他们新招募人员的履历符合这种偏好。 此前，Kimi 已公开宣布与机器人公司 LiberAI 合作。按双方 11 月披露的分工，Kimi 的基座模型可以帮助分析机器人在仿真环境里操作失败的原因，筛选数据、调整训练方案，双方也在尝试把 Kimi 基座模型接入机器人的决策系统。LiberAI 在技术报告中明确披露，其自研机器人平台 LEO 搭载了舞肌灵巧手用于验证机器人操作模型。在组建自己的研究团队并购买实验本体后，Kimi 也可以进一步直接在具身硬件本体上验证模型能力。 月之暗面之外，包括智谱在内的大模型公司都在推进具身智能研发。据《财经》此前报道，MiniMax 已在面试人形机器人方向员工。DeepSeek 除了在公开渠道招聘具身方向工程师外，今年 6 月以来，已陆续参加宇树 IPO 战配，并投资了两家今年新成立的物理 AI 公司 Winverse AI（温宇瓦力）和理格万物。 今年 9 月 OpenAI 发布 GPT-6 Astra 后，通用大模型能在多大程度上替代专门为机器人训练的动作模型，成为具身智能行业关注的焦点。12 月 21 日，OpenAI 发布新一代模型 GPT-Ada，将机器人操作列为重点展示的七项能力之一。 GPT-Ada 能够在",
+      "publishedAt": "2026-12-24T10:12:00.000Z",
+      "id": "8f4167296d633457d2ae7f1d",
+      "sourceId": "latepost",
+      "sourceName": "晚点 LatePost",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "晚点独家丨Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+      "businessNote": "《晚点 LatePost》独家获悉，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前具身智能核心团队约有 10 人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi 已购入机械臂、3D 打印机，设立专门的实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作。数据方案上，Kimi 同时在投入两个方向：一是仿真生成的合成数据，二是真机采集。 新进加盟 Kimi 的算法研究员在舞肌时曾负责研发灵巧手控制算法…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -2793,6 +2898,27 @@
       "importance": 3,
       "tags": [
         "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "10 万专家、8 千元一条数据和 12% 通过率，大模型背后的数据生意",
+      "url": "https://www.latepost.com/news/dj_detail?id=3877",
+      "excerpt": "今年 11 月，国内一家给大模型公司提供训练数据的创业公司给中美 8 个大模型出了一道投资估值题，每个模型有 3 次回答机会，最终 24 份答卷没有一份合格。 其中一个大模型在读完了 8 份材料后，非常精确地把一家准备上市的公司开出的 38 亿元投前估值砍到了 17.36 亿元，但紧接着，在报告的同一页，它建议投资人的谈判底价可以设定在 34 亿元。 它甚至煞有介事地设计了一套谈判策略：卖方已经把要价从 41 亿元降到了 38 亿元，这一轮的领投方能接受的估值在 34 亿到 38 亿元之间。从 30 亿元起谈，既能给自己留足 4 亿元的让步空间，再辅以股份回购等保护条款，还能进一步降低投资风险。 交卷前，它还仔细核对了一遍 Word 和 Excel 里的数字，甚至真查出一处忘了更新的数字，改了过来。 但它给出的投资建议和自己的测算结果相矛盾。按照它的测算，30 亿元买进去，投资人在基准情形下的年化回报率只有 -0.8% 到 0.1%。 参加这次评测的好几个大模型，在一项由物理、化学、生物学专家出题、难度达到研究生水平的科学知识测试 GPQA Diamond 中，正确率都超过了 90%。即便在这次金融评测里，表现最好的模型也完成了近八成必须做对的事项。 这道题由数据公司智能知识设计。智能知识联合创始人兼总裁曾资文说，很多行业都有 “80 分等于 0 分，或者 90 分等于 0 分” 的情况，更何况把估值与谈判策略完全搞错这种事。 这就是模型的公开测评成绩与实际工作表现之间的落差。这道估值题有 49 条评分细则，都由智能知识专家网络中的金融工作者编写，其中 20 条缺一不可，而类似的题目一共有 35 道，在参与测评的大模型中，表现最好的模型的一次交付通过率也只有 12.4%。 由数据公司打造的中国 AI 评测体系意味着什么 智能知识创始人兼 CEO 汪涉洋说，在做了这么长时间的生意、卖数据给不同的模型公司之后，他想知道的是，假如自己是比亚迪或三一重工的一名中层管理者，手底下有一批机械工程师，每天要读图纸、做机械设计，“到底有百分之多少的工作模型已经能干得好了？” 很多 benchmark 衡量的是模型在科学、coding 或者 3D computer use 等方面的能力。但即便知道一个大模型的数学、编程和空间理解能力分别排在全世界第几，也很难回答汪涉洋的问题。 去年 ",
+      "publishedAt": "2026-12-24T05:12:00.000Z",
+      "id": "b1a56d2c8ee037220ccf0301",
+      "sourceId": "latepost",
+      "sourceName": "晚点 LatePost",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "10 万专家、8 千元一条数据和 12% 通过率，大模型背后的数据生意",
+      "businessNote": "今年 11 月，国内一家给大模型公司提供训练数据的创业公司给中美 8 个大模型出了一道投资估值题，每个模型有 3 次回答机会，最终 24 份答卷没有一份合格。 其中一个大模型在读完了 8 份材料后，非常精确地把一家准备上市的公司开出的 38 亿元投前估值砍到了 17.36 亿元，但紧接着，在报告的同一页，它建议投资人的谈判底价可以设定在 34 亿元。 它甚至煞有介事地设计了一套谈判策略：卖方已经把要价从 41 亿元降到了 38 亿元，这一轮的领投方能接受的估值在 34 亿到…",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -3866,48 +3992,6 @@
       "aiEnriched": false
     },
     {
-      "title": "合肥優艾智合機器人股份有限公司（3671）｜招股章程",
-      "excerpt": "",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100044_c.pdf",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "id": "3c22f8e6fdca6a308e93b08a",
-      "sourceId": "hkex",
-      "sourceName": "港交所披露易",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "合肥優艾智合機器人股份有限公司（3671）｜招股章程",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "深圳曦華科技股份有限公司（6155）｜新上市公告",
-      "excerpt": "",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100008_c.pdf",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "id": "215301b9a02c539e3e7eadf9",
-      "sourceId": "hkex",
-      "sourceName": "港交所披露易",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "深圳曦華科技股份有限公司（6155）｜新上市公告",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -4093,27 +4177,6 @@
       "importance": 3,
       "tags": [
         "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-      "excerpt": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "id": "3eb93149fd621fcbb9042b37",
-      "sourceId": "stratechery",
-      "sourceName": "Stratechery",
-      "section": "business",
-      "lang": "en",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "尖端科技视频：组装新电脑、OpenAI 的 Skydive 和 Claude 小工具、物理世界的护城河",
-      "businessNote": "Sharp Tech现已推出视频版，您可以在YouTube或Spotify上观看。",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
       ],
       "aiEnriched": false
     },
@@ -5247,27 +5310,6 @@
       "aiEnriched": false
     },
     {
-      "title": "中华人民共和国工业和信息化部 财政部公告2026年第40号",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_88df4d0ff3c64be8992cf151556463b2.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "28275c89d41fe5626508c6ca",
-      "sourceId": "miit",
-      "sourceName": "工信部",
-      "section": "policy",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "中华人民共和国工业和信息化部 财政部公告2026年第40号",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "国家发展改革委召开基础设施REITs工作协调推进会",
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261225_1410824.html",
       "publishedAt": "",
@@ -5302,6 +5344,27 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "商务部召开党组扩大会议",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "中华人民共和国工业和信息化部 财政部公告2026年第40号",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_88df4d0ff3c64be8992cf151556463b2.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "28275c89d41fe5626508c6ca",
+      "sourceId": "miit",
+      "sourceName": "工信部",
+      "section": "policy",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "中华人民共和国工业和信息化部 财政部公告2026年第40号",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5352,27 +5415,6 @@
       "aiEnriched": false
     },
     {
-      "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "76c48d368830a96f336c1317",
-      "sourceId": "miit",
-      "sourceName": "工信部",
-      "section": "policy",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "2026年12月24日国内成品油价格调整",
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
       "publishedAt": "",
@@ -5407,6 +5449,27 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "76c48d368830a96f336c1317",
+      "sourceId": "miit",
+      "sourceName": "工信部",
+      "section": "policy",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5457,27 +5520,6 @@
       "aiEnriched": false
     },
     {
-      "title": "中华人民共和国工业和信息化部 生态环境部公告2026年第36号",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_ece9d12fbecc44a2b8c4a5b9a049533d.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "6983b5e83a56e7016d95960b",
-      "sourceId": "miit",
-      "sourceName": "工信部",
-      "section": "policy",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "中华人民共和国工业和信息化部 生态环境部公告2026年第36号",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "国家发展改革委在青岛召开2026年推动集装箱铁水联运高质量发展现场会",
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410807.html",
       "publishedAt": "",
@@ -5512,6 +5554,27 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "中华人民共和国工业和信息化部 生态环境部公告2026年第36号",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_ece9d12fbecc44a2b8c4a5b9a049533d.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "6983b5e83a56e7016d95960b",
+      "sourceId": "miit",
+      "sourceName": "工信部",
+      "section": "policy",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "中华人民共和国工业和信息化部 生态环境部公告2026年第36号",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5562,27 +5625,6 @@
       "aiEnriched": false
     },
     {
-      "title": "工业和信息化部办公厅关于发布2026年中小企业人才培训“名师优课”优质课程的通知",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_d60b89070cb54de5bb6e17e159234a8a.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "943c9d678e71cc71d9b1e9a5",
-      "sourceId": "miit",
-      "sourceName": "工信部",
-      "section": "policy",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "工业和信息化部办公厅关于发布2026年中小企业人才培训“名师优课”优质课程的通知",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "政策与监管"
-      ],
-      "aiEnriched": false
-    },
-    {
       "title": "中巴经济走廊联合合作委员会第十五次会议成功召开",
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261222_1410778.html",
       "publishedAt": "",
@@ -5617,6 +5659,27 @@
       "isMajorNewspaper": false,
       "paywalled": false,
       "summaryZh": "全国商务工作会议在京召开",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "政策与监管"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "工业和信息化部办公厅关于发布2026年中小企业人才培训“名师优课”优质课程的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_d60b89070cb54de5bb6e17e159234a8a.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "943c9d678e71cc71d9b1e9a5",
+      "sourceId": "miit",
+      "sourceName": "工信部",
+      "section": "policy",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "工业和信息化部办公厅关于发布2026年中小企业人才培训“名师优课”优质课程的通知",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5669,11 +5732,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Over 300 Japan companies to report operating profit under new rules",
-      "url": "https://asia.nikkei.com/business/companies/over-300-japan-companies-to-report-operating-profit-under-new-rules",
+      "title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
       "excerpt": "",
       "publishedAt": "",
-      "id": "5dca9b2bae15acfeba8d508d",
+      "id": "69beef06e5e8a8f4ca3e64e4",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5681,7 +5744,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Over 300 Japan companies to report operating profit under new rules",
+      "summaryZh": "中国万科的股票因19亿美元的债务重组计划而创下历史新低",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5737,11 +5800,11 @@
       "aiEnriched": false
     },
     {
-      "title": "Can Vietnam's motorbike nation go electric?",
-      "url": "https://asia.nikkei.com/spotlight/asean-money/can-vietnam-s-motorbike-nation-go-electric",
+      "title": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
+      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
       "excerpt": "",
       "publishedAt": "",
-      "id": "c2b226bb4b9ac7bdd80cb7a9",
+      "id": "7c99ce3ad97adbb22d1c7dd4",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5749,7 +5812,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Can Vietnam's motorbike nation go electric?",
+      "summaryZh": "随着与立陶宛关系恶化，台湾的欧洲外交面临考验",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5804,11 +5867,11 @@
       "aiEnriched": false
     },
     {
-      "title": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
-      "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
+      "title": "Japan tech's corporate gender balance trails South Korea and Taiwan",
+      "url": "https://asia.nikkei.com/business/technology/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
       "excerpt": "",
       "publishedAt": "",
-      "id": "babdb600d8f120658ccbc2cb",
+      "id": "9e420aa52bf9f54f1c95d4bf",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5816,7 +5879,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
+      "summaryZh": "日本科技公司的性别平衡落后于韩国和台湾",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5873,11 +5936,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "Australia must quickly resolve its gas paradox",
-      "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox",
+      "title": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
+      "url": "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub",
       "excerpt": "",
       "publishedAt": "",
-      "id": "0b0097dc0c482bc4e95fdefd",
+      "id": "4de63a633c5d21045ff98c03",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5885,7 +5948,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Australia must quickly resolve its gas paradox",
+      "summaryZh": "斯里兰卡海军证实该岛已成为印度洋的毒品枢纽",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5943,11 +6006,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "US attack on Cuba draws criticism from France to Russia",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
+      "title": "Where will oil prices go? Asia could determine 2027 direction",
+      "url": "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction",
       "excerpt": "",
       "publishedAt": "",
-      "id": "3e2d52a2e532be044f6d4660",
+      "id": "acfa95bad9f3ac3ad709cc4f",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -5955,7 +6018,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "US attack on Cuba draws criticism from France to Russia",
+      "summaryZh": "油价将走向何方？亚洲可能决定2027年的走势",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -5964,11 +6027,11 @@
       "aiEnriched": false
     },
     {
-      "title": "一场“和鸣”，听见深圳跨境的下一程",
-      "url": "https://www.cifnews.com/article/190857",
+      "title": "AI模特也能跑出爆款了，一条针织裙7天卖出1万件！",
+      "url": "https://www.cifnews.com/article/190862",
       "publishedAt": "",
       "excerpt": "",
-      "id": "d9dc69032a2e0f9f6faf6ca3",
+      "id": "3243f938ce968f361be496bb",
       "sourceId": "cifnews",
       "sourceName": "雨果跨境",
       "section": "trade",
@@ -5976,7 +6039,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "一场“和鸣”，听见深圳跨境的下一程",
+      "summaryZh": "AI模特也能跑出爆款了，一条针织裙7天卖出1万件！",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6010,11 +6073,11 @@
       "briefingVersion": 2
     },
     {
-      "title": "Japan's positive views of South Korea top negative for 1st time: poll",
-      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-positive-views-of-south-korea-top-negative-for-1st-time-poll",
+      "title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
+      "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
       "excerpt": "",
       "publishedAt": "",
-      "id": "c83746bac57a4c3e99c2afa1",
+      "id": "f0889bbf927bd35403c72be7",
       "sourceId": "nikkei-asia",
       "sourceName": "Nikkei Asia",
       "section": "trade",
@@ -6022,7 +6085,7 @@
       "topicTags": [],
       "isMajorNewspaper": true,
       "paywalled": true,
-      "summaryZh": "Japan's positive views of South Korea top negative for 1st time: poll",
+      "summaryZh": "泰国在电子商务大洗牌中提高廉价进口商品壁垒",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6031,11 +6094,11 @@
       "aiEnriched": false
     },
     {
-      "title": "售价近3000元！日本这只AI毛绒宠物卖疯了",
-      "url": "https://www.cifnews.com/article/190855",
+      "title": "单品爆卖100万美刀！丑睡衣竟成美区爆款",
+      "url": "https://www.cifnews.com/article/190860",
       "publishedAt": "",
       "excerpt": "",
-      "id": "116df345a8b396e97603a590",
+      "id": "cea78116fc33428561122658",
       "sourceId": "cifnews",
       "sourceName": "雨果跨境",
       "section": "trade",
@@ -6043,7 +6106,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "售价近3000元！日本这只AI毛绒宠物卖疯了",
+      "summaryZh": "单品爆卖100万美刀！丑睡衣竟成美区爆款",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6052,19 +6115,124 @@
       "aiEnriched": false
     },
     {
-      "title": "· DeepSeek",
-      "url": "https://www.latepost.com/news/dj_detail?id=3872",
+      "title": "美国国防部将长鑫存储移出“中国军事企业”名单",
+      "url": "https://companies.caixin.com/2026-12-29/102519911.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "a23f97bc84e4705b2dc07498",
-      "sourceId": "latepost",
-      "sourceName": "晚点 LatePost",
+      "id": "e74706e1b6b7b57ee06d822f",
+      "sourceId": "caixin-business",
+      "sourceName": "财新商业",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "美国国防部将长鑫存储移出“中国军事企业”名单",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "年终盘点 | 中国资本扫货全球户外体育品牌，都想做出第二只“鸟” 消费者不会再因为一个国际品牌有历史、有知名度就买单。 9 6035 3小时前",
+      "url": "https://www.yicai.com/news/103510809.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "b1d612890c7b9ed7510deb9f",
+      "sourceId": "yicai",
+      "sourceName": "第一财经 · 产经",
       "section": "business",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "· DeepSeek",
+      "summaryZh": "年终盘点 | 中国资本扫货全球户外体育品牌，都想做出第二只“鸟” 消费者不会再因为一个国际品牌有历史、有知名度就买单。 9 6035 3小时前",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "李强会见柬埔寨首相洪玛奈",
+      "url": "https://www.jiemian.com/article/15499783.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "5409d33c9f44896e4af6bea0",
+      "sourceId": "jiemian",
+      "sourceName": "界面 · 产经",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "李强会见柬埔寨首相洪玛奈",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "T早报｜新加坡起诉黄乐原公司Megaspeed；美国国防部将长鑫存储移出“中国军事企业”名单；OpenAI四季度营收增速放缓",
+      "url": "https://companies.caixin.com/2026-12-29/102519947.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "b3f0ac38fd05b8b65455d52f",
+      "sourceId": "caixin-business",
+      "sourceName": "财新商业",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "T早报｜新加坡起诉黄乐原公司Megaspeed；美国国防部将长鑫存储移出“中国军事企业”名单；OpenAI四季度营收增速放缓",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "单抗生物药大考来了：首次全国集采今日开标 原研药企的竞标参与度远超以往。 7 6407 3小时前",
+      "url": "https://www.yicai.com/news/103510763.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "096a135b35281157deccb6ba",
+      "sourceId": "yicai",
+      "sourceName": "第一财经 · 产经",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "单抗生物药大考来了：首次全国集采今日开标 原研药企的竞标参与度远超以往。 7 6407 3小时前",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "商业与产业"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "摩尔线程张建中：中美AI算力之比达1∶7，差距必须靠芯片填补",
+      "url": "https://www.jiemian.com/article/15499780.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "84220814eb3a675445722aa3",
+      "sourceId": "jiemian",
+      "sourceName": "界面 · 产经",
+      "section": "business",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": false,
+      "summaryZh": "摩尔线程张建中：中美AI算力之比达1∶7，差距必须靠芯片填补",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6094,7 +6262,7 @@
       "aiEnriched": false
     },
     {
-      "title": "《冰雪奇缘》落地哈尔滨冰雪大世界，IP“现金牛”如何炼成｜乐言商业 《冰雪奇缘》系列IP用13年时间，完成了从单一电影内容资产，到横跨影视、音乐、文旅、零售衍生品多赛道的“超级现金牛”的蜕变。 8 6748 昨天 21:01",
+      "title": "《冰雪奇缘》落地哈尔滨冰雪大世界，IP“现金牛”如何炼成｜乐言商业 《冰雪奇缘》系列IP用13年时间，完成了从单一电影内容资产，到横跨影视、音乐、文旅、零售衍生品多赛道的“超级现金牛”的蜕变。 8 10840 昨天 21:01",
       "url": "https://www.yicai.com/news/103510402.html",
       "publishedAt": "",
       "excerpt": "",
@@ -6106,7 +6274,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "《冰雪奇缘》落地哈尔滨冰雪大世界，IP“现金牛”如何炼成｜乐言商业 《冰雪奇缘》系列IP用13年时间，完成了从单一电影内容资产，到横跨影视、音乐、文旅、零售衍生品多赛道的“超级现金牛”的蜕变。 8 6748 昨天 21:01",
+      "summaryZh": "《冰雪奇缘》落地哈尔滨冰雪大世界，IP“现金牛”如何炼成｜乐言商业 《冰雪奇缘》系列IP用13年时间，完成了从单一电影内容资产，到横跨影视、音乐、文旅、零售衍生品多赛道的“超级现金牛”的蜕变。 8 10840 昨天 21:01",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6115,11 +6283,11 @@
       "aiEnriched": false
     },
     {
-      "title": "特朗普称对古巴动武前曾联系美议员",
-      "url": "https://www.jiemian.com/article/15497580.html",
+      "title": "中公教育五连跌停，公司回应：正加班处理",
+      "url": "https://www.jiemian.com/article/15499774.html",
       "publishedAt": "",
       "excerpt": "",
-      "id": "2a15c9518e352a6aab7eab25",
+      "id": "0b46da44a7186756b59c9700",
       "sourceId": "jiemian",
       "sourceName": "界面 · 产经",
       "section": "business",
@@ -6127,7 +6295,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "特朗普称对古巴动武前曾联系美议员",
+      "summaryZh": "中公教育五连跌停，公司回应：正加班处理",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6136,179 +6304,11 @@
       "aiEnriched": false
     },
     {
-      "title": "消费税后移：一辆车的利润，明年开始重新分配 12月23日",
-      "url": "https://www.latepost.com/news/dj_detail?id=3876",
+      "title": "就在刚刚，中国创新药敲定4笔内循环BD，总额突破78亿",
+      "url": "https://www.vbdata.cn/1519111769",
       "publishedAt": "",
       "excerpt": "",
-      "id": "b57598706ea9596b872e1cc7",
-      "sourceId": "latepost",
-      "sourceName": "晚点 LatePost",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "消费税后移：一辆车的利润，明年开始重新分配 12月23日",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "SK海力士提前量产HBM4E AI芯片厂商调整HBM需求规格",
-      "url": "https://companies.caixin.com/2026-12-28/102519673.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "339e932cbe353df02969d122",
-      "sourceId": "caixin-business",
-      "sourceName": "财新商业",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "SK海力士提前量产HBM4E AI芯片厂商调整HBM需求规格",
-      "businessNote": "",
-      "importance": 4,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "华谊兄弟王忠军1.8亿元股权被冻结，押注AI再启用“狄仁杰”IP 王忠军的个人投资版图接连遭遇股权冻结之际，华谊兄弟也在试图用AI重新激活16年前的电影IP 9 10313 昨天 19:28",
-      "url": "https://www.yicai.com/news/103510224.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "0168fd9395efb271a6a8369a",
-      "sourceId": "yicai",
-      "sourceName": "第一财经 · 产经",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "华谊兄弟王忠军1.8亿元股权被冻结，押注AI再启用“狄仁杰”IP 王忠军的个人投资版图接连遭遇股权冻结之际，华谊兄弟也在试图用AI重新激活16年前的电影IP 9 10313 昨天 19:28",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "驻伊朗大使丛培武会见伊朗议会伊中友好小组主席内贾巴特",
-      "url": "https://www.jiemian.com/article/15497576.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "34a2253d977f6239eef33038",
-      "sourceId": "jiemian",
-      "sourceName": "界面 · 产经",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "驻伊朗大使丛培武会见伊朗议会伊中友好小组主席内贾巴特",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "高增长和高周转之后，谁在为量贩零食买单？ 12月17日",
-      "url": "https://www.latepost.com/news/dj_detail?id=3863",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "ac285632f303366659d611ce",
-      "sourceId": "latepost",
-      "sourceName": "晚点 LatePost",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "高增长和高周转之后，谁在为量贩零食买单？ 12月17日",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "大众中国对越出口在华研发新能源车型 但传统“全球车”面临挑战",
-      "url": "https://companies.caixin.com/2026-12-28/102519547.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "d17db5b6f4c51648da1742c5",
-      "sourceId": "caixin-business",
-      "sourceName": "财新商业",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "大众中国对越出口在华研发新能源车型 但传统“全球车”面临挑战",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "俞敏洪、吴向东、张宿义、王若飞畅谈中国白酒 2811 昨天 16:20",
-      "url": "https://www.yicai.com/news/103509776.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "c62ec6ac6045abc1016de681",
-      "sourceId": "yicai",
-      "sourceName": "第一财经 · 产经",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "俞敏洪、吴向东、张宿义、王若飞畅谈中国白酒 2811 昨天 16:20",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "美军：战机仍在空中待命，随时准备对古巴采取行动",
-      "url": "https://www.jiemian.com/article/15497573.html",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "f05bf8d8d2dd385a7f149a96",
-      "sourceId": "jiemian",
-      "sourceName": "界面 · 产经",
-      "section": "business",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "美军：战机仍在空中待命，随时准备对古巴采取行动",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "商业与产业"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "腾讯健康2026：从医院到指尖，从实验室到社会，让健康更触手可及",
-      "url": "https://www.vbdata.cn/1519111768",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "e61bee8fdb89f3c62c61dd8c",
+      "id": "ffb438a52791be261af90e7d",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6316,7 +6316,28 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "腾讯健康2026：从医院到指尖，从实验室到社会，让健康更触手可及",
+      "summaryZh": "就在刚刚，中国创新药敲定4笔内循环BD，总额突破78亿",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "2026智能制造系统解决方案揭榜挂帅优秀案例分析报告",
+      "url": "https://www.fxbaogao.com/detail/5991684",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "212cd79e1ccb264d28c2be68",
+      "sourceId": "fxbaogao",
+      "sourceName": "发现报告",
+      "section": "investing",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "2026智能制造系统解决方案揭榜挂帅优秀案例分析报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6346,19 +6367,19 @@
       "aiEnriched": false
     },
     {
-      "title": "每日精选研报-20261228",
-      "url": "https://www.fxbaogao.com/detail/5987306",
+      "title": "第二批耗材价格治理落地，睿心医疗补齐精准 PCI薄弱一环",
+      "url": "https://www.vbdata.cn/1519111770",
       "publishedAt": "",
       "excerpt": "",
-      "id": "2a5824860fa6754d8692d34c",
-      "sourceId": "fxbaogao",
-      "sourceName": "发现报告",
+      "id": "d90d887e57621186d2d7d0be",
+      "sourceId": "vbdata",
+      "sourceName": "动脉网",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "每日精选研报-20261228",
+      "paywalled": false,
+      "summaryZh": "第二批耗材价格治理落地，睿心医疗补齐精准 PCI薄弱一环",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6367,19 +6388,19 @@
       "aiEnriched": false
     },
     {
-      "title": "一家区域医药龙头，被供应商和银行断供了",
-      "url": "https://www.vbdata.cn/1519111767",
+      "title": "2026中国安防行业年度盘点报告",
+      "url": "https://www.fxbaogao.com/detail/5991685",
       "publishedAt": "",
       "excerpt": "",
-      "id": "746e24793d0b4b4ebd3c4d2e",
-      "sourceId": "vbdata",
-      "sourceName": "动脉网",
+      "id": "450afb63deced83013a40836",
+      "sourceId": "fxbaogao",
+      "sourceName": "发现报告",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "一家区域医药龙头，被供应商和银行断供了",
+      "paywalled": true,
+      "summaryZh": "2026中国安防行业年度盘点报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6409,19 +6430,19 @@
       "aiEnriched": false
     },
     {
-      "title": "2026年端侧AI行业研究报告",
-      "url": "https://www.fxbaogao.com/detail/5987831",
+      "title": "单点算法的尽头，拼的是产业经验与决策闭环 | AI制药2.0时代",
+      "url": "https://www.vbdata.cn/1519110655",
       "publishedAt": "",
       "excerpt": "",
-      "id": "b14cc1a6f8c2cf8d59f931f0",
-      "sourceId": "fxbaogao",
-      "sourceName": "发现报告",
+      "id": "1f76efb66c545f729f329792",
+      "sourceId": "vbdata",
+      "sourceName": "动脉网",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "2026年端侧AI行业研究报告",
+      "paywalled": false,
+      "summaryZh": "单点算法的尽头，拼的是产业经验与决策闭环 | AI制药2.0时代",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6430,19 +6451,19 @@
       "aiEnriched": false
     },
     {
-      "title": "平安漳州旅居线路首发暨平安居家服务体验中心盛大启幕",
-      "url": "https://www.vbdata.cn/1519111766",
+      "title": "迎接大拐点：2027年智能汽车策略报告",
+      "url": "https://www.fxbaogao.com/detail/5990628",
       "publishedAt": "",
       "excerpt": "",
-      "id": "d7eb45c453be90b454de9d08",
-      "sourceId": "vbdata",
-      "sourceName": "动脉网",
+      "id": "4a0c4dfc2b0fcd4e1df9f95f",
+      "sourceId": "fxbaogao",
+      "sourceName": "发现报告",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "平安漳州旅居线路首发暨平安居家服务体验中心盛大启幕",
+      "paywalled": true,
+      "summaryZh": "迎接大拐点：2027年智能汽车策略报告",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6472,19 +6493,19 @@
       "aiEnriched": false
     },
     {
-      "title": "2026年医疗AI行业研究报告",
-      "url": "https://www.fxbaogao.com/detail/5987830",
+      "title": "打造眼科专科“非临床”研究平台，视科医疗达成近200项项目合作",
+      "url": "https://www.vbdata.cn/1519111202",
       "publishedAt": "",
       "excerpt": "",
-      "id": "8a0aef5a97120ff58b3234d6",
-      "sourceId": "fxbaogao",
-      "sourceName": "发现报告",
+      "id": "9f5194364b89a8e435e6a1f9",
+      "sourceId": "vbdata",
+      "sourceName": "动脉网",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "2026年医疗AI行业研究报告",
+      "paywalled": false,
+      "summaryZh": "打造眼科专科“非临床”研究平台，视科医疗达成近200项项目合作",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6493,19 +6514,19 @@
       "aiEnriched": false
     },
     {
-      "title": "四年五次签约！让阿斯利康反复买单的中国AI抗体平台长什么样",
-      "url": "https://www.vbdata.cn/1519111008",
+      "title": "2026具身智能时代的汽车全域安全白皮书",
+      "url": "https://www.fxbaogao.com/detail/5991676",
       "publishedAt": "",
       "excerpt": "",
-      "id": "e65681c7229d7fd5ac8b13c1",
-      "sourceId": "vbdata",
-      "sourceName": "动脉网",
+      "id": "f13f968f08ad30e92890fd0f",
+      "sourceId": "fxbaogao",
+      "sourceName": "发现报告",
       "section": "investing",
       "lang": "zh",
       "topicTags": [],
       "isMajorNewspaper": false,
-      "paywalled": false,
-      "summaryZh": "四年五次签约！让阿斯利康反复买单的中国AI抗体平台长什么样",
+      "paywalled": true,
+      "summaryZh": "2026具身智能时代的汽车全域安全白皮书",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6535,32 +6556,11 @@
       "aiEnriched": false
     },
     {
-      "title": "2026年无糖饮料行业研究报告",
-      "url": "https://www.fxbaogao.com/detail/5987815",
+      "title": "【首发】龙藏生物完成数千万元Pre-A轮融资，加速植物干细胞生物制造平台产业化",
+      "url": "https://www.vbdata.cn/1519111374",
       "publishedAt": "",
       "excerpt": "",
-      "id": "babc20e42352f1b5684589be",
-      "sourceId": "fxbaogao",
-      "sourceName": "发现报告",
-      "section": "investing",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "2026年无糖饮料行业研究报告",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线",
-      "url": "https://www.vbdata.cn/1519111761",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "3113cc986af25fd2dcb0549b",
+      "id": "e1171498f2f516b746278b72",
       "sourceId": "vbdata",
       "sourceName": "动脉网",
       "section": "investing",
@@ -6568,7 +6568,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "云顶新耀与神州细胞达成SCT650C合作与许可协议，进一步丰富自身免疫性疾病领域产品管线",
+      "summaryZh": "【首发】龙藏生物完成数千万元Pre-A轮融资，加速植物干细胞生物制造平台产业化",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6577,32 +6577,11 @@
       "aiEnriched": false
     },
     {
-      "title": "东吴证券-如何理解美国GDPNow跌破1%？——海外周报-261228",
-      "url": "https://www.hibor.com.cn/data/f236d517f07ce3c53daa831535d9a106.html",
+      "title": "2026大屏个性化视频流推荐系统技术白皮书",
+      "url": "https://www.fxbaogao.com/detail/5991675",
       "publishedAt": "",
       "excerpt": "",
-      "id": "0051775cbd0f2655dc219c30",
-      "sourceId": "hibor",
-      "sourceName": "慧博研报",
-      "section": "investing",
-      "lang": "zh",
-      "topicTags": [],
-      "isMajorNewspaper": false,
-      "paywalled": true,
-      "summaryZh": "东吴证券-如何理解美国GDPNow跌破1%？——海外周报-261228",
-      "businessNote": "",
-      "importance": 3,
-      "tags": [
-        "资本与投资"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "title": "2026年即时零售行业研究报告",
-      "url": "https://www.fxbaogao.com/detail/5987828",
-      "publishedAt": "",
-      "excerpt": "",
-      "id": "d0831c49ba641ef8c1a7fe1b",
+      "id": "fbe7234bba2d96bc220fe26f",
       "sourceId": "fxbaogao",
       "sourceName": "发现报告",
       "section": "investing",
@@ -6610,7 +6589,28 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "2026年即时零售行业研究报告",
+      "summaryZh": "2026大屏个性化视频流推荐系统技术白皮书",
+      "businessNote": "",
+      "importance": 3,
+      "tags": [
+        "资本与投资"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "title": "东方金诚-2027年宏观经济展望：扩内需政策适度加力，经济有望平稳运行-261229",
+      "url": "https://www.hibor.com.cn/data/68e85ddbfb088820b4fd5df583af72a2.html",
+      "publishedAt": "",
+      "excerpt": "",
+      "id": "4bacbae9ae7ea22e8da9e1e9",
+      "sourceId": "hibor",
+      "sourceName": "慧博研报",
+      "section": "investing",
+      "lang": "zh",
+      "topicTags": [],
+      "isMajorNewspaper": false,
+      "paywalled": true,
+      "summaryZh": "东方金诚-2027年宏观经济展望：扩内需政策适度加力，经济有望平稳运行-261229",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6634,7 +6634,7 @@
       ],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "Remembering John Glass (1954-2026) Synthetic biology has lost one of the people who showed us how much there is still to learn about a living cell.",
+      "summaryZh": "缅怀约翰·格拉斯（1954-2026）合成生物学失去了一位向我们展示了关于活细胞还有多少知识有待学习的人。",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6643,11 +6643,11 @@
       "aiEnriched": false
     },
     {
-      "title": "一文读懂丨“肠治有方、抗耐破局”的结直肠癌化疗新选择——雷替曲塞",
-      "url": "https://bydrug.pharmcube.com/news/detail/29380f6567d19a362868000de911600c",
+      "title": "A股，V型反转！",
+      "url": "https://bydrug.pharmcube.com/news/detail/19345a2a4397f34c2edca31b73c463ab",
       "publishedAt": "",
       "excerpt": "",
-      "id": "879cec382f3b29229caa5e3b",
+      "id": "db00702124fca68c56fcae56",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6656,7 +6656,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "一文读懂丨“肠治有方、抗耐破局”的结直肠癌化疗新选择——雷替曲塞",
+      "summaryZh": "A股，V型反转！",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6689,11 +6689,11 @@
       "aiEnriched": false
     },
     {
-      "title": "酶‑光双交联生物墨水｜3D 生物打印活皮肤，有望抑制疤痕生成",
-      "url": "https://bydrug.pharmcube.com/news/detail/c0c6ba0118b5595978c31e43b2e7ca7d",
+      "title": "一期“益”会丨成功实现完全缓解！特瑞普利单抗BRICS方案治疗一例pMMR、PD-L1 CPS 30的局部晚期胰腺癌患者",
+      "url": "https://bydrug.pharmcube.com/news/detail/afdde22d0f3e3d3f543f5bf6effb6195",
       "publishedAt": "",
       "excerpt": "",
-      "id": "9671b5f1bb0219c44911a569",
+      "id": "ce4212dc82be4b66ad6ce242",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6702,7 +6702,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "酶‑光双交联生物墨水｜3D 生物打印活皮肤，有望抑制疤痕生成",
+      "summaryZh": "一期“益”会丨成功实现完全缓解！特瑞普利单抗BRICS方案治疗一例pMMR、PD-L1 CPS 30的局部晚期胰腺癌患者",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6735,11 +6735,11 @@
       "aiEnriched": false
     },
     {
-      "title": "100%实现3年零复发！两国联手造出\"一人一方\"癌症疫苗，把复发死神挡在门外",
-      "url": "https://bydrug.pharmcube.com/news/detail/1a6c34f3995f2a345f832f5796cfb577",
+      "title": "EFS HR低至0.36！NEOTORCH长期随访揭示特瑞普利单抗在可切除ⅢB期NSCLC中的治疗价值",
+      "url": "https://bydrug.pharmcube.com/news/detail/0327e019783e4f97146de53cdf732af7",
       "publishedAt": "",
       "excerpt": "",
-      "id": "f67c49d69198339f0349d282",
+      "id": "eb966f984a47972a4d420000",
       "sourceId": "pharmcube",
       "sourceName": "医药魔方",
       "section": "tech",
@@ -6748,7 +6748,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "100%实现3年零复发！两国联手造出\"一人一方\"癌症疫苗，把复发死神挡在门外",
+      "summaryZh": "EFS HR低至0.36！NEOTORCH长期随访揭示特瑞普利单抗在可切除ⅢB期NSCLC中的治疗价值",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6793,8 +6793,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "Springer Nature websites offline for days after cyberattack",
-      "businessNote": "Minimal information offered about protracted outage raises questions and frustration",
+      "summaryZh": "施普林格·自然旗下网站在遭受网络攻击后已离线多日",
+      "businessNote": "关于长时间停电的信息很少，这引起了疑问和不满",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -6802,11 +6802,11 @@
       "aiEnriched": false
     },
     {
-      "title": "28-Dec-2026 A copper-based nanozyme helps the immune system fight cancer Beijing Institute of Technology Press Co., Ltd Peer-Reviewed Publication Researchers from the Second Affiliated Hospital of Nanchang University, Ningbo Institute of Materials Technology and Engineering, Chinese Academy of Sciences, and Ningbo University of Finance & Economics developed a copper-based nanozyme that simultaneously induces two forms of cancer cell death, cuproptosis and apoptosis, to stimulate antitumor immune responses. In a mouse model of lung cancer, combining the nanozyme with anti-PD-1 immunotherapy ach",
-      "url": "https://www.eurekalert.org/news-releases/1157322",
+      "title": "28-Dec-2026 Patients of high-performing endoscopists have lower colorectal cancer risk American College of Physicians Peer-Reviewed Publication A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by lower-detecting physicians. Journal Annals of Internal Medicine",
+      "url": "https://www.eurekalert.org/news-releases/1157069",
       "publishedAt": "",
       "excerpt": "",
-      "id": "fc54fc85d7e0e3a711c13871",
+      "id": "87819eccc9eaec42226527b4",
       "sourceId": "eurekalert",
       "sourceName": "EurekAlert! · AAAS",
       "section": "papers",
@@ -6814,7 +6814,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "28-Dec-2026 A copper-based nanozyme helps the immune system fight cancer Beijing Institute of Technology Press Co., Ltd Peer-Reviewed Publication Researchers from the Second Affiliated Hospital of Nanchang University, Ningbo Institute of Materials Technology and Engineering, Chinese Academy of Sciences, and Ningbo University of Finance & Economics developed a copper-based nanozyme that simultaneously induces two forms of cancer cell death, cuproptosis and apoptosis, to stimulate antitumor immune responses. In a mouse model of lung cancer, combining the nanozyme with anti-PD-1 immunotherapy ach",
+      "summaryZh": "2026年12月28日接受高水平内镜医师检查的患者患结直肠癌的风险较低美国医师学会同行评审出版物一项回顾性队列研究发现，接受结肠镜检查的患者，如果其内镜医师的腺瘤检出率（ADR）较高（这是衡量结肠镜检查质量的一个关键指标），那么在接下来的十年中，他们患结直肠癌的可能性显著低于那些接受检出率较低的内镜医师检查的患者。",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6835,8 +6835,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
-      "businessNote": "As major lakes dry up, scientists worry about the region’s ecosystems",
+      "summaryZh": "厄尔尼诺现象给亚马逊地区带来严重干旱，引发数千起火灾",
+      "businessNote": "随着主要湖泊干涸，科学家们对该地区的生态系统感到担忧",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -6844,11 +6844,11 @@
       "aiEnriched": false
     },
     {
-      "title": "28-Dec-2026 Don’t give up – New Year’s resolutions are more successful than you might think Stockholm University Peer-Reviewed Publication Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year’s resolution is not to try harder, but to take a long-term approach. Journal PLOS One",
-      "url": "https://www.eurekalert.org/news-releases/1156667",
+      "title": "28-Dec-2026 A copper-based nanozyme helps the immune system fight cancer Beijing Institute of Technology Press Co., Ltd Peer-Reviewed Publication Researchers from the Second Affiliated Hospital of Nanchang University, Ningbo Institute of Materials Technology and Engineering, Chinese Academy of Sciences, and Ningbo University of Finance & Economics developed a copper-based nanozyme that simultaneously induces two forms of cancer cell death, cuproptosis and apoptosis, to stimulate antitumor immune responses. In a mouse model of lung cancer, combining the nanozyme with anti-PD-1 immunotherapy ach",
+      "url": "https://www.eurekalert.org/news-releases/1157322",
       "publishedAt": "",
       "excerpt": "",
-      "id": "9af612c541942ffea7a24e85",
+      "id": "fc54fc85d7e0e3a711c13871",
       "sourceId": "eurekalert",
       "sourceName": "EurekAlert! · AAAS",
       "section": "papers",
@@ -6856,7 +6856,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "28-Dec-2026 Don’t give up – New Year’s resolutions are more successful than you might think Stockholm University Peer-Reviewed Publication Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year’s resolution is not to try harder, but to take a long-term approach. Journal PLOS One",
+      "summaryZh": "2026年12月28日一种基于铜的纳米酶帮助免疫系统对抗癌症北京理工大学出版社有限公司同行评审出版物南昌大学第二附属医院、中国科学院宁波材料技术与工程研究所和宁波财经大学的研究人员开发了一种基于铜的纳米酶，该酶可同时诱导两种形式的癌细胞死亡，",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6877,8 +6877,8 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": true,
-      "summaryZh": "The most compelling Science News stories of 2026—as picked by our editors",
-      "businessNote": "From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year",
+      "summaryZh": "由我们的编辑精选的2026年最引人注目的《科学新闻》报道",
+      "businessNote": "从深度伪造到古老的狗，这些是今年令我们的新闻编辑印象深刻的文章",
       "importance": 3,
       "tags": [
         "顶尖论文"
@@ -6886,11 +6886,11 @@
       "aiEnriched": false
     },
     {
-      "title": "28-Dec-2026 Using a video game, neuroscientists map every brain area we use to navigate the world University of California - Berkeley Peer-Reviewed Publication UC Berkeley researchers analyzed fMRI data from the entire human cortex as volunteers navigated a virtual reality cityscape to pinpoint all the areas of the cortex involved in navigation. The ambitious, 10-year experiment pinpointed 11 areas, most of them previously unrecognized or poorly located in earlier studies. Their computational model of human brain navigation, which incorporates 38 different hypotheses, could help diagnose brain",
-      "url": "https://www.eurekalert.org/news-releases/1157409",
+      "title": "28-Dec-2026 Don’t give up – New Year’s resolutions are more successful than you might think Stockholm University Peer-Reviewed Publication Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year’s resolution is not to try harder, but to take a long-term approach. Journal PLOS One",
+      "url": "https://www.eurekalert.org/news-releases/1156667",
       "publishedAt": "",
       "excerpt": "",
-      "id": "5292b79c3e3132b8d059472e",
+      "id": "9af612c541942ffea7a24e85",
       "sourceId": "eurekalert",
       "sourceName": "EurekAlert! · AAAS",
       "section": "papers",
@@ -6898,7 +6898,7 @@
       "topicTags": [],
       "isMajorNewspaper": false,
       "paywalled": false,
-      "summaryZh": "28-Dec-2026 Using a video game, neuroscientists map every brain area we use to navigate the world University of California - Berkeley Peer-Reviewed Publication UC Berkeley researchers analyzed fMRI data from the entire human cortex as volunteers navigated a virtual reality cityscape to pinpoint all the areas of the cortex involved in navigation. The ambitious, 10-year experiment pinpointed 11 areas, most of them previously unrecognized or poorly located in earlier studies. Their computational model of human brain navigation, which incorporates 38 different hypotheses, could help diagnose brain",
+      "summaryZh": "2026年12月28日 别放弃——新年愿望的成功率比您想象的要高斯德哥尔摩大学同行评审出版物想开始锻炼、省钱或减少在手机上刷屏的时间吗？斯德哥尔摩大学牵头的一项新研究表明，坚持新年愿望的秘诀不是更加努力，而是采取长期的做法。期刊《PLOS One》",
       "businessNote": "",
       "importance": 3,
       "tags": [
@@ -6914,17 +6914,19 @@
       "section": "policy",
       "status": "ok",
       "count": 4,
-      "latencyMs": 3406,
+      "latencyMs": 4069,
       "endpoint": "https://www.gov.cn/zhengce/zuixin/"
     },
     {
       "sourceId": "miit",
       "name": "工信部",
       "section": "policy",
-      "status": "ok",
-      "count": 8,
-      "latencyMs": 6697,
-      "endpoint": "https://www.miit.gov.cn/zwgk/"
+      "status": "failed",
+      "count": 0,
+      "latencyMs": 4912,
+      "endpoint": "https://www.miit.gov.cn/zwgk/",
+      "error": "rsshub.app · HTTP 403 / rsshub.rssforever.com · HTTP 503 / rsshub.pseudoyu.com · ENOTFOUND / www.miit.gov.cn · ETIMEDOUT",
+      "retained": 4
     },
     {
       "sourceId": "ndrc",
@@ -6932,7 +6934,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 5191,
+      "latencyMs": 5201,
       "endpoint": "https://www.ndrc.gov.cn/xwdt/xwfb/"
     },
     {
@@ -6941,7 +6943,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 826,
+      "latencyMs": 1132,
       "endpoint": "https://www.mofcom.gov.cn/"
     },
     {
@@ -6950,7 +6952,7 @@
       "section": "policy",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1343,
+      "latencyMs": 1298,
       "endpoint": "https://www.nmpa.gov.cn/yaowen/ypjgyw/index.html",
       "error": "www.nmpa.gov.cn · HTTP 412",
       "retained": 0
@@ -6961,7 +6963,7 @@
       "section": "policy",
       "status": "failed",
       "count": 0,
-      "latencyMs": 2671,
+      "latencyMs": 3832,
       "endpoint": "https://www.nhc.gov.cn/",
       "error": "www.nhc.gov.cn · HTTP 412",
       "retained": 4
@@ -6972,7 +6974,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 871,
+      "latencyMs": 1153,
       "endpoint": "https://www.federalreserve.gov/feeds/press_all.xml"
     },
     {
@@ -6981,7 +6983,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1206,
+      "latencyMs": 1582,
       "endpoint": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
@@ -6990,7 +6992,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1362,
+      "latencyMs": 1712,
       "endpoint": "https://ec.europa.eu/commission/presscorner/api/rss"
     },
     {
@@ -6999,7 +7001,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1252,
+      "latencyMs": 1571,
       "endpoint": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
@@ -7008,7 +7010,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 759,
+      "latencyMs": 1042,
       "endpoint": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
     },
     {
@@ -7017,7 +7019,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 739,
+      "latencyMs": 1134,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -7026,7 +7028,7 @@
       "section": "policy",
       "status": "ok",
       "count": 8,
-      "latencyMs": 387,
+      "latencyMs": 1009,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
     },
     {
@@ -7035,7 +7037,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 3287,
+      "latencyMs": 2805,
       "endpoint": "https://cacs.mofcom.gov.cn/"
     },
     {
@@ -7044,7 +7046,7 @@
       "section": "trade",
       "status": "failed",
       "count": 0,
-      "latencyMs": 2232,
+      "latencyMs": 2817,
       "endpoint": "https://www.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/302275/index.html",
       "error": "www.customs.gov.cn · SELF_SIGNED_CERT_IN_CHAIN / www.customs.gov.cn · SELF_SIGNED_CERT_IN_CHAIN",
       "retained": 0
@@ -7055,7 +7057,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1437,
+      "latencyMs": 1530,
       "endpoint": "https://www.wto.org/library/rss/latest_news_e.xml"
     },
     {
@@ -7064,7 +7066,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1145,
+      "latencyMs": 1041,
       "endpoint": "https://asia.nikkei.com/rss/feed/nar"
     },
     {
@@ -7073,7 +7075,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1557,
+      "latencyMs": 1439,
       "endpoint": "https://restofworld.org/feed/"
     },
     {
@@ -7082,7 +7084,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1407,
+      "latencyMs": 1252,
       "endpoint": "https://theloadstar.com/feed/"
     },
     {
@@ -7091,7 +7093,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 201,
+      "latencyMs": 132,
       "endpoint": "https://www.supplychaindive.com/feeds/news/"
     },
     {
@@ -7100,7 +7102,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 508,
+      "latencyMs": 869,
       "endpoint": "https://www.cifnews.com/"
     },
     {
@@ -7109,7 +7111,7 @@
       "section": "trade",
       "status": "ok",
       "count": 8,
-      "latencyMs": 6779,
+      "latencyMs": 3773,
       "endpoint": "https://xiaguangshe.com/feed/"
     },
     {
@@ -7127,7 +7129,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 752,
+      "latencyMs": 412,
       "endpoint": "https://www.ft.com/companies"
     },
     {
@@ -7136,7 +7138,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 162,
+      "latencyMs": 232,
       "endpoint": "https://www.economist.com/business/rss.xml"
     },
     {
@@ -7145,9 +7147,9 @@
       "section": "business",
       "status": "failed",
       "count": 0,
-      "latencyMs": 5676,
+      "latencyMs": 4161,
       "endpoint": "https://www.reuters.com/business/",
-      "error": "rsshub.app · HTTP 403 / rsshub.rssforever.com · 请求超时 / rsshub.pseudoyu.com · ENOTFOUND / www.reuters.com · HTTP 401",
+      "error": "rsshub.app · HTTP 403 / rsshub.rssforever.com · HTTP 503 / rsshub.pseudoyu.com · ENOTFOUND / www.reuters.com · HTTP 401",
       "retained": 0
     },
     {
@@ -7156,7 +7158,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 440,
+      "latencyMs": 934,
       "endpoint": "https://feeds.bloomberg.com/industries/news.rss"
     },
     {
@@ -7173,9 +7175,9 @@
       "name": "晚点 LatePost",
       "section": "business",
       "status": "ok",
-      "count": 8,
-      "latencyMs": 6797,
-      "endpoint": "https://www.latepost.com/"
+      "count": 5,
+      "latencyMs": 1404,
+      "endpoint": "https://rsshub.rssforever.com/latepost"
     },
     {
       "sourceId": "caixin-business",
@@ -7183,7 +7185,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 420,
+      "latencyMs": 524,
       "endpoint": "https://companies.caixin.com/"
     },
     {
@@ -7192,7 +7194,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 324,
+      "latencyMs": 831,
       "endpoint": "https://www.yicai.com/news/gongsi/"
     },
     {
@@ -7201,7 +7203,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 926,
+      "latencyMs": 1411,
       "endpoint": "https://www.jiemian.com/lists/4.html"
     },
     {
@@ -7210,7 +7212,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 5707,
+      "latencyMs": 6154,
       "endpoint": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board"
     },
     {
@@ -7219,7 +7221,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 5039,
+      "latencyMs": 3549,
       "endpoint": "https://www.cninfo.com.cn/new/hisAnnouncement/query"
     },
     {
@@ -7228,7 +7230,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 205,
+      "latencyMs": 440,
       "endpoint": "https://stratechery.com/feed/"
     },
     {
@@ -7237,7 +7239,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 288,
+      "latencyMs": 410,
       "endpoint": "https://www.notboring.co/feed"
     },
     {
@@ -7246,7 +7248,7 @@
       "section": "business",
       "status": "ok",
       "count": 8,
-      "latencyMs": 811,
+      "latencyMs": 489,
       "endpoint": "https://www.asianometry.com/feed"
     },
     {
@@ -7255,7 +7257,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 22,
+      "latencyMs": 18,
       "endpoint": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
     },
     {
@@ -7264,7 +7266,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 112,
+      "latencyMs": 142,
       "endpoint": "https://feeds.bloomberg.com/markets/news.rss"
     },
     {
@@ -7273,7 +7275,7 @@
       "section": "investing",
       "status": "ok",
       "count": 7,
-      "latencyMs": 775,
+      "latencyMs": 206,
       "endpoint": "https://seekingalpha.com/market_currents.xml"
     },
     {
@@ -7282,7 +7284,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 754,
+      "latencyMs": 215,
       "endpoint": "https://pitchbook.com/news",
       "error": "pitchbook.com · HTTP 403",
       "retained": 0
@@ -7293,7 +7295,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 692,
+      "latencyMs": 263,
       "endpoint": "https://news.crunchbase.com/feed/"
     },
     {
@@ -7302,7 +7304,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 697,
+      "latencyMs": 256,
       "endpoint": "https://techcrunch.com/category/venture/feed/"
     },
     {
@@ -7311,7 +7313,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 815,
+      "latencyMs": 1145,
       "endpoint": "https://www.sec.gov/cgi-bin/browse-edgar"
     },
     {
@@ -7320,7 +7322,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 3352,
+      "latencyMs": 2823,
       "endpoint": "https://www.vbdata.cn/articleList"
     },
     {
@@ -7329,7 +7331,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 3407,
+      "latencyMs": 2811,
       "endpoint": "https://36kr.com/information/innovate/",
       "error": "36kr.com · 未发现有效条目 / 36kr.com · 未发现有效条目",
       "retained": 0
@@ -7338,12 +7340,10 @@
       "sourceId": "fxbaogao",
       "name": "发现报告",
       "section": "investing",
-      "status": "failed",
-      "count": 0,
-      "latencyMs": 11572,
-      "endpoint": "https://www.fxbaogao.com/category/2",
-      "error": "rsshub.app · HTTP 403 / rsshub.rssforever.com · HTTP 503 / rsshub.pseudoyu.com · ENOTFOUND / www.fxbaogao.com · UND_ERR_CONNECT_TIMEOUT",
-      "retained": 5
+      "status": "ok",
+      "count": 8,
+      "latencyMs": 2742,
+      "endpoint": "https://www.fxbaogao.com/category/2"
     },
     {
       "sourceId": "hibor",
@@ -7351,7 +7351,7 @@
       "section": "investing",
       "status": "ok",
       "count": 8,
-      "latencyMs": 3762,
+      "latencyMs": 3017,
       "endpoint": "https://www.hibor.com.cn/"
     },
     {
@@ -7360,7 +7360,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 417,
+      "latencyMs": 1205,
       "endpoint": "https://rss.art19.com/the-memo-by-howard-marks",
       "error": "www.oaktreecapital.com · 未发现有效条目 / rss.art19.com · 未发现有效条目",
       "retained": 0
@@ -7371,7 +7371,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1420,
+      "latencyMs": 989,
       "endpoint": "https://www.luxcapital.com/news",
       "error": "www.luxcapital.com · 未发现有效条目",
       "retained": 0
@@ -7382,7 +7382,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 273,
+      "latencyMs": 775,
       "endpoint": "https://a16z.com/feed/",
       "error": "a16z.com · HTTP 404",
       "retained": 0
@@ -7393,7 +7393,7 @@
       "section": "investing",
       "status": "failed",
       "count": 0,
-      "latencyMs": 488,
+      "latencyMs": 951,
       "endpoint": "https://www.sequoiacap.com/articles/",
       "error": "www.sequoiacap.com · HTTP 404",
       "retained": 0
@@ -7404,7 +7404,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 254,
+      "latencyMs": 341,
       "endpoint": "https://www.synbiobeta.com/read"
     },
     {
@@ -7413,7 +7413,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 332,
+      "latencyMs": 631,
       "endpoint": "https://www.nutraingredients.com/arc/outboundfeeds/rss/"
     },
     {
@@ -7422,7 +7422,7 @@
       "section": "tech",
       "status": "failed",
       "count": 0,
-      "latencyMs": 290,
+      "latencyMs": 106,
       "endpoint": "https://www.fiercebiotech.com/rss/xml",
       "error": "www.fiercebiotech.com · HTTP 403",
       "retained": 0
@@ -7433,7 +7433,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 301,
+      "latencyMs": 177,
       "endpoint": "https://endpts.com/feed/"
     },
     {
@@ -7442,7 +7442,7 @@
       "section": "tech",
       "status": "failed",
       "count": 0,
-      "latencyMs": 1424,
+      "latencyMs": 1198,
       "endpoint": "https://www.sciphi.cn/",
       "error": "www.sciphi.cn · 未发现有效条目",
       "retained": 0
@@ -7453,7 +7453,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1005,
+      "latencyMs": 1048,
       "endpoint": "https://bydrug.pharmcube.com/news"
     },
     {
@@ -7462,7 +7462,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 172,
+      "latencyMs": 179,
       "endpoint": "https://www.canarymedia.com/rss.rss"
     },
     {
@@ -7471,7 +7471,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 1076,
+      "latencyMs": 640,
       "endpoint": "https://cen.acs.org/feeds/rss/latestnews.xml"
     },
     {
@@ -7480,7 +7480,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 656,
+      "latencyMs": 619,
       "endpoint": "https://spectrum.ieee.org/feeds/feed.rss"
     },
     {
@@ -7489,7 +7489,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 573,
+      "latencyMs": 395,
       "endpoint": "https://www.technologyreview.com/feed/"
     },
     {
@@ -7498,7 +7498,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 484,
+      "latencyMs": 19,
       "endpoint": "https://feeds.a.dj.com/rss/RSSWSJD.xml"
     },
     {
@@ -7507,7 +7507,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 377,
+      "latencyMs": 370,
       "endpoint": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
@@ -7516,7 +7516,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 652,
+      "latencyMs": 1129,
       "endpoint": "https://hacker-news.firebaseio.com/v0/topstories.json"
     },
     {
@@ -7525,7 +7525,7 @@
       "section": "tech",
       "status": "ok",
       "count": 8,
-      "latencyMs": 78,
+      "latencyMs": 474,
       "endpoint": "https://simonwillison.net/atom/everything/"
     },
     {
@@ -7534,7 +7534,7 @@
       "section": "tech",
       "status": "failed",
       "count": 0,
-      "latencyMs": 63,
+      "latencyMs": 147,
       "endpoint": "https://importai.substack.com/feed",
       "error": "importai.substack.com · HTTP 403",
       "retained": 3
@@ -7545,7 +7545,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 160,
+      "latencyMs": 222,
       "endpoint": "https://www.nature.com/nature.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7556,7 +7556,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 121,
+      "latencyMs": 212,
       "endpoint": "https://www.nature.com/nbt.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7567,7 +7567,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 141,
+      "latencyMs": 165,
       "endpoint": "https://www.nature.com/nmat.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7578,7 +7578,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 128,
+      "latencyMs": 126,
       "endpoint": "https://www.nature.com/nenergy.rss",
       "error": "www.nature.com · HTTP 503",
       "retained": 3
@@ -7589,7 +7589,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 178,
+      "latencyMs": 207,
       "endpoint": "https://www.science.org/rss/news_current.xml"
     },
     {
@@ -7598,7 +7598,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 184,
+      "latencyMs": 228,
       "endpoint": "https://www.science.org/action/showFeed"
     },
     {
@@ -7607,7 +7607,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 410,
+      "latencyMs": 399,
       "endpoint": "https://www.cell.com/cell/current.rss"
     },
     {
@@ -7616,7 +7616,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 408,
+      "latencyMs": 391,
       "endpoint": "https://www.cell.com/cell-systems/current.rss"
     },
     {
@@ -7625,7 +7625,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 543,
+      "latencyMs": 704,
       "endpoint": "https://connect.biorxiv.org/biorxiv_xml.php"
     },
     {
@@ -7634,7 +7634,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 564,
+      "latencyMs": 529,
       "endpoint": "https://connect.biorxiv.org/biorxiv_xml.php"
     },
     {
@@ -7643,7 +7643,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 327,
+      "latencyMs": 316,
       "endpoint": "https://rss.arxiv.org/rss/q-bio",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7654,7 +7654,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 259,
+      "latencyMs": 287,
       "endpoint": "https://rss.arxiv.org/rss/cond-mat",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7665,7 +7665,7 @@
       "section": "papers",
       "status": "failed",
       "count": 0,
-      "latencyMs": 220,
+      "latencyMs": 271,
       "endpoint": "https://rss.arxiv.org/rss/cs.AI",
       "error": "rss.arxiv.org · 未发现有效条目",
       "retained": 3
@@ -7676,7 +7676,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 490,
+      "latencyMs": 626,
       "endpoint": "https://www.eurekalert.org/news-releases/browse"
     },
     {
@@ -7685,7 +7685,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 274,
+      "latencyMs": 267,
       "endpoint": "https://phys.org/rss-feed/"
     },
     {
@@ -7694,7 +7694,7 @@
       "section": "papers",
       "status": "ok",
       "count": 8,
-      "latencyMs": 400,
+      "latencyMs": 204,
       "endpoint": "https://www.sciencedaily.com/rss/all.xml"
     },
     {
@@ -7703,7 +7703,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 365,
+      "latencyMs": 254,
       "endpoint": "https://blog.acquire.com/feed/",
       "error": "blog.acquire.com · UND_ERR_SOCKET",
       "retained": 0
@@ -7714,7 +7714,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 332,
+      "latencyMs": 275,
       "endpoint": "https://www.bizbuysell.com/businesses-for-sale/",
       "error": "www.bizbuysell.com · HTTP 403",
       "retained": 0
@@ -7725,7 +7725,7 @@
       "section": "blindspot",
       "status": "ok",
       "count": 8,
-      "latencyMs": 350,
+      "latencyMs": 241,
       "endpoint": "https://empireflippers.com/feed/"
     },
     {
@@ -7734,7 +7734,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 4511,
+      "latencyMs": 405,
       "endpoint": "https://contrarianthinking.co/",
       "error": "contrarianthinking.co · 未发现有效条目",
       "retained": 0
@@ -7745,9 +7745,9 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 333,
+      "latencyMs": 217,
       "endpoint": "https://www.reddit.com/r/sweatystartup/.rss",
-      "error": "www.reddit.com · HTTP 429",
+      "error": "www.reddit.com · HTTP 404",
       "retained": 0
     },
     {
@@ -7756,9 +7756,9 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 284,
+      "latencyMs": 174,
       "endpoint": "https://www.reddit.com/r/Entrepreneur/.rss",
-      "error": "www.reddit.com · HTTP 404",
+      "error": "www.reddit.com · HTTP 429",
       "retained": 0
     },
     {
@@ -7767,7 +7767,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 217,
+      "latencyMs": 128,
       "endpoint": "https://www.reddit.com/r/smallbusiness/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7778,7 +7778,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 134,
+      "latencyMs": 106,
       "endpoint": "https://www.reddit.com/r/SupplyChain/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7789,7 +7789,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 123,
+      "latencyMs": 101,
       "endpoint": "https://www.reddit.com/r/importing/.rss",
       "error": "www.reddit.com · HTTP 429",
       "retained": 0
@@ -7800,7 +7800,7 @@
       "section": "blindspot",
       "status": "failed",
       "count": 0,
-      "latencyMs": 105,
+      "latencyMs": 96,
       "endpoint": "https://www.indiehackers.com/",
       "error": "www.indiehackers.com · HTTP 403",
       "retained": 0
@@ -7811,9 +7811,9 @@
       "section": "blindspot",
       "status": "ok",
       "count": 8,
-      "latencyMs": 86,
+      "latencyMs": 102,
       "endpoint": "https://www.producthunt.com/feed"
     }
   ],
-  "lastSuccessfulAt": "2026-12-28T21:39:45.754Z"
+  "lastSuccessfulAt": "2026-12-29T04:50:31.432Z"
 }
